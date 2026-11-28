@@ -3,85 +3,83 @@
  "name": "Shepparton",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/shepparton-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T21:10:31+00:00",
+ "fetched_at": "2026-11-28T23:44:24+00:00",
  "title": "Shepparton election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 04:00:59",
+ "last_updated": "Sunday, 29 November 2026 10:40:12",
  "enrolment": 52626,
- "formal": 23479,
- "informal": 1646,
- "total_votes": 25125,
- "counted_pct": 47.74,
- "notes": [
-  "Close Back to Results by district Home Results 2026 state election results District election page Results by district Shepparton District results Shepparton District results Listen Provisional results Last updated: Sunday, 29 November 2026 04:00:59 These results are provisional."
- ],
+ "formal": 38375,
+ "informal": 2749,
+ "total_votes": 41124,
+ "counted_pct": 78.14,
+ "notes": [],
  "primary": [
   {
    "candidate": "SALI, Shane",
    "party": "The Nationals",
-   "votes": 9786,
-   "pct": 41.68
+   "votes": 16991,
+   "pct": 44.28
   },
   {
    "candidate": "WHITE, Alison",
    "party": "Family First",
-   "votes": 379,
-   "pct": 1.61
+   "votes": 577,
+   "pct": 1.5
   },
   {
    "candidate": "VERNEY, Grace",
    "party": "The Greens",
-   "votes": 904,
-   "pct": 3.85
+   "votes": 1498,
+   "pct": 3.9
   },
   {
    "candidate": "HOCKING, Karen",
    "party": "Victorian Socialists",
-   "votes": 255,
-   "pct": 1.09
+   "votes": 415,
+   "pct": 1.08
   },
   {
    "candidate": "COSTA, Lou",
    "party": "",
-   "votes": 2684,
-   "pct": 11.43
+   "votes": 4313,
+   "pct": 11.24
   },
   {
    "candidate": "FIN, Cayla",
    "party": "Australian Labor Party",
-   "votes": 1208,
-   "pct": 5.15
+   "votes": 2158,
+   "pct": 5.62
   },
   {
    "candidate": "BRYANT, Phillip",
    "party": "One Nation Victoria",
-   "votes": 7907,
-   "pct": 33.68
+   "votes": 11886,
+   "pct": 30.97
   },
   {
    "candidate": "MURPHY-GINGER, Faith",
    "party": "Animal Justice Party",
-   "votes": 218,
-   "pct": 0.93
+   "votes": 317,
+   "pct": 0.83
   },
   {
    "candidate": "VARKEY, Johnson",
    "party": "",
-   "votes": 138,
-   "pct": 0.59
+   "votes": 220,
+   "pct": 0.57
   }
  ],
  "tcp": [
   {
    "candidate": "SALI, Shane",
    "party": "The Nationals",
-   "votes": 11566,
-   "pct": 60.98
+   "votes": 24232,
+   "pct": 64.12
   },
   {
    "candidate": "BRYANT, Phillip",
    "party": "One Nation Victoria",
-   "votes": 7400,
-   "pct": 39.02
+   "votes": 13559,
+   "pct": 35.88
   }
  ],
  "links": {

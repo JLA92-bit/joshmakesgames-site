@@ -3,35 +3,33 @@
  "name": "Ripon",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ripon-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T21:11:25+00:00",
+ "fetched_at": "2026-11-28T23:43:38+00:00",
  "title": "Ripon election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 04:00:57",
+ "last_updated": "Sunday, 29 November 2026 10:40:11",
  "enrolment": 54525,
- "formal": 31344,
- "informal": 2842,
- "total_votes": 34186,
- "counted_pct": 62.7,
- "notes": [
-  "Close Back to Results by district Home Results 2026 state election results District election page Results by district Ripon District results Ripon District results Listen Provisional results Last updated: Sunday, 29 November 2026 04:00:57 These results are provisional."
- ],
+ "formal": 31461,
+ "informal": 2850,
+ "total_votes": 34311,
+ "counted_pct": 62.93,
+ "notes": [],
  "primary": [
   {
    "candidate": "WOJTKOWSKI, Krzysztof",
    "party": "Shooters, Fishers and Farmers Party Victoria",
-   "votes": 795,
+   "votes": 800,
    "pct": 2.54
   },
   {
    "candidate": "QUINCE, Bernard",
    "party": "",
-   "votes": 137,
+   "votes": 138,
    "pct": 0.44
   },
   {
    "candidate": "MCGRATH, Mark",
    "party": "Family First",
    "votes": 464,
-   "pct": 1.48
+   "pct": 1.47
   },
   {
    "candidate": "SKRUZNY, Ronald",
@@ -42,14 +40,14 @@
   {
    "candidate": "BRENNAN-JONES, Taylah",
    "party": "Victorian Socialists",
-   "votes": 527,
+   "votes": 529,
    "pct": 1.68
   },
   {
    "candidate": "BARRY, Jeff",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 148,
-   "pct": 0.47
+   "votes": 150,
+   "pct": 0.48
   },
   {
    "candidate": "ANDREI, Trevor Scott",
@@ -60,46 +58,46 @@
   {
    "candidate": "HAYLETT, Martha",
    "party": "Australian Labor Party",
-   "votes": 5668,
-   "pct": 18.08
+   "votes": 5683,
+   "pct": 18.06
   },
   {
    "candidate": "DRYLIE, Tim",
    "party": "The Greens",
-   "votes": 2822,
-   "pct": 9.0
+   "votes": 2826,
+   "pct": 8.98
   },
   {
    "candidate": "BUXTON, Donna",
    "party": "One Nation Victoria",
-   "votes": 10415,
-   "pct": 33.23
+   "votes": 10463,
+   "pct": 33.26
   },
   {
    "candidate": "READ, Megan",
    "party": "Liberal",
-   "votes": 7187,
-   "pct": 22.93
+   "votes": 7206,
+   "pct": 22.9
   },
   {
    "candidate": "ARMSTRONG, Jo",
    "party": "The Nationals",
-   "votes": 2917,
-   "pct": 9.31
+   "votes": 2938,
+   "pct": 9.34
   }
  ],
  "tcp": [
   {
    "candidate": "HAYLETT, Martha",
    "party": "Australian Labor Party",
-   "votes": 11380,
-   "pct": 38.04
+   "votes": 11409,
+   "pct": 37.99
   },
   {
    "candidate": "BUXTON, Donna",
    "party": "One Nation Victoria",
-   "votes": 18533,
-   "pct": 61.96
+   "votes": 18621,
+   "pct": 62.01
   }
  ],
  "links": {
@@ -127,20 +125,20 @@
    {
     "booth": "Total first preference votes",
     "values": {
-     "WOJTKOWSKI, Krzysztof Shooters, Fishers and Farmers Party Victoria": 795.0,
-     "QUINCE, Bernard": 137.0,
+     "WOJTKOWSKI, Krzysztof Shooters, Fishers and Farmers Party Victoria": 800.0,
+     "QUINCE, Bernard": 138.0,
      "MCGRATH, Mark Family First": 464.0,
      "SKRUZNY, Ronald Labour DLP": 156.0,
-     "BRENNAN JONES, Taylah": 527.0,
-     "BARRY, Jeff Libertarian (formerly Liberal Democrats)": 148.0,
+     "BRENNAN JONES, Taylah": 529.0,
+     "BARRY, Jeff Libertarian (formerly Liberal Democrats)": 150.0,
      "ANDREI, Trevor Scott": 108.0,
-     "HAYLETT, Martha Australian Labor Party": 5668.0,
-     "DRYLIE, Tim The Greens": 2822.0,
-     "BUXTON, Donna One Nation Victoria": 10415.0,
-     "READ, Megan Liberal": 7187.0,
-     "ARMSTRONG, Jo The Nationals": 2917.0,
-     "Informal votes": 2842.0,
-     "Total votes polled": 34186.0
+     "HAYLETT, Martha Australian Labor Party": 5683.0,
+     "DRYLIE, Tim The Greens": 2826.0,
+     "BUXTON, Donna One Nation Victoria": 10463.0,
+     "READ, Megan Liberal": 7206.0,
+     "ARMSTRONG, Jo The Nationals": 2938.0,
+     "Informal votes": 2850.0,
+     "Total votes polled": 34311.0
     }
    },
    {
@@ -148,16 +146,16 @@
     "values": {
      "WOJTKOWSKI, Krzysztof Shooters, Fishers and Farmers Party Victoria": 2.54,
      "QUINCE, Bernard": 0.44,
-     "MCGRATH, Mark Family First": 1.48,
+     "MCGRATH, Mark Family First": 1.47,
      "SKRUZNY, Ronald Labour DLP": 0.5,
      "BRENNAN JONES, Taylah": 1.68,
-     "BARRY, Jeff Libertarian (formerly Liberal Democrats)": 0.47,
+     "BARRY, Jeff Libertarian (formerly Liberal Democrats)": 0.48,
      "ANDREI, Trevor Scott": 0.34,
-     "HAYLETT, Martha Australian Labor Party": 18.08,
-     "DRYLIE, Tim The Greens": 9.0,
-     "BUXTON, Donna One Nation Victoria": 33.23,
-     "READ, Megan Liberal": 22.93,
-     "ARMSTRONG, Jo The Nationals": 9.31
+     "HAYLETT, Martha Australian Labor Party": 18.06,
+     "DRYLIE, Tim The Greens": 8.98,
+     "BUXTON, Donna One Nation Victoria": 33.26,
+     "READ, Megan Liberal": 22.9,
+     "ARMSTRONG, Jo The Nationals": 9.34
     }
    },
    {
@@ -414,20 +412,20 @@
    {
     "booth": "Elmhurst",
     "values": {
-     "WOJTKOWSKI, Krzysztof Shooters, Fishers and Farmers Party Victoria": 0.0,
-     "QUINCE, Bernard": 0.0,
+     "WOJTKOWSKI, Krzysztof Shooters, Fishers and Farmers Party Victoria": 5.0,
+     "QUINCE, Bernard": 1.0,
      "MCGRATH, Mark Family First": 0.0,
      "SKRUZNY, Ronald Labour DLP": 0.0,
-     "BRENNAN JONES, Taylah": 0.0,
-     "BARRY, Jeff Libertarian (formerly Liberal Democrats)": 0.0,
+     "BRENNAN JONES, Taylah": 2.0,
+     "BARRY, Jeff Libertarian (formerly Liberal Democrats)": 2.0,
      "ANDREI, Trevor Scott": 0.0,
-     "HAYLETT, Martha Australian Labor Party": 0.0,
-     "DRYLIE, Tim The Greens": 0.0,
-     "BUXTON, Donna One Nation Victoria": 0.0,
-     "READ, Megan Liberal": 0.0,
-     "ARMSTRONG, Jo The Nationals": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "HAYLETT, Martha Australian Labor Party": 15.0,
+     "DRYLIE, Tim The Greens": 4.0,
+     "BUXTON, Donna One Nation Victoria": 48.0,
+     "READ, Megan Liberal": 19.0,
+     "ARMSTRONG, Jo The Nationals": 21.0,
+     "Informal votes": 8.0,
+     "Total votes polled": 125.0
     }
    },
    {
@@ -889,20 +887,20 @@
    {
     "booth": "Ordinary votes total",
     "values": {
-     "WOJTKOWSKI, Krzysztof Shooters, Fishers and Farmers Party Victoria": 441.0,
-     "QUINCE, Bernard": 77.0,
+     "WOJTKOWSKI, Krzysztof Shooters, Fishers and Farmers Party Victoria": 446.0,
+     "QUINCE, Bernard": 78.0,
      "MCGRATH, Mark Family First": 259.0,
      "SKRUZNY, Ronald Labour DLP": 90.0,
-     "BRENNAN JONES, Taylah": 354.0,
-     "BARRY, Jeff Libertarian (formerly Liberal Democrats)": 68.0,
+     "BRENNAN JONES, Taylah": 356.0,
+     "BARRY, Jeff Libertarian (formerly Liberal Democrats)": 70.0,
      "ANDREI, Trevor Scott": 67.0,
-     "HAYLETT, Martha Australian Labor Party": 2755.0,
-     "DRYLIE, Tim The Greens": 1775.0,
-     "BUXTON, Donna One Nation Victoria": 6183.0,
-     "READ, Megan Liberal": 3721.0,
-     "ARMSTRONG, Jo The Nationals": 1361.0,
-     "Informal votes": 1801.0,
-     "Total votes polled": 18952.0
+     "HAYLETT, Martha Australian Labor Party": 2770.0,
+     "DRYLIE, Tim The Greens": 1779.0,
+     "BUXTON, Donna One Nation Victoria": 6231.0,
+     "READ, Megan Liberal": 3740.0,
+     "ARMSTRONG, Jo The Nationals": 1382.0,
+     "Informal votes": 1809.0,
+     "Total votes polled": 19077.0
     }
    },
    {
@@ -1155,18 +1153,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "HAYLETT, Martha Australian Labor Party": 11380.0,
-     "BUXTON, Donna One Nation Victoria": 18533.0,
+     "HAYLETT, Martha Australian Labor Party": 11409.0,
+     "BUXTON, Donna One Nation Victoria": 18621.0,
      "Miss-sorts": 12.0,
-     "Informal votes": 2687.0,
-     "Total votes polled": 32612.0
+     "Informal votes": 2695.0,
+     "Total votes polled": 32737.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "HAYLETT, Martha Australian Labor Party": 38.04,
-     "BUXTON, Donna One Nation Victoria": 61.96
+     "HAYLETT, Martha Australian Labor Party": 37.99,
+     "BUXTON, Donna One Nation Victoria": 62.01
     }
    },
    {
@@ -1306,11 +1304,11 @@
    {
     "booth": "Elmhurst",
     "values": {
-     "HAYLETT, Martha Australian Labor Party": 0.0,
-     "BUXTON, Donna One Nation Victoria": 0.0,
+     "HAYLETT, Martha Australian Labor Party": 29.0,
+     "BUXTON, Donna One Nation Victoria": 88.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 8.0,
+     "Total votes polled": 125.0
     }
    },
    {
@@ -1556,11 +1554,11 @@
    {
     "booth": "Ordinary votes total",
     "values": {
-     "HAYLETT, Martha Australian Labor Party": 5594.0,
-     "BUXTON, Donna One Nation Victoria": 10131.0,
+     "HAYLETT, Martha Australian Labor Party": 5623.0,
+     "BUXTON, Donna One Nation Victoria": 10219.0,
      "Miss-sorts": 7.0,
-     "Informal votes": 1646.0,
-     "Total votes polled": 17378.0
+     "Informal votes": 1654.0,
+     "Total votes polled": 17503.0
     }
    },
    {
