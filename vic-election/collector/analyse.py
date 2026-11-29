@@ -529,6 +529,7 @@ def main():
                 dropped = next((x for x in t if x["candidate"] not in (na, nb)), None)
                 newc = ca if na not in (t[0]["candidate"], t[1]["candidate"]) else cb
                 if dropped:
+                    s["meaning"] = [m for m in s["meaning"] if not m.startswith("The VEC's preference count is between")]
                     s["meaning"].insert(0, f"The VEC is counting preferences between {pn(t[0]['code'])} and "
                                            f"{pn(t[1]['code'])}, but the full count is likely to end with "
                                            f"{pn(ca)} against {pn(cb)}, because {pn(dropped['code'])} is likely to be "
