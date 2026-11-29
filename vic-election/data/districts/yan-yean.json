@@ -3,9 +3,9 @@
  "name": "Yan Yean",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/yan-yean-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T11:41:05+00:00",
+ "fetched_at": "2026-11-29T11:49:21+00:00",
  "title": "Yan Yean election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:28",
+ "last_updated": "Sunday, 29 November 2026 22:02:52",
  "enrolment": 57294,
  "formal": 35880,
  "informal": 1759,
@@ -68,14 +68,14 @@
   {
    "candidate": "KATHAGE, Lauren",
    "party": "Australian Labor Party",
-   "votes": 0,
-   "pct": 0.0
+   "votes": 12226,
+   "pct": 41.35
   },
   {
-   "candidate": "DOW, Amanda",
-   "party": "Liberal",
-   "votes": 0,
-   "pct": 0.0
+   "candidate": "JOHNSON, Jeremy",
+   "party": "One Nation Victoria",
+   "votes": 17340,
+   "pct": 58.65
   }
  ],
  "links": {
@@ -621,7 +621,7 @@
  "booths_tcp": {
   "columns": [
    "KATHAGE, Lauren Australian Labor Party",
-   "DOW, Amanda Liberal",
+   "JOHNSON, Jeremy One Nation Victoria",
    "Miss-sorts",
    "Informal votes",
    "Total votes polled"
@@ -630,18 +630,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
-     "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "KATHAGE, Lauren Australian Labor Party": 12226.0,
+     "JOHNSON, Jeremy One Nation Victoria": 17340.0,
+     "Miss-sorts": 15.0,
+     "Informal votes": 1368.0,
+     "Total votes polled": 30949.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0
+     "KATHAGE, Lauren Australian Labor Party": 41.35,
+     "JOHNSON, Jeremy One Nation Victoria": 58.65
     }
    },
    {
@@ -651,181 +651,181 @@
    {
     "booth": "Ashley Park",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
+     "KATHAGE, Lauren Australian Labor Party": 599.0,
+     "JOHNSON, Jeremy One Nation Victoria": 704.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 55.0,
+     "Total votes polled": 1358.0
     }
    },
    {
     "booth": "Donnybrook",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
-     "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "KATHAGE, Lauren Australian Labor Party": 436.0,
+     "JOHNSON, Jeremy One Nation Victoria": 311.0,
+     "Miss-sorts": 8.0,
+     "Informal votes": 41.0,
+     "Total votes polled": 796.0
     }
    },
    {
     "booth": "Doreen",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
+     "KATHAGE, Lauren Australian Labor Party": 237.0,
+     "JOHNSON, Jeremy One Nation Victoria": 244.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 23.0,
+     "Total votes polled": 504.0
     }
    },
    {
     "booth": "Doreen Central",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
+     "KATHAGE, Lauren Australian Labor Party": 344.0,
+     "JOHNSON, Jeremy One Nation Victoria": 416.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 27.0,
+     "Total votes polled": 787.0
     }
    },
    {
     "booth": "Gilgai Plains",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
+     "KATHAGE, Lauren Australian Labor Party": 127.0,
+     "JOHNSON, Jeremy One Nation Victoria": 132.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 27.0,
+     "Total votes polled": 286.0
     }
    },
    {
     "booth": "Laurimar",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
+     "KATHAGE, Lauren Australian Labor Party": 693.0,
+     "JOHNSON, Jeremy One Nation Victoria": 1123.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 82.0,
+     "Total votes polled": 1898.0
     }
    },
    {
     "booth": "Mernda",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
+     "KATHAGE, Lauren Australian Labor Party": 736.0,
+     "JOHNSON, Jeremy One Nation Victoria": 732.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 109.0,
+     "Total votes polled": 1577.0
     }
    },
    {
     "booth": "Mernda Central",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
+     "KATHAGE, Lauren Australian Labor Party": 738.0,
+     "JOHNSON, Jeremy One Nation Victoria": 693.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 89.0,
+     "Total votes polled": 1520.0
     }
    },
    {
     "booth": "Mernda East",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
+     "KATHAGE, Lauren Australian Labor Party": 176.0,
+     "JOHNSON, Jeremy One Nation Victoria": 268.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 38.0,
+     "Total votes polled": 482.0
     }
    },
    {
     "booth": "Mernda Park",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
+     "KATHAGE, Lauren Australian Labor Party": 326.0,
+     "JOHNSON, Jeremy One Nation Victoria": 340.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 54.0,
+     "Total votes polled": 720.0
     }
    },
    {
     "booth": "Plenty",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
+     "KATHAGE, Lauren Australian Labor Party": 125.0,
+     "JOHNSON, Jeremy One Nation Victoria": 343.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 32.0,
+     "Total votes polled": 500.0
     }
    },
    {
     "booth": "Wallan East",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
+     "KATHAGE, Lauren Australian Labor Party": 206.0,
+     "JOHNSON, Jeremy One Nation Victoria": 216.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 31.0,
+     "Total votes polled": 453.0
     }
    },
    {
     "booth": "Wallan South",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
+     "KATHAGE, Lauren Australian Labor Party": 43.0,
+     "JOHNSON, Jeremy One Nation Victoria": 77.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 16.0,
+     "Total votes polled": 136.0
     }
    },
    {
     "booth": "Wandong North",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
+     "KATHAGE, Lauren Australian Labor Party": 117.0,
+     "JOHNSON, Jeremy One Nation Victoria": 221.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 29.0,
+     "Total votes polled": 367.0
     }
    },
    {
     "booth": "Whittlesea",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
+     "KATHAGE, Lauren Australian Labor Party": 183.0,
+     "JOHNSON, Jeremy One Nation Victoria": 350.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 31.0,
+     "Total votes polled": 564.0
     }
    },
    {
     "booth": "Whittlesea Centre",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
+     "KATHAGE, Lauren Australian Labor Party": 114.0,
+     "JOHNSON, Jeremy One Nation Victoria": 213.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 19.0,
+     "Total votes polled": 346.0
     }
    },
    {
     "booth": "Yarrambat",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
+     "KATHAGE, Lauren Australian Labor Party": 164.0,
+     "JOHNSON, Jeremy One Nation Victoria": 350.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 15.0,
+     "Total votes polled": 529.0
     }
    },
    {
     "booth": "Ordinary votes total",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
-     "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "KATHAGE, Lauren Australian Labor Party": 5364.0,
+     "JOHNSON, Jeremy One Nation Victoria": 6733.0,
+     "Miss-sorts": 8.0,
+     "Informal votes": 718.0,
+     "Total votes polled": 12823.0
     }
    },
    {
@@ -836,7 +836,7 @@
     "booth": "Kalkallo - EVC 1",
     "values": {
      "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
+     "JOHNSON, Jeremy One Nation Victoria": 0.0,
      "Miss-sorts": 0.0,
      "Informal votes": 0.0,
      "Total votes polled": 0.0
@@ -846,7 +846,7 @@
     "booth": "Thomastown - EVC 1",
     "values": {
      "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
+     "JOHNSON, Jeremy One Nation Victoria": 0.0,
      "Miss-sorts": 0.0,
      "Informal votes": 0.0,
      "Total votes polled": 0.0
@@ -856,7 +856,7 @@
     "booth": "Yan Yean - EVC 1",
     "values": {
      "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
+     "JOHNSON, Jeremy One Nation Victoria": 0.0,
      "Miss-sorts": 0.0,
      "Informal votes": 0.0,
      "Total votes polled": 0.0
@@ -865,18 +865,18 @@
    {
     "booth": "Yan Yean - EVC 2",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
+     "KATHAGE, Lauren Australian Labor Party": 415.0,
+     "JOHNSON, Jeremy One Nation Victoria": 1075.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 41.0,
+     "Total votes polled": 1531.0
     }
    },
    {
     "booth": "Yan Yean - EVC 3",
     "values": {
      "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
+     "JOHNSON, Jeremy One Nation Victoria": 0.0,
      "Miss-sorts": 0.0,
      "Informal votes": 0.0,
      "Total votes polled": 0.0
@@ -885,28 +885,28 @@
    {
     "booth": "Yan Yean - EVC 4",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
-     "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "KATHAGE, Lauren Australian Labor Party": 5162.0,
+     "JOHNSON, Jeremy One Nation Victoria": 6923.0,
+     "Miss-sorts": 4.0,
+     "Informal votes": 512.0,
+     "Total votes polled": 12601.0
     }
    },
    {
     "booth": "Yan Yean - MEVC",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
+     "KATHAGE, Lauren Australian Labor Party": 61.0,
+     "JOHNSON, Jeremy One Nation Victoria": 50.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 7.0,
+     "Total votes polled": 118.0
     }
    },
    {
     "booth": "Other early votes",
     "values": {
      "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
+     "JOHNSON, Jeremy One Nation Victoria": 0.0,
      "Miss-sorts": 0.0,
      "Informal votes": 0.0,
      "Total votes polled": 0.0
@@ -915,11 +915,11 @@
    {
     "booth": "Early votes total",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
-     "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "KATHAGE, Lauren Australian Labor Party": 5638.0,
+     "JOHNSON, Jeremy One Nation Victoria": 8048.0,
+     "Miss-sorts": 4.0,
+     "Informal votes": 560.0,
+     "Total votes polled": 14250.0
     }
    },
    {
@@ -930,7 +930,7 @@
     "booth": "Absent votes",
     "values": {
      "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
+     "JOHNSON, Jeremy One Nation Victoria": 0.0,
      "Miss-sorts": 0.0,
      "Informal votes": 0.0,
      "Total votes polled": 0.0
@@ -940,7 +940,7 @@
     "booth": "Marked as voted votes",
     "values": {
      "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
+     "JOHNSON, Jeremy One Nation Victoria": 0.0,
      "Miss-sorts": 0.0,
      "Informal votes": 0.0,
      "Total votes polled": 0.0
@@ -949,18 +949,18 @@
    {
     "booth": "Postal votes",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
-     "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "KATHAGE, Lauren Australian Labor Party": 1224.0,
+     "JOHNSON, Jeremy One Nation Victoria": 2559.0,
+     "Miss-sorts": 3.0,
+     "Informal votes": 90.0,
+     "Total votes polled": 3876.0
     }
    },
    {
     "booth": "Provisional votes",
     "values": {
      "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
+     "JOHNSON, Jeremy One Nation Victoria": 0.0,
      "Miss-sorts": 0.0,
      "Informal votes": 0.0,
      "Total votes polled": 0.0
@@ -969,11 +969,11 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 0.0,
-     "DOW, Amanda Liberal": 0.0,
-     "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "KATHAGE, Lauren Australian Labor Party": 1224.0,
+     "JOHNSON, Jeremy One Nation Victoria": 2559.0,
+     "Miss-sorts": 3.0,
+     "Informal votes": 90.0,
+     "Total votes polled": 3876.0
     }
    }
   ]
