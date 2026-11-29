@@ -3,9 +3,9 @@
  "name": "Greenvale",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/greenvale-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T09:04:03+00:00",
+ "fetched_at": "2026-11-29T09:07:07+00:00",
  "title": "Greenvale election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 20:00:05",
+ "last_updated": "Sunday, 29 November 2026 20:05:05",
  "enrolment": 55541,
  "formal": 25035,
  "informal": 2582,
@@ -78,14 +78,14 @@
   {
    "candidate": "MOORE, Chris",
    "party": "One Nation Victoria",
-   "votes": 5789,
-   "pct": 40.6
+   "votes": 9187,
+   "pct": 39.79
   },
   {
    "candidate": "WALTERS, Iwan",
    "party": "Australian Labor Party",
-   "votes": 8470,
-   "pct": 59.4
+   "votes": 13901,
+   "pct": 60.21
   }
  ],
  "links": {
@@ -625,18 +625,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "MOORE, Chris One Nation Victoria": 5789.0,
-     "WALTERS, Iwan Australian Labor Party": 8470.0,
+     "MOORE, Chris One Nation Victoria": 9187.0,
+     "WALTERS, Iwan Australian Labor Party": 13901.0,
      "Miss-sorts": 13.0,
-     "Informal votes": 1473.0,
-     "Total votes polled": 15745.0
+     "Informal votes": 2446.0,
+     "Total votes polled": 25547.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "MOORE, Chris One Nation Victoria": 40.6,
-     "WALTERS, Iwan Australian Labor Party": 59.4
+     "MOORE, Chris One Nation Victoria": 39.79,
+     "WALTERS, Iwan Australian Labor Party": 60.21
     }
    },
    {
@@ -820,11 +820,11 @@
    {
     "booth": "Greenvale - EVC 2",
     "values": {
-     "MOORE, Chris One Nation Victoria": 0.0,
-     "WALTERS, Iwan Australian Labor Party": 0.0,
+     "MOORE, Chris One Nation Victoria": 3398.0,
+     "WALTERS, Iwan Australian Labor Party": 5431.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 973.0,
+     "Total votes polled": 9802.0
     }
    },
    {
@@ -860,11 +860,11 @@
    {
     "booth": "Early votes total",
     "values": {
-     "MOORE, Chris One Nation Victoria": 1086.0,
-     "WALTERS, Iwan Australian Labor Party": 1111.0,
+     "MOORE, Chris One Nation Victoria": 4484.0,
+     "WALTERS, Iwan Australian Labor Party": 6542.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 233.0,
-     "Total votes polled": 2430.0
+     "Informal votes": 1206.0,
+     "Total votes polled": 12232.0
     }
    },
    {

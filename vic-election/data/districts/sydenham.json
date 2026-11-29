@@ -3,9 +3,9 @@
  "name": "Sydenham",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/sydenham-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T09:04:14+00:00",
+ "fetched_at": "2026-11-29T09:07:40+00:00",
  "title": "Sydenham election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 20:00:11",
+ "last_updated": "Sunday, 29 November 2026 20:05:11",
  "enrolment": 64794,
  "formal": 33939,
  "informal": 3223,
@@ -90,14 +90,14 @@
   {
    "candidate": "MOUSSI, Nathalie",
    "party": "Liberal",
-   "votes": 9168,
-   "pct": 61.51
+   "votes": 15353,
+   "pct": 62.95
   },
   {
    "candidate": "RASIC, Uros",
    "party": "Australian Labor Party",
-   "votes": 5738,
-   "pct": 38.49
+   "votes": 9035,
+   "pct": 37.05
   }
  ],
  "links": {
@@ -735,18 +735,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "MOUSSI, Nathalie Liberal": 9168.0,
-     "RASIC, Uros Australian Labor Party": 5738.0,
+     "MOUSSI, Nathalie Liberal": 15353.0,
+     "RASIC, Uros Australian Labor Party": 9035.0,
      "Miss-sorts": 7.0,
-     "Informal votes": 1455.0,
-     "Total votes polled": 16368.0
+     "Informal votes": 2518.0,
+     "Total votes polled": 26913.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "MOUSSI, Nathalie Liberal": 61.51,
-     "RASIC, Uros Australian Labor Party": 38.49
+     "MOUSSI, Nathalie Liberal": 62.95,
+     "RASIC, Uros Australian Labor Party": 37.05
     }
    },
    {
@@ -950,11 +950,11 @@
    {
     "booth": "Sydenham - EVC 1",
     "values": {
-     "MOUSSI, Nathalie Liberal": 0.0,
-     "RASIC, Uros Australian Labor Party": 0.0,
+     "MOUSSI, Nathalie Liberal": 6185.0,
+     "RASIC, Uros Australian Labor Party": 3297.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 1063.0,
+     "Total votes polled": 10545.0
     }
    },
    {
@@ -990,11 +990,11 @@
    {
     "booth": "Early votes total",
     "values": {
-     "MOUSSI, Nathalie Liberal": 99.0,
-     "RASIC, Uros Australian Labor Party": 90.0,
+     "MOUSSI, Nathalie Liberal": 6284.0,
+     "RASIC, Uros Australian Labor Party": 3387.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 23.0,
-     "Total votes polled": 212.0
+     "Informal votes": 1086.0,
+     "Total votes polled": 10757.0
     }
    },
    {

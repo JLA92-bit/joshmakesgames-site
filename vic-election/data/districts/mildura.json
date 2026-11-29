@@ -3,9 +3,9 @@
  "name": "Mildura",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/mildura-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T08:58:57+00:00",
+ "fetched_at": "2026-11-29T09:08:04+00:00",
  "title": "Mildura election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 19:55:07",
+ "last_updated": "Sunday, 29 November 2026 20:05:07",
  "enrolment": 48557,
  "formal": 34985,
  "informal": 2019,
@@ -73,5 +73,1178 @@
  "links": {
   "booths_primary": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/mildura-district-results/Mildura-District-results-by-voting-centre",
   "booths_tcp": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/mildura-district-results/Mildura-2CP-results-by-voting-centre"
+ },
+ "booths_primary": {
+  "columns": [
+   "NTAHOMVUKIYE, Joselyne Family First",
+   "COOPER, Guy One Nation Victoria",
+   "NAYEF, Renee Victorian Socialists",
+   "BENHAM, Jade The Nationals",
+   "FRIES, Vanessa Animal Justice Party",
+   "ZIGOURAS, Stella Australian Labor Party",
+   "CLEMENTS, Katie The Greens",
+   "Informal votes",
+   "Total votes polled"
+  ],
+  "rows": [
+   {
+    "booth": "Total first preference votes",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 706.0,
+     "COOPER, Guy One Nation Victoria": 13856.0,
+     "NAYEF, Renee Victorian Socialists": 331.0,
+     "BENHAM, Jade The Nationals": 14991.0,
+     "FRIES, Vanessa Animal Justice Party": 429.0,
+     "ZIGOURAS, Stella Australian Labor Party": 2060.0,
+     "CLEMENTS, Katie The Greens": 2612.0,
+     "Informal votes": 2019.0,
+     "Total votes polled": 37004.0
+    }
+   },
+   {
+    "booth": "Percentage of formal vote polled by candidate",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 2.02,
+     "COOPER, Guy One Nation Victoria": 39.61,
+     "NAYEF, Renee Victorian Socialists": 0.95,
+     "BENHAM, Jade The Nationals": 42.85,
+     "FRIES, Vanessa Animal Justice Party": 1.23,
+     "ZIGOURAS, Stella Australian Labor Party": 5.89,
+     "CLEMENTS, Katie The Greens": 7.47
+    }
+   },
+   {
+    "booth": "Ordinary votes",
+    "values": {}
+   },
+   {
+    "booth": "Berriwillock",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 0.0,
+     "COOPER, Guy One Nation Victoria": 31.0,
+     "NAYEF, Renee Victorian Socialists": 0.0,
+     "BENHAM, Jade The Nationals": 43.0,
+     "FRIES, Vanessa Animal Justice Party": 1.0,
+     "ZIGOURAS, Stella Australian Labor Party": 2.0,
+     "CLEMENTS, Katie The Greens": 5.0,
+     "Informal votes": 2.0,
+     "Total votes polled": 84.0
+    }
+   },
+   {
+    "booth": "Beulah",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 7.0,
+     "COOPER, Guy One Nation Victoria": 90.0,
+     "NAYEF, Renee Victorian Socialists": 1.0,
+     "BENHAM, Jade The Nationals": 69.0,
+     "FRIES, Vanessa Animal Justice Party": 1.0,
+     "ZIGOURAS, Stella Australian Labor Party": 9.0,
+     "CLEMENTS, Katie The Greens": 3.0,
+     "Informal votes": 8.0,
+     "Total votes polled": 188.0
+    }
+   },
+   {
+    "booth": "Birchip",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 16.0,
+     "COOPER, Guy One Nation Victoria": 201.0,
+     "NAYEF, Renee Victorian Socialists": 1.0,
+     "BENHAM, Jade The Nationals": 213.0,
+     "FRIES, Vanessa Animal Justice Party": 6.0,
+     "ZIGOURAS, Stella Australian Labor Party": 29.0,
+     "CLEMENTS, Katie The Greens": 21.0,
+     "Informal votes": 36.0,
+     "Total votes polled": 523.0
+    }
+   },
+   {
+    "booth": "Boundary Bend",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 1.0,
+     "COOPER, Guy One Nation Victoria": 44.0,
+     "NAYEF, Renee Victorian Socialists": 0.0,
+     "BENHAM, Jade The Nationals": 12.0,
+     "FRIES, Vanessa Animal Justice Party": 0.0,
+     "ZIGOURAS, Stella Australian Labor Party": 3.0,
+     "CLEMENTS, Katie The Greens": 0.0,
+     "Informal votes": 4.0,
+     "Total votes polled": 64.0
+    }
+   },
+   {
+    "booth": "Cabarita",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 14.0,
+     "COOPER, Guy One Nation Victoria": 174.0,
+     "NAYEF, Renee Victorian Socialists": 3.0,
+     "BENHAM, Jade The Nationals": 211.0,
+     "FRIES, Vanessa Animal Justice Party": 1.0,
+     "ZIGOURAS, Stella Australian Labor Party": 12.0,
+     "CLEMENTS, Katie The Greens": 35.0,
+     "Informal votes": 17.0,
+     "Total votes polled": 467.0
+    }
+   },
+   {
+    "booth": "Cardross",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 7.0,
+     "COOPER, Guy One Nation Victoria": 230.0,
+     "NAYEF, Renee Victorian Socialists": 4.0,
+     "BENHAM, Jade The Nationals": 129.0,
+     "FRIES, Vanessa Animal Justice Party": 5.0,
+     "ZIGOURAS, Stella Australian Labor Party": 23.0,
+     "CLEMENTS, Katie The Greens": 23.0,
+     "Informal votes": 13.0,
+     "Total votes polled": 434.0
+    }
+   },
+   {
+    "booth": "Charlton",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 12.0,
+     "COOPER, Guy One Nation Victoria": 209.0,
+     "NAYEF, Renee Victorian Socialists": 9.0,
+     "BENHAM, Jade The Nationals": 260.0,
+     "FRIES, Vanessa Animal Justice Party": 6.0,
+     "ZIGOURAS, Stella Australian Labor Party": 41.0,
+     "CLEMENTS, Katie The Greens": 34.0,
+     "Informal votes": 24.0,
+     "Total votes polled": 595.0
+    }
+   },
+   {
+    "booth": "Cullulleraine",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 1.0,
+     "COOPER, Guy One Nation Victoria": 34.0,
+     "NAYEF, Renee Victorian Socialists": 0.0,
+     "BENHAM, Jade The Nationals": 22.0,
+     "FRIES, Vanessa Animal Justice Party": 0.0,
+     "ZIGOURAS, Stella Australian Labor Party": 0.0,
+     "CLEMENTS, Katie The Greens": 1.0,
+     "Informal votes": 0.0,
+     "Total votes polled": 58.0
+    }
+   },
+   {
+    "booth": "Donald",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 18.0,
+     "COOPER, Guy One Nation Victoria": 324.0,
+     "NAYEF, Renee Victorian Socialists": 5.0,
+     "BENHAM, Jade The Nationals": 287.0,
+     "FRIES, Vanessa Animal Justice Party": 9.0,
+     "ZIGOURAS, Stella Australian Labor Party": 52.0,
+     "CLEMENTS, Katie The Greens": 30.0,
+     "Informal votes": 39.0,
+     "Total votes polled": 764.0
+    }
+   },
+   {
+    "booth": "Hopetoun",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 8.0,
+     "COOPER, Guy One Nation Victoria": 163.0,
+     "NAYEF, Renee Victorian Socialists": 5.0,
+     "BENHAM, Jade The Nationals": 150.0,
+     "FRIES, Vanessa Animal Justice Party": 9.0,
+     "ZIGOURAS, Stella Australian Labor Party": 19.0,
+     "CLEMENTS, Katie The Greens": 19.0,
+     "Informal votes": 17.0,
+     "Total votes polled": 390.0
+    }
+   },
+   {
+    "booth": "Irymple",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 22.0,
+     "COOPER, Guy One Nation Victoria": 337.0,
+     "NAYEF, Renee Victorian Socialists": 9.0,
+     "BENHAM, Jade The Nationals": 362.0,
+     "FRIES, Vanessa Animal Justice Party": 8.0,
+     "ZIGOURAS, Stella Australian Labor Party": 39.0,
+     "CLEMENTS, Katie The Greens": 62.0,
+     "Informal votes": 58.0,
+     "Total votes polled": 897.0
+    }
+   },
+   {
+    "booth": "Koorlong",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 3.0,
+     "COOPER, Guy One Nation Victoria": 130.0,
+     "NAYEF, Renee Victorian Socialists": 3.0,
+     "BENHAM, Jade The Nationals": 89.0,
+     "FRIES, Vanessa Animal Justice Party": 1.0,
+     "ZIGOURAS, Stella Australian Labor Party": 11.0,
+     "CLEMENTS, Katie The Greens": 17.0,
+     "Informal votes": 13.0,
+     "Total votes polled": 267.0
+    }
+   },
+   {
+    "booth": "Manangatang",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 1.0,
+     "COOPER, Guy One Nation Victoria": 61.0,
+     "NAYEF, Renee Victorian Socialists": 2.0,
+     "BENHAM, Jade The Nationals": 81.0,
+     "FRIES, Vanessa Animal Justice Party": 1.0,
+     "ZIGOURAS, Stella Australian Labor Party": 5.0,
+     "CLEMENTS, Katie The Greens": 4.0,
+     "Informal votes": 13.0,
+     "Total votes polled": 168.0
+    }
+   },
+   {
+    "booth": "Merbein",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 14.0,
+     "COOPER, Guy One Nation Victoria": 453.0,
+     "NAYEF, Renee Victorian Socialists": 5.0,
+     "BENHAM, Jade The Nationals": 302.0,
+     "FRIES, Vanessa Animal Justice Party": 12.0,
+     "ZIGOURAS, Stella Australian Labor Party": 54.0,
+     "CLEMENTS, Katie The Greens": 81.0,
+     "Informal votes": 56.0,
+     "Total votes polled": 977.0
+    }
+   },
+   {
+    "booth": "Mildura",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 29.0,
+     "COOPER, Guy One Nation Victoria": 597.0,
+     "NAYEF, Renee Victorian Socialists": 15.0,
+     "BENHAM, Jade The Nationals": 448.0,
+     "FRIES, Vanessa Animal Justice Party": 28.0,
+     "ZIGOURAS, Stella Australian Labor Party": 91.0,
+     "CLEMENTS, Katie The Greens": 149.0,
+     "Informal votes": 99.0,
+     "Total votes polled": 1456.0
+    }
+   },
+   {
+    "booth": "Mildura City Central",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 29.0,
+     "COOPER, Guy One Nation Victoria": 279.0,
+     "NAYEF, Renee Victorian Socialists": 21.0,
+     "BENHAM, Jade The Nationals": 360.0,
+     "FRIES, Vanessa Animal Justice Party": 15.0,
+     "ZIGOURAS, Stella Australian Labor Party": 66.0,
+     "CLEMENTS, Katie The Greens": 96.0,
+     "Informal votes": 74.0,
+     "Total votes polled": 940.0
+    }
+   },
+   {
+    "booth": "Mildura Deakin",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 8.0,
+     "COOPER, Guy One Nation Victoria": 172.0,
+     "NAYEF, Renee Victorian Socialists": 14.0,
+     "BENHAM, Jade The Nationals": 171.0,
+     "FRIES, Vanessa Animal Justice Party": 13.0,
+     "ZIGOURAS, Stella Australian Labor Party": 43.0,
+     "CLEMENTS, Katie The Greens": 72.0,
+     "Informal votes": 34.0,
+     "Total votes polled": 527.0
+    }
+   },
+   {
+    "booth": "Mildura Ranfurly",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 13.0,
+     "COOPER, Guy One Nation Victoria": 204.0,
+     "NAYEF, Renee Victorian Socialists": 9.0,
+     "BENHAM, Jade The Nationals": 272.0,
+     "FRIES, Vanessa Animal Justice Party": 4.0,
+     "ZIGOURAS, Stella Australian Labor Party": 47.0,
+     "CLEMENTS, Katie The Greens": 71.0,
+     "Informal votes": 41.0,
+     "Total votes polled": 661.0
+    }
+   },
+   {
+    "booth": "Mildura South",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 27.0,
+     "COOPER, Guy One Nation Victoria": 204.0,
+     "NAYEF, Renee Victorian Socialists": 10.0,
+     "BENHAM, Jade The Nationals": 195.0,
+     "FRIES, Vanessa Animal Justice Party": 9.0,
+     "ZIGOURAS, Stella Australian Labor Party": 27.0,
+     "CLEMENTS, Katie The Greens": 55.0,
+     "Informal votes": 20.0,
+     "Total votes polled": 547.0
+    }
+   },
+   {
+    "booth": "Mildura West",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 14.0,
+     "COOPER, Guy One Nation Victoria": 188.0,
+     "NAYEF, Renee Victorian Socialists": 15.0,
+     "BENHAM, Jade The Nationals": 254.0,
+     "FRIES, Vanessa Animal Justice Party": 13.0,
+     "ZIGOURAS, Stella Australian Labor Party": 49.0,
+     "CLEMENTS, Katie The Greens": 103.0,
+     "Informal votes": 26.0,
+     "Total votes polled": 662.0
+    }
+   },
+   {
+    "booth": "Murrayville",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 3.0,
+     "COOPER, Guy One Nation Victoria": 76.0,
+     "NAYEF, Renee Victorian Socialists": 1.0,
+     "BENHAM, Jade The Nationals": 85.0,
+     "FRIES, Vanessa Animal Justice Party": 1.0,
+     "ZIGOURAS, Stella Australian Labor Party": 5.0,
+     "CLEMENTS, Katie The Greens": 9.0,
+     "Informal votes": 0.0,
+     "Total votes polled": 180.0
+    }
+   },
+   {
+    "booth": "Nandaly",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 0.0,
+     "COOPER, Guy One Nation Victoria": 10.0,
+     "NAYEF, Renee Victorian Socialists": 1.0,
+     "BENHAM, Jade The Nationals": 15.0,
+     "FRIES, Vanessa Animal Justice Party": 0.0,
+     "ZIGOURAS, Stella Australian Labor Party": 1.0,
+     "CLEMENTS, Katie The Greens": 0.0,
+     "Informal votes": 0.0,
+     "Total votes polled": 27.0
+    }
+   },
+   {
+    "booth": "Nangiloc",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 2.0,
+     "COOPER, Guy One Nation Victoria": 76.0,
+     "NAYEF, Renee Victorian Socialists": 0.0,
+     "BENHAM, Jade The Nationals": 61.0,
+     "FRIES, Vanessa Animal Justice Party": 4.0,
+     "ZIGOURAS, Stella Australian Labor Party": 14.0,
+     "CLEMENTS, Katie The Greens": 12.0,
+     "Informal votes": 12.0,
+     "Total votes polled": 181.0
+    }
+   },
+   {
+    "booth": "Nichols Point",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 1.0,
+     "COOPER, Guy One Nation Victoria": 116.0,
+     "NAYEF, Renee Victorian Socialists": 5.0,
+     "BENHAM, Jade The Nationals": 211.0,
+     "FRIES, Vanessa Animal Justice Party": 1.0,
+     "ZIGOURAS, Stella Australian Labor Party": 20.0,
+     "CLEMENTS, Katie The Greens": 32.0,
+     "Informal votes": 12.0,
+     "Total votes polled": 398.0
+    }
+   },
+   {
+    "booth": "Ouyen",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 4.0,
+     "COOPER, Guy One Nation Victoria": 236.0,
+     "NAYEF, Renee Victorian Socialists": 6.0,
+     "BENHAM, Jade The Nationals": 293.0,
+     "FRIES, Vanessa Animal Justice Party": 8.0,
+     "ZIGOURAS, Stella Australian Labor Party": 23.0,
+     "CLEMENTS, Katie The Greens": 24.0,
+     "Informal votes": 59.0,
+     "Total votes polled": 653.0
+    }
+   },
+   {
+    "booth": "Piangil",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 3.0,
+     "COOPER, Guy One Nation Victoria": 60.0,
+     "NAYEF, Renee Victorian Socialists": 1.0,
+     "BENHAM, Jade The Nationals": 50.0,
+     "FRIES, Vanessa Animal Justice Party": 0.0,
+     "ZIGOURAS, Stella Australian Labor Party": 3.0,
+     "CLEMENTS, Katie The Greens": 3.0,
+     "Informal votes": 14.0,
+     "Total votes polled": 134.0
+    }
+   },
+   {
+    "booth": "Red Cliffs",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 24.0,
+     "COOPER, Guy One Nation Victoria": 437.0,
+     "NAYEF, Renee Victorian Socialists": 14.0,
+     "BENHAM, Jade The Nationals": 259.0,
+     "FRIES, Vanessa Animal Justice Party": 9.0,
+     "ZIGOURAS, Stella Australian Labor Party": 53.0,
+     "CLEMENTS, Katie The Greens": 97.0,
+     "Informal votes": 58.0,
+     "Total votes polled": 951.0
+    }
+   },
+   {
+    "booth": "Robinvale",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 35.0,
+     "COOPER, Guy One Nation Victoria": 260.0,
+     "NAYEF, Renee Victorian Socialists": 11.0,
+     "BENHAM, Jade The Nationals": 372.0,
+     "FRIES, Vanessa Animal Justice Party": 7.0,
+     "ZIGOURAS, Stella Australian Labor Party": 44.0,
+     "CLEMENTS, Katie The Greens": 37.0,
+     "Informal votes": 88.0,
+     "Total votes polled": 854.0
+    }
+   },
+   {
+    "booth": "Sea Lake",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 7.0,
+     "COOPER, Guy One Nation Victoria": 118.0,
+     "NAYEF, Renee Victorian Socialists": 3.0,
+     "BENHAM, Jade The Nationals": 130.0,
+     "FRIES, Vanessa Animal Justice Party": 3.0,
+     "ZIGOURAS, Stella Australian Labor Party": 14.0,
+     "CLEMENTS, Katie The Greens": 9.0,
+     "Informal votes": 19.0,
+     "Total votes polled": 303.0
+    }
+   },
+   {
+    "booth": "Speed",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 0.0,
+     "COOPER, Guy One Nation Victoria": 26.0,
+     "NAYEF, Renee Victorian Socialists": 0.0,
+     "BENHAM, Jade The Nationals": 14.0,
+     "FRIES, Vanessa Animal Justice Party": 0.0,
+     "ZIGOURAS, Stella Australian Labor Party": 0.0,
+     "CLEMENTS, Katie The Greens": 1.0,
+     "Informal votes": 1.0,
+     "Total votes polled": 42.0
+    }
+   },
+   {
+    "booth": "Underbool",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 3.0,
+     "COOPER, Guy One Nation Victoria": 45.0,
+     "NAYEF, Renee Victorian Socialists": 4.0,
+     "BENHAM, Jade The Nationals": 81.0,
+     "FRIES, Vanessa Animal Justice Party": 2.0,
+     "ZIGOURAS, Stella Australian Labor Party": 4.0,
+     "CLEMENTS, Katie The Greens": 5.0,
+     "Informal votes": 7.0,
+     "Total votes polled": 151.0
+    }
+   },
+   {
+    "booth": "Wemen",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 2.0,
+     "COOPER, Guy One Nation Victoria": 14.0,
+     "NAYEF, Renee Victorian Socialists": 0.0,
+     "BENHAM, Jade The Nationals": 21.0,
+     "FRIES, Vanessa Animal Justice Party": 1.0,
+     "ZIGOURAS, Stella Australian Labor Party": 2.0,
+     "CLEMENTS, Katie The Greens": 2.0,
+     "Informal votes": 2.0,
+     "Total votes polled": 44.0
+    }
+   },
+   {
+    "booth": "Woomelang",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 0.0,
+     "COOPER, Guy One Nation Victoria": 66.0,
+     "NAYEF, Renee Victorian Socialists": 0.0,
+     "BENHAM, Jade The Nationals": 76.0,
+     "FRIES, Vanessa Animal Justice Party": 2.0,
+     "ZIGOURAS, Stella Australian Labor Party": 10.0,
+     "CLEMENTS, Katie The Greens": 6.0,
+     "Informal votes": 5.0,
+     "Total votes polled": 165.0
+    }
+   },
+   {
+    "booth": "Wycheproof",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 6.0,
+     "COOPER, Guy One Nation Victoria": 139.0,
+     "NAYEF, Renee Victorian Socialists": 4.0,
+     "BENHAM, Jade The Nationals": 220.0,
+     "FRIES, Vanessa Animal Justice Party": 3.0,
+     "ZIGOURAS, Stella Australian Labor Party": 19.0,
+     "CLEMENTS, Katie The Greens": 28.0,
+     "Informal votes": 30.0,
+     "Total votes polled": 449.0
+    }
+   },
+   {
+    "booth": "Ordinary votes total",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 334.0,
+     "COOPER, Guy One Nation Victoria": 5804.0,
+     "NAYEF, Renee Victorian Socialists": 181.0,
+     "BENHAM, Jade The Nationals": 5818.0,
+     "FRIES, Vanessa Animal Justice Party": 183.0,
+     "ZIGOURAS, Stella Australian Labor Party": 834.0,
+     "CLEMENTS, Katie The Greens": 1146.0,
+     "Informal votes": 901.0,
+     "Total votes polled": 15201.0
+    }
+   },
+   {
+    "booth": "Early voting centres",
+    "values": {}
+   },
+   {
+    "booth": "Mildura - EVC 1",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 138.0,
+     "COOPER, Guy One Nation Victoria": 2784.0,
+     "NAYEF, Renee Victorian Socialists": 64.0,
+     "BENHAM, Jade The Nationals": 3896.0,
+     "FRIES, Vanessa Animal Justice Party": 83.0,
+     "ZIGOURAS, Stella Australian Labor Party": 469.0,
+     "CLEMENTS, Katie The Greens": 690.0,
+     "Informal votes": 413.0,
+     "Total votes polled": 8537.0
+    }
+   },
+   {
+    "booth": "Mildura - EVC 2",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 207.0,
+     "COOPER, Guy One Nation Victoria": 5025.0,
+     "NAYEF, Renee Victorian Socialists": 78.0,
+     "BENHAM, Jade The Nationals": 4906.0,
+     "FRIES, Vanessa Animal Justice Party": 148.0,
+     "ZIGOURAS, Stella Australian Labor Party": 646.0,
+     "CLEMENTS, Katie The Greens": 726.0,
+     "Informal votes": 651.0,
+     "Total votes polled": 12387.0
+    }
+   },
+   {
+    "booth": "Mildura - MEVC",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 25.0,
+     "COOPER, Guy One Nation Victoria": 148.0,
+     "NAYEF, Renee Victorian Socialists": 8.0,
+     "BENHAM, Jade The Nationals": 239.0,
+     "FRIES, Vanessa Animal Justice Party": 10.0,
+     "ZIGOURAS, Stella Australian Labor Party": 76.0,
+     "CLEMENTS, Katie The Greens": 35.0,
+     "Informal votes": 39.0,
+     "Total votes polled": 580.0
+    }
+   },
+   {
+    "booth": "Other early votes",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 0.0,
+     "COOPER, Guy One Nation Victoria": 0.0,
+     "NAYEF, Renee Victorian Socialists": 0.0,
+     "BENHAM, Jade The Nationals": 0.0,
+     "FRIES, Vanessa Animal Justice Party": 0.0,
+     "ZIGOURAS, Stella Australian Labor Party": 0.0,
+     "CLEMENTS, Katie The Greens": 0.0,
+     "Informal votes": 0.0,
+     "Total votes polled": 0.0
+    }
+   },
+   {
+    "booth": "Early votes total",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 370.0,
+     "COOPER, Guy One Nation Victoria": 7957.0,
+     "NAYEF, Renee Victorian Socialists": 150.0,
+     "BENHAM, Jade The Nationals": 9041.0,
+     "FRIES, Vanessa Animal Justice Party": 241.0,
+     "ZIGOURAS, Stella Australian Labor Party": 1191.0,
+     "CLEMENTS, Katie The Greens": 1451.0,
+     "Informal votes": 1103.0,
+     "Total votes polled": 21504.0
+    }
+   },
+   {
+    "booth": "Declaration votes",
+    "values": {}
+   },
+   {
+    "booth": "Absent votes",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 0.0,
+     "COOPER, Guy One Nation Victoria": 0.0,
+     "NAYEF, Renee Victorian Socialists": 0.0,
+     "BENHAM, Jade The Nationals": 0.0,
+     "FRIES, Vanessa Animal Justice Party": 0.0,
+     "ZIGOURAS, Stella Australian Labor Party": 0.0,
+     "CLEMENTS, Katie The Greens": 0.0,
+     "Informal votes": 0.0,
+     "Total votes polled": 0.0
+    }
+   },
+   {
+    "booth": "Marked as voted votes",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 0.0,
+     "COOPER, Guy One Nation Victoria": 0.0,
+     "NAYEF, Renee Victorian Socialists": 0.0,
+     "BENHAM, Jade The Nationals": 0.0,
+     "FRIES, Vanessa Animal Justice Party": 0.0,
+     "ZIGOURAS, Stella Australian Labor Party": 0.0,
+     "CLEMENTS, Katie The Greens": 0.0,
+     "Informal votes": 0.0,
+     "Total votes polled": 0.0
+    }
+   },
+   {
+    "booth": "Postal votes",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 2.0,
+     "COOPER, Guy One Nation Victoria": 95.0,
+     "NAYEF, Renee Victorian Socialists": 0.0,
+     "BENHAM, Jade The Nationals": 132.0,
+     "FRIES, Vanessa Animal Justice Party": 5.0,
+     "ZIGOURAS, Stella Australian Labor Party": 35.0,
+     "CLEMENTS, Katie The Greens": 15.0,
+     "Informal votes": 15.0,
+     "Total votes polled": 299.0
+    }
+   },
+   {
+    "booth": "Provisional votes",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 0.0,
+     "COOPER, Guy One Nation Victoria": 0.0,
+     "NAYEF, Renee Victorian Socialists": 0.0,
+     "BENHAM, Jade The Nationals": 0.0,
+     "FRIES, Vanessa Animal Justice Party": 0.0,
+     "ZIGOURAS, Stella Australian Labor Party": 0.0,
+     "CLEMENTS, Katie The Greens": 0.0,
+     "Informal votes": 0.0,
+     "Total votes polled": 0.0
+    }
+   },
+   {
+    "booth": "Declaration votes total",
+    "values": {
+     "NTAHOMVUKIYE, Joselyne Family First": 2.0,
+     "COOPER, Guy One Nation Victoria": 95.0,
+     "NAYEF, Renee Victorian Socialists": 0.0,
+     "BENHAM, Jade The Nationals": 132.0,
+     "FRIES, Vanessa Animal Justice Party": 5.0,
+     "ZIGOURAS, Stella Australian Labor Party": 35.0,
+     "CLEMENTS, Katie The Greens": 15.0,
+     "Informal votes": 15.0,
+     "Total votes polled": 299.0
+    }
+   }
+  ]
+ },
+ "booths_tcp": {
+  "columns": [
+   "COOPER, Guy One Nation Victoria",
+   "BENHAM, Jade The Nationals",
+   "Miss-sorts",
+   "Informal votes",
+   "Total votes polled"
+  ],
+  "rows": [
+   {
+    "booth": "Total two candidate preferred votes",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 9537.0,
+     "BENHAM, Jade The Nationals": 13124.0,
+     "Miss-sorts": 17.0,
+     "Informal votes": 1344.0,
+     "Total votes polled": 24022.0
+    }
+   },
+   {
+    "booth": "Percentage of formal vote polled by candidate",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 42.09,
+     "BENHAM, Jade The Nationals": 57.91
+    }
+   },
+   {
+    "booth": "Ordinary votes",
+    "values": {}
+   },
+   {
+    "booth": "Berriwillock",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 32.0,
+     "BENHAM, Jade The Nationals": 50.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 2.0,
+     "Total votes polled": 84.0
+    }
+   },
+   {
+    "booth": "Beulah",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 100.0,
+     "BENHAM, Jade The Nationals": 80.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 8.0,
+     "Total votes polled": 188.0
+    }
+   },
+   {
+    "booth": "Birchip",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 220.0,
+     "BENHAM, Jade The Nationals": 267.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 36.0,
+     "Total votes polled": 523.0
+    }
+   },
+   {
+    "booth": "Boundary Bend",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 45.0,
+     "BENHAM, Jade The Nationals": 15.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 4.0,
+     "Total votes polled": 64.0
+    }
+   },
+   {
+    "booth": "Cabarita",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 187.0,
+     "BENHAM, Jade The Nationals": 263.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 17.0,
+     "Total votes polled": 467.0
+    }
+   },
+   {
+    "booth": "Cardross",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 243.0,
+     "BENHAM, Jade The Nationals": 178.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 13.0,
+     "Total votes polled": 434.0
+    }
+   },
+   {
+    "booth": "Charlton",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 0.0,
+     "BENHAM, Jade The Nationals": 0.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 0.0,
+     "Total votes polled": 0.0
+    }
+   },
+   {
+    "booth": "Cullulleraine",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 35.0,
+     "BENHAM, Jade The Nationals": 23.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 0.0,
+     "Total votes polled": 58.0
+    }
+   },
+   {
+    "booth": "Donald",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 362.0,
+     "BENHAM, Jade The Nationals": 363.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 39.0,
+     "Total votes polled": 764.0
+    }
+   },
+   {
+    "booth": "Hopetoun",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 180.0,
+     "BENHAM, Jade The Nationals": 192.0,
+     "Miss-sorts": 1.0,
+     "Informal votes": 17.0,
+     "Total votes polled": 390.0
+    }
+   },
+   {
+    "booth": "Irymple",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 370.0,
+     "BENHAM, Jade The Nationals": 469.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 58.0,
+     "Total votes polled": 897.0
+    }
+   },
+   {
+    "booth": "Koorlong",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 136.0,
+     "BENHAM, Jade The Nationals": 118.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 13.0,
+     "Total votes polled": 267.0
+    }
+   },
+   {
+    "booth": "Manangatang",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 66.0,
+     "BENHAM, Jade The Nationals": 89.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 13.0,
+     "Total votes polled": 168.0
+    }
+   },
+   {
+    "booth": "Merbein",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 494.0,
+     "BENHAM, Jade The Nationals": 427.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 56.0,
+     "Total votes polled": 977.0
+    }
+   },
+   {
+    "booth": "Mildura",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 669.0,
+     "BENHAM, Jade The Nationals": 688.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 99.0,
+     "Total votes polled": 1456.0
+    }
+   },
+   {
+    "booth": "Mildura City Central",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 343.0,
+     "BENHAM, Jade The Nationals": 523.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 74.0,
+     "Total votes polled": 940.0
+    }
+   },
+   {
+    "booth": "Mildura Deakin",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 195.0,
+     "BENHAM, Jade The Nationals": 296.0,
+     "Miss-sorts": 2.0,
+     "Informal votes": 34.0,
+     "Total votes polled": 527.0
+    }
+   },
+   {
+    "booth": "Mildura Ranfurly",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 229.0,
+     "BENHAM, Jade The Nationals": 391.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 41.0,
+     "Total votes polled": 661.0
+    }
+   },
+   {
+    "booth": "Mildura South",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 235.0,
+     "BENHAM, Jade The Nationals": 292.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 20.0,
+     "Total votes polled": 547.0
+    }
+   },
+   {
+    "booth": "Mildura West",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 225.0,
+     "BENHAM, Jade The Nationals": 411.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 26.0,
+     "Total votes polled": 662.0
+    }
+   },
+   {
+    "booth": "Murrayville",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 80.0,
+     "BENHAM, Jade The Nationals": 87.0,
+     "Miss-sorts": 13.0,
+     "Informal votes": 0.0,
+     "Total votes polled": 180.0
+    }
+   },
+   {
+    "booth": "Nandaly",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 10.0,
+     "BENHAM, Jade The Nationals": 17.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 0.0,
+     "Total votes polled": 27.0
+    }
+   },
+   {
+    "booth": "Nangiloc",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 87.0,
+     "BENHAM, Jade The Nationals": 82.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 12.0,
+     "Total votes polled": 181.0
+    }
+   },
+   {
+    "booth": "Nichols Point",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 121.0,
+     "BENHAM, Jade The Nationals": 265.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 12.0,
+     "Total votes polled": 398.0
+    }
+   },
+   {
+    "booth": "Ouyen",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 252.0,
+     "BENHAM, Jade The Nationals": 342.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 59.0,
+     "Total votes polled": 653.0
+    }
+   },
+   {
+    "booth": "Piangil",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 63.0,
+     "BENHAM, Jade The Nationals": 57.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 14.0,
+     "Total votes polled": 134.0
+    }
+   },
+   {
+    "booth": "Red Cliffs",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 481.0,
+     "BENHAM, Jade The Nationals": 412.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 58.0,
+     "Total votes polled": 951.0
+    }
+   },
+   {
+    "booth": "Robinvale",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 311.0,
+     "BENHAM, Jade The Nationals": 455.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 88.0,
+     "Total votes polled": 854.0
+    }
+   },
+   {
+    "booth": "Sea Lake",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 131.0,
+     "BENHAM, Jade The Nationals": 153.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 19.0,
+     "Total votes polled": 303.0
+    }
+   },
+   {
+    "booth": "Speed",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 26.0,
+     "BENHAM, Jade The Nationals": 15.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 1.0,
+     "Total votes polled": 42.0
+    }
+   },
+   {
+    "booth": "Underbool",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 49.0,
+     "BENHAM, Jade The Nationals": 95.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 7.0,
+     "Total votes polled": 151.0
+    }
+   },
+   {
+    "booth": "Wemen",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 17.0,
+     "BENHAM, Jade The Nationals": 25.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 2.0,
+     "Total votes polled": 44.0
+    }
+   },
+   {
+    "booth": "Woomelang",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 69.0,
+     "BENHAM, Jade The Nationals": 91.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 5.0,
+     "Total votes polled": 165.0
+    }
+   },
+   {
+    "booth": "Wycheproof",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 150.0,
+     "BENHAM, Jade The Nationals": 269.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 30.0,
+     "Total votes polled": 449.0
+    }
+   },
+   {
+    "booth": "Ordinary votes total",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 6213.0,
+     "BENHAM, Jade The Nationals": 7500.0,
+     "Miss-sorts": 16.0,
+     "Informal votes": 877.0,
+     "Total votes polled": 14606.0
+    }
+   },
+   {
+    "booth": "Early voting centres",
+    "values": {}
+   },
+   {
+    "booth": "Mildura - EVC 1",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 3044.0,
+     "BENHAM, Jade The Nationals": 5080.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 413.0,
+     "Total votes polled": 8537.0
+    }
+   },
+   {
+    "booth": "Mildura - EVC 2",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 0.0,
+     "BENHAM, Jade The Nationals": 0.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 0.0,
+     "Total votes polled": 0.0
+    }
+   },
+   {
+    "booth": "Mildura - MEVC",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 176.0,
+     "BENHAM, Jade The Nationals": 364.0,
+     "Miss-sorts": 1.0,
+     "Informal votes": 39.0,
+     "Total votes polled": 580.0
+    }
+   },
+   {
+    "booth": "Other early votes",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 0.0,
+     "BENHAM, Jade The Nationals": 0.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 0.0,
+     "Total votes polled": 0.0
+    }
+   },
+   {
+    "booth": "Early votes total",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 3220.0,
+     "BENHAM, Jade The Nationals": 5444.0,
+     "Miss-sorts": 1.0,
+     "Informal votes": 452.0,
+     "Total votes polled": 9117.0
+    }
+   },
+   {
+    "booth": "Declaration votes",
+    "values": {}
+   },
+   {
+    "booth": "Absent votes",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 0.0,
+     "BENHAM, Jade The Nationals": 0.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 0.0,
+     "Total votes polled": 0.0
+    }
+   },
+   {
+    "booth": "Marked as voted votes",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 0.0,
+     "BENHAM, Jade The Nationals": 0.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 0.0,
+     "Total votes polled": 0.0
+    }
+   },
+   {
+    "booth": "Postal votes",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 104.0,
+     "BENHAM, Jade The Nationals": 180.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 15.0,
+     "Total votes polled": 299.0
+    }
+   },
+   {
+    "booth": "Provisional votes",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 0.0,
+     "BENHAM, Jade The Nationals": 0.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 0.0,
+     "Total votes polled": 0.0
+    }
+   },
+   {
+    "booth": "Declaration votes total",
+    "values": {
+     "COOPER, Guy One Nation Victoria": 104.0,
+     "BENHAM, Jade The Nationals": 180.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 15.0,
+     "Total votes polled": 299.0
+    }
+   }
+  ]
  }
 }
