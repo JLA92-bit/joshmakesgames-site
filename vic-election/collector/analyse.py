@@ -494,10 +494,7 @@ def main():
         mf = None
         if s["status"] == "ok" and s["on"].get("flow") is not None and s.get("tcp"):
             mf = s["on"]["flow"] / 100
-        live = model.project_seat(s, None)
-        if live and mf is not None:
-            a = live["final"][0]["code"]
-            live = model.project_seat(s, mf if a == "ON" else 1 - mf) if "ON" in [f["code"] for f in live["final"]] else live
+        live = model.project_seat(s, mf)
         proj = model.blend(live, prior, s.get("counted_pct"))
         s["prior"] = {k: prior[k] for k in ("winner", "win_prob", "final", "primary")} if prior else None
         if proj and s.get("tcp") and len(s["tcp"]) == 2 and proj.get("basis") != "pre-count estimate":

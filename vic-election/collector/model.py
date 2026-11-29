@@ -87,10 +87,12 @@ def project_seat(seat: dict, measured_flow: dict | None) -> dict | None:
         wgt = 0.25 + 0.6 * cover
         pa = wgt * va + (1 - wgt) * pa
         basis = "VEC preference count + model"
-        if measured_flow is not None:  # share of 'other' votes flowing to finalist a
+        if measured_flow is not None and "ON" in (a["code"], b["code"]):
+            # measured_flow is the measured share of other candidates' votes going to One Nation
+            share_a = measured_flow if a["code"] == "ON" else 1 - measured_flow
             others = 100 - next(p["pct"] for p in prim if p["candidate"] == a["candidate"]) - \
                 next(p["pct"] for p in prim if p["candidate"] == b["candidate"])
-            pf = next(p["pct"] for p in prim if p["candidate"] == a["candidate"]) + measured_flow * others
+            pf = next(p["pct"] for p in prim if p["candidate"] == a["candidate"]) + share_a * others
             pa = 0.7 * pf + 0.3 * pa
             basis = "measured preference flow"
     c = min(1.0, (seat.get("counted_pct") or 0) / 70)
