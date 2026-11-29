@@ -3,9 +3,9 @@
  "name": "Bass",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/bass-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T08:25:01+00:00",
+ "fetched_at": "2026-11-29T08:28:02+00:00",
  "title": "Bass District results | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 19:20:02",
+ "last_updated": "Sunday, 29 November 2026 19:25:03",
  "enrolment": 57998,
  "formal": 36442,
  "informal": 1047,
@@ -54,14 +54,14 @@
   {
    "candidate": "SCHELLEKENS, Nikole",
    "party": "One Nation Victoria",
-   "votes": 13167,
-   "pct": 36.63
+   "votes": 13339,
+   "pct": 36.62
   },
   {
    "candidate": "HALSTEAD, Rochelle",
    "party": "Liberal",
-   "votes": 22775,
-   "pct": 63.37
+   "votes": 23086,
+   "pct": 63.38
   }
  ],
  "links": {
@@ -598,18 +598,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "SCHELLEKENS, Nikole One Nation Victoria": 13167.0,
-     "HALSTEAD, Rochelle Liberal": 22775.0,
+     "SCHELLEKENS, Nikole One Nation Victoria": 13339.0,
+     "HALSTEAD, Rochelle Liberal": 23086.0,
      "Miss-sorts": 17.0,
-     "Informal votes": 1036.0,
-     "Total votes polled": 36995.0
+     "Informal votes": 1047.0,
+     "Total votes polled": 37489.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "SCHELLEKENS, Nikole One Nation Victoria": 36.63,
-     "HALSTEAD, Rochelle Liberal": 63.37
+     "SCHELLEKENS, Nikole One Nation Victoria": 36.62,
+     "HALSTEAD, Rochelle Liberal": 63.38
     }
    },
    {
@@ -957,11 +957,11 @@
    {
     "booth": "Postal votes",
     "values": {
-     "SCHELLEKENS, Nikole One Nation Victoria": 840.0,
-     "HALSTEAD, Rochelle Liberal": 1609.0,
+     "SCHELLEKENS, Nikole One Nation Victoria": 1012.0,
+     "HALSTEAD, Rochelle Liberal": 1920.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 29.0,
-     "Total votes polled": 2478.0
+     "Informal votes": 40.0,
+     "Total votes polled": 2972.0
     }
    },
    {
@@ -977,11 +977,11 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "SCHELLEKENS, Nikole One Nation Victoria": 840.0,
-     "HALSTEAD, Rochelle Liberal": 1609.0,
+     "SCHELLEKENS, Nikole One Nation Victoria": 1012.0,
+     "HALSTEAD, Rochelle Liberal": 1920.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 29.0,
-     "Total votes polled": 2478.0
+     "Informal votes": 40.0,
+     "Total votes polled": 2972.0
     }
    }
   ]
