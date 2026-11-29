@@ -3,9 +3,9 @@
  "name": "Sunbury",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/sunbury-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T08:13:32+00:00",
+ "fetched_at": "2026-11-29T08:16:32+00:00",
  "title": "Sunbury election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 19:10:13",
+ "last_updated": "Sunday, 29 November 2026 19:15:12",
  "enrolment": 51664,
  "formal": 27292,
  "informal": 1938,
@@ -84,14 +84,14 @@
   {
    "candidate": "DABROWSKI, Elita",
    "party": "One Nation Victoria",
-   "votes": 15848,
-   "pct": 60.16
+   "votes": 16465,
+   "pct": 60.36
   },
   {
    "candidate": "BULL, Josh",
    "party": "Australian Labor Party",
-   "votes": 10495,
-   "pct": 39.84
+   "votes": 10811,
+   "pct": 39.64
   }
  ],
  "links": {
@@ -661,18 +661,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "DABROWSKI, Elita One Nation Victoria": 15848.0,
-     "BULL, Josh Australian Labor Party": 10495.0,
+     "DABROWSKI, Elita One Nation Victoria": 16465.0,
+     "BULL, Josh Australian Labor Party": 10811.0,
      "Miss-sorts": 16.0,
-     "Informal votes": 1892.0,
-     "Total votes polled": 28251.0
+     "Informal votes": 1938.0,
+     "Total votes polled": 29230.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "DABROWSKI, Elita One Nation Victoria": 60.16,
-     "BULL, Josh Australian Labor Party": 39.84
+     "DABROWSKI, Elita One Nation Victoria": 60.36,
+     "BULL, Josh Australian Labor Party": 39.64
     }
    },
    {
@@ -866,21 +866,21 @@
    {
     "booth": "Sunbury - EVC 3",
     "values": {
-     "DABROWSKI, Elita One Nation Victoria": 0.0,
-     "BULL, Josh Australian Labor Party": 0.0,
+     "DABROWSKI, Elita One Nation Victoria": 575.0,
+     "BULL, Josh Australian Labor Party": 259.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 37.0,
+     "Total votes polled": 871.0
     }
    },
    {
     "booth": "Sunbury - MEVC",
     "values": {
-     "DABROWSKI, Elita One Nation Victoria": 0.0,
-     "BULL, Josh Australian Labor Party": 0.0,
+     "DABROWSKI, Elita One Nation Victoria": 42.0,
+     "BULL, Josh Australian Labor Party": 57.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 9.0,
+     "Total votes polled": 108.0
     }
    },
    {
@@ -896,11 +896,11 @@
    {
     "booth": "Early votes total",
     "values": {
-     "DABROWSKI, Elita One Nation Victoria": 7179.0,
-     "BULL, Josh Australian Labor Party": 4328.0,
+     "DABROWSKI, Elita One Nation Victoria": 7796.0,
+     "BULL, Josh Australian Labor Party": 4644.0,
      "Miss-sorts": 6.0,
-     "Informal votes": 718.0,
-     "Total votes polled": 12231.0
+     "Informal votes": 764.0,
+     "Total votes polled": 13210.0
     }
    },
    {
