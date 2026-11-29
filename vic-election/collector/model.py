@@ -286,3 +286,187 @@ def blend(live: dict | None, prior: dict | None, counted_pct: float | None) -> d
                basis=live["basis"] if w > 0.85 else f"{live['basis']}, blended with pre-count estimate")
     out["live_weight"] = round(w, 2)
     return out
+
+
+# ================================================================ calibrated count simulation (v2)
+#
+# 1. Calibrate: tune how strongly each group of voters preferences One Nation, and how strongly Greens
+#    voters preference Labor, so the modelled preference count matches the VEC's real two-candidate
+#    counts across every seat that has one.
+# 2. Simulate: for each of N runs, draw statewide errors (One Nation preference strength, One Nation
+#    primary drift), then in every seat add noise for the uncounted vote and run the full exclusion
+#    count. Who finishes third is therefore uncertain too, which decides seats like Melton.
+# 3. Where the simulated final two matches the VEC's preference count, the real count is blended in,
+#    weighted by how much of the vote it covers.
+
+LEFT, RIGHT = {"ALP", "GRN"}, {"LIB", "NAT", "OTH", "IND"}
+
+
+def scores_with(params: dict) -> dict:
+    sc = {k: dict(v) for k, v in PREF_SCORES.items()}
+    for origin, row in sc.items():
+        if origin == "ON":
+            continue
+        row["ON"] *= params["on_left"] if origin in LEFT else params["on_right"]
+    sc["GRN"]["ALP"] *= params["grn_alp"]
+    for origin in ("LIB", "NAT", "ON", "OTH"):  # right-leaning voters choosing between Greens and Labor
+        sc[origin]["GRN"] *= params.get("right_grn", 1.0)
+    return sc
+
+
+def irv_fast(cands: list, sc: dict, keep: set | None = None):
+    """cands: [(name, code, votes)]. Returns ((name_a, code_a, pct_a), (name_b, code_b, pct_b)) top first."""
+    live = [[n, c, {c: float(v)}] for n, c, v in cands if v > 0]
+    if len(live) < 2:
+        return None
+    while len(live) > 2:
+        live.sort(key=lambda x: ((keep is not None and x[0] in keep), sum(x[2].values())), reverse=True)
+        out = live.pop()
+        for origin, v in out[2].items():
+            row = sc.get(origin, sc["OTH"])
+            w = [row.get(x[1], 3.0) for x in live]
+            t = sum(w)
+            for x, wi in zip(live, w):
+                x[2][origin] = x[2].get(origin, 0.0) + v * wi / t
+    a, b = live
+    va, vb = sum(a[2].values()), sum(b[2].values())
+    pa = 100 * va / (va + vb)
+    return ((a[0], a[1], pa), (b[0], b[1], 100 - pa)) if pa >= 50 else ((b[0], b[1], 100 - pa), (a[0], a[1], pa))
+
+
+def _cands(seat):
+    return [(p["candidate"], p["code"], p["pct"]) for p in seat.get("primary") or []]
+
+
+def calibrate(seats: list) -> dict:
+    data = []
+    for s in seats:
+        t = s.get("tcp") or []
+        cov = (s.get("tcp_share_counted") or 0) / 100
+        if s.get("status") == "ok" and len(t) == 2 and cov >= 0.3:
+            data.append((_cands(s), {t[0]["candidate"], t[1]["candidate"]}, t[0]["candidate"], t[0]["pct"], cov,
+                         "ON" in (t[0]["code"], t[1]["code"])))
+    params = {"on_left": 1.0, "on_right": 1.0, "grn_alp": 1.0, "right_grn": 1.0}
+    if len(data) < 5:
+        return dict(params, seats_used=len(data), rmse=None)
+
+    def err(p):
+        sc = scores_with(p)
+        e = n = 0.0
+        for cands, pair, a_name, a_pct, cov, _ in data:
+            r = irv_fast(cands, sc, keep=pair)
+            if not r:
+                continue
+            ma = r[0][2] if r[0][0] == a_name else r[1][2]
+            e += cov * (ma - a_pct) ** 2
+            n += cov
+        return (e / n) ** 0.5 if n else 99
+    grid = {"on_left": [0.03, 0.06, 0.1, 0.15, 0.2, 0.3, 0.45, 0.7, 1.0, 1.4, 2.0],
+            "on_right": [0.3, 0.45, 0.6, 0.7, 0.8, 0.9, 1.0, 1.15, 1.3, 1.7, 2.2, 3.0],
+            "grn_alp": [0.5, 0.7, 0.85, 1.0, 1.2, 1.4, 2.0, 2.8],
+            "right_grn": [0.5, 0.8, 1.0, 1.3, 1.7, 2.2, 3.0, 4.0, 5.5]}
+    best = err(params)
+    for _ in range(3):  # coordinate descent over the grid
+        for k, vals in grid.items():
+            for v in vals:
+                trial = dict(params, **{k: v})
+                e = err(trial)
+                if e < best:
+                    best, params = e, trial
+    return dict(params, seats_used=len(data), rmse=round(best, 2))
+
+
+def simulate_count(seats: list, priors: dict, params: dict, progress: float, n: int = 1500, seed: int = 11):
+    rng = random.Random(seed)
+    prep = []
+    for s in seats:
+        live = _cands(s) if s.get("status") == "ok" else []
+        c = min(1.0, (s.get("counted_pct") or 0) / 88)           # share of expected turnout counted
+        pr = priors.get(s["slug"]) or {}
+        if pr and c < 0.3:  # early: mix in the pre-count estimate by party
+            w = (c / 0.3) ** 0.7
+            tot = {}
+            for nme, code, v in live:
+                tot[code] = tot.get(code, 0) + v
+            live = [(nme, code, w * v + (1 - w) * pr.get(code, 0) * v / tot[code]) for nme, code, v in live] if live else \
+                [(NAMES_FOR_PRIOR.get(k, k), k, v) for k, v in pr.items()]
+        t = s.get("tcp") or []
+        vec = None
+        if len(t) == 2 and s.get("status") == "ok":
+            vec = ({t[0]["candidate"], t[1]["candidate"]}, t[0]["candidate"], t[0]["pct"],
+                   (s.get("tcp_share_counted") or 0) / 100)
+        prep.append({"slug": s["slug"], "cands": live, "c": c, "vec": vec, "declared": s.get("elected"),
+                     "leader": s.get("leader")})
+    keys = ["ON", "LIB", "NAT", "ALP", "GRN", "IND", "OTH"]
+    seat_wins = [dict() for _ in prep]
+    seat_pairs = [dict() for _ in prep]
+    tallies = {k: [] for k in keys}
+    out = {"coalition_majority": 0, "on_kingmaker": 0, "on_majority": 0, "labor_majority": 0,
+           "labor_with_greens": 0, "hung": 0, "on_leads_right": 0}
+    for _ in range(n):
+        g_on = rng.gauss(0, 0.18)
+        p = {"on_left": params["on_left"] * math.exp(g_on + rng.gauss(0, 0.1)),
+             "on_right": params["on_right"] * math.exp(g_on + rng.gauss(0, 0.1)),
+             "grn_alp": params["grn_alp"] * math.exp(rng.gauss(0, 0.12)),
+             "right_grn": params.get("right_grn", 1.0) * math.exp(rng.gauss(0, 0.12))}
+        sc = scores_with(p)
+        on_shift = rng.gauss(0, 0.6 + 1.5 * (1 - progress))
+        t = dict.fromkeys(keys, 0)
+        for i, sp in enumerate(prep):
+            if sp["declared"] or not sp["cands"]:
+                w = sp["leader"] or "OTH"
+            else:
+                sd = 0.4 + 3.0 * (1 - sp["c"])
+                cands = [(nme, code, max(0.01, v + rng.gauss(0, sd * math.sqrt(max(v, 1) / 25))
+                                         + (on_shift * (1 - sp["c"]) if code == "ON" else 0)))
+                         for nme, code, v in sp["cands"]]
+                r = irv_fast(cands, sc)
+                if not r:
+                    continue
+                (na, ca, pa), (nb, cb, _) = r
+                if sp["vec"] and {na, nb} == sp["vec"][0]:
+                    pair, vname, vpct, cov = sp["vec"]
+                    va = vpct if vname == na else 100 - vpct
+                    wv = 0.2 + 0.75 * cov * min(1.0, sp["c"] * 1.4)
+                    pa = wv * va + (1 - wv) * pa + rng.gauss(0, 0.5 + 3.5 * (1 - cov * sp["c"]))
+                w = ca if pa >= 50 else cb
+                key = (ca, cb) if ca < cb else (cb, ca)
+                seat_pairs[i][key] = seat_pairs[i].get(key, 0) + 1
+            seat_wins[i][w] = seat_wins[i].get(w, 0) + 1
+            t[w if w in t else "OTH"] += 1
+        for k in keys:
+            tallies[k].append(t[k])
+        coal = t["LIB"] + t["NAT"]
+        if t["ON"] >= 45:
+            out["on_majority"] += 1
+        elif coal >= 45:
+            out["coalition_majority"] += 1
+        elif coal + t["ON"] >= 45:
+            out["on_kingmaker"] += 1
+            if t["ON"] > coal:
+                out["on_leads_right"] += 1
+        elif t["ALP"] >= 45:
+            out["labor_majority"] += 1
+        elif t["ALP"] + t["GRN"] >= 45:
+            out["labor_with_greens"] += 1
+        else:
+            out["hung"] += 1
+
+    def pctl(xs, q):
+        xs = sorted(xs)
+        return xs[min(len(xs) - 1, int(q * len(xs)))]
+    seats_dist = {k: {"mean": round(sum(v) / n, 1), "p10": pctl(v, .1), "p50": pctl(v, .5), "p90": pctl(v, .9)}
+                  for k, v in tallies.items() if max(v) > 0}
+    hist = {}
+    for x in tallies["ON"]:
+        hist[x] = hist.get(x, 0) + 1
+    per_seat = {}
+    for sp, wins, pairs in zip(prep, seat_wins, seat_pairs):
+        tot = sum(wins.values()) or 1
+        probs = {k: v / tot for k, v in wins.items()}
+        per_seat[sp["slug"]] = {"probs": probs,
+                                "pair": max(pairs, key=pairs.get) if pairs else None,
+                                "pair_prob": (max(pairs.values()) / tot) if pairs else None}
+    return {"probs": {k: round(v / n, 3) for k, v in out.items()}, "seats": seats_dist,
+            "on_hist": [{"seats": k, "p": round(v / n, 3)} for k, v in sorted(hist.items())], "runs": n,
+            "per_seat": per_seat}

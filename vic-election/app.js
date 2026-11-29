@@ -226,7 +226,8 @@ function seatPage(slug){
     h += `<section class="block" style="margin-top:36px"><h2>Projected result after preferences</h2>
     <div class="duel"><div class="duel__bar"><div style="width:${fin[0].pct}%;background:${C[fin[0].code]}">${pct(fin[0].pct)}</div><div style="width:${fin[1].pct}%;background:${C[fin[1].code]}">${pct(fin[1].pct)}</div></div>
     <div class="duel__names"><span>${esc(person(fin[0].candidate))}, ${nm(fin[0].code)}</span><span>${esc(person(fin[1].candidate))}, ${nm(fin[1].code)}</span></div></div>
-    <p class="small muted" style="margin-top:8px">Based on: ${esc(p.basis)}.</p>
+    <p class="small muted" style="margin-top:8px">Based on: ${esc(p.basis)}.${p.final_two_prob!=null&&p.final_two_prob<.95?` These two finish top in ${chanceTxt(p.final_two_prob)} of simulations; the rest of the time a different candidate is knocked out third.`:''}</p>
+    ${p.probs?`<p class="small" style="margin:6px 0 0">Chance of winning: ${Object.entries(p.probs).filter(([,v])=>v>=.005).map(([k,v])=>`<span class="dot" style="background:${C[k]}"></span>${nm(k)} ${chanceTxt(v)}`).join('&nbsp;&nbsp; ')}</p>`:''}
     ${means((s.meaning||[]).map(esc))}
     ${needBlock(s)}
     </section>`;
@@ -293,9 +294,9 @@ function method(){
   <dl class="gloss">
   <dt>Where the numbers come from</dt><dd>Live counts are read from the Victorian Electoral Commission's results pages about every five minutes. The pre-election baseline uses the 2022 results for each seat (boundaries are unchanged), holders after by-elections, and the average of the final polls.</dd>
   <dt>Pre-count estimate</dt><dd>One Nation barely ran in 2022, so its vote is estimated by drawing from each party's 2022 voters at different rates (most from Nationals, Liberal and minor-right voters, least from Greens voters), scaled to its poll average${D.poll_average?` of ${D.poll_average.ON}%`:''}. Other parties are then scaled to their poll averages.</dd>
-  <dt>Preference model</dt><dd>Each seat is counted out the way the VEC does it: the lowest candidate is excluded and their votes passed on, until two remain. Votes move according to typical patterns: Greens and Labor voters put One Nation near last, while Coalition and minor-right voters prefer One Nation to Labor.</dd>
-  <dt>Live count</dt><dd>As votes come in, the model runs on real first preferences. Where the VEC has a preference count, it's blended in, and where booth data lets us measure the actual flow of preferences to One Nation, that measured flow is used. The baseline fades out as about a quarter of the roll is counted.</dd>
-  <dt>Chances and paths to power</dt><dd>Each seat gets a margin and an uncertainty that shrinks as counting goes on. The whole parliament is then simulated ${fmt(D.projection?.runs)} times, with shared statewide errors so seats move together as they do on a real night.</dd>
+  <dt>Preference model</dt><dd>Each seat is counted out the way the VEC does it: the lowest candidate is excluded and their votes passed on, until two remain. How strongly each group of voters preferences One Nation, and how Greens and Coalition voters split between Labor and the Greens, is calibrated against the VEC's real preference counts in every seat that has one${D.projection?.calibration?.rmse?` (the model currently matches them to within ${D.projection.calibration.rmse} points on average)`:''}.</dd>
+  <dt>Live count</dt><dd>The model runs on the real first preferences counted so far. Where its final two match the VEC's preference count, that real count is blended in, weighted by how much of the vote it covers. Early in the night the pre-count baseline is mixed in too, fading out as the count grows.</dd>
+  <dt>Chances and paths to power</dt><dd>The full count in every seat is simulated ${fmt(D.projection?.runs)} times. Each run adds uncertainty for the votes still to be counted and for preference strength statewide, so the order candidates are knocked out can change. That matters in three-way races, where who finishes third decides the winner.</dd>
   <dt>Balance of power</dt><dd>If the largest group is short of 45 seats, a smaller party can decide who governs, usually through a confidence-and-supply agreement or a formal coalition.</dd>
   <dt>Limits</dt><dd>Early booths are small and unrepresentative, and pre-poll and postal votes come later. Independents and local factors aren't captured well. Treat chances as estimates, not results.</dd>
   </dl>

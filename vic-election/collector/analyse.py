@@ -457,7 +457,8 @@ def headline(sim: dict) -> dict:
         t = "Labor favoured to hold on"
     else:
         t = "Too close to call"
-    sub = (f"One Nation projected to win {on['p50']} seats (likely range {on['p10']} to {on['p90']}). "
+    seats_word = "seat" if on["p50"] == 1 else "seats"
+    sub = (f"One Nation projected to win {on['p50']} {seats_word} (likely range {on['p10']} to {on['p90']}). "
            f"Chance it decides who governs: {round(100 * king)}%.")
     return {"title": t, "sub": sub}
 
@@ -491,39 +492,56 @@ def main():
                 s["swing"] = {k: r1(live.get(k, 0) - b["primary"].get(k, 0))
                               for k in set(live) | set(b["primary"]) if live.get(k, 0) or b["primary"].get(k, 0) > 1}
         prior = model.project_prior(priors.get(s["slug"]))
-        mf = None
-        if s["status"] == "ok" and s["on"].get("flow") is not None and s.get("tcp"):
-            mf = s["on"]["flow"] / 100
-        live = model.project_seat(s, mf)
-        proj = model.blend(live, prior, s.get("counted_pct"))
         s["prior"] = {k: prior[k] for k in ("winner", "win_prob", "final", "primary")} if prior else None
-        if proj and s.get("tcp") and len(s["tcp"]) == 2 and proj.get("basis") != "pre-count estimate":
-            vec_pair = {t["candidate"] for t in s["tcp"]}
-            pr_pair = {f["candidate"] for f in proj["final"]}
-            if vec_pair != pr_pair:
-                new = next(f for f in proj["final"] if f["candidate"] not in vec_pair)
-                dropped = next((t for t in s["tcp"] if t["candidate"] not in pr_pair), None)
-                if dropped:
-                    s["meaning"].insert(0, f"The VEC is counting preferences between {pn(s['tcp'][0]['code'])} and "
-                                           f"{pn(s['tcp'][1]['code'])}, but {pn(new['code'])} is ahead of "
-                                           f"{pn(dropped['code'])} on first preferences. The real contest is likely "
-                                           f"{pn(proj['final'][0]['code'])} against {pn(proj['final'][1]['code'])}, "
-                                           "and the projection uses that.")
-        if proj:
-            fin = proj["final"]
-            on_p = proj["win_prob"] if proj["winner"] == "ON" else (1 - proj["win_prob"] if any(f["code"] == "ON" for f in fin) else 0.0)
-            s["projection"] = {"winner": proj["winner"], "win_prob": round(proj["win_prob"], 3),
-                               "final": [{"candidate": f["candidate"], "code": f["code"], "pct": r1(f["pct"])} for f in fin],
-                               "basis": proj["basis"], "sd": round(proj["sd"], 2), "on_win_prob": round(on_p, 3),
-                               "live_weight": proj.get("live_weight", 1.0 if proj["basis"] != "pre-count estimate" else 0.0)}
     enrol_known = [s["enrolment"] for s in seats if s.get("enrolment")]
     avg_enrol = sum(enrol_known) / len(enrol_known) if enrol_known else 50000
     counted = sum(s.get("total_votes") or 0 for s in seats)
     progress = counted / (avg_enrol * 88 * 0.88)  # ~88% turnout expected
     progress = max(0.0, min(1.0, progress))
-    sim = model.simulate(seats, progress)
-    for s in seats:  # simulate() reads the full projection; keep sd for transparency but not the heavy fields
-        pass
+    params = model.calibrate(seats)
+    sim = model.simulate_count(seats, priors, params, progress)
+    sc = model.scores_with(params)
+    for s in seats:
+        ps = sim["per_seat"].get(s["slug"]) or {}
+        probs = ps.get("probs") or {}
+        if not probs:
+            continue
+        winner = max(probs, key=probs.get)
+        if s["status"] == "ok":
+            cands = model._cands(s)
+            basis = "calibrated preference model"
+        else:
+            cands = [(model.NAMES_FOR_PRIOR.get(k, k), k, v) for k, v in (priors.get(s["slug"]) or {}).items()]
+            basis = "pre-count estimate"
+        r = model.irv_fast(cands, sc) if cands else None
+        final = []
+        if r:
+            (na, ca, pa), (nb, cb, _) = r
+            t = s.get("tcp") or []
+            if len(t) == 2 and {na, nb} == {t[0]["candidate"], t[1]["candidate"]}:
+                cov = (s.get("tcp_share_counted") or 0) / 100
+                c = min(1.0, (s.get("counted_pct") or 0) / 88)
+                va = t[0]["pct"] if t[0]["candidate"] == na else t[1]["pct"]
+                wv = 0.2 + 0.75 * cov * min(1.0, c * 1.4)
+                pa = wv * va + (1 - wv) * pa
+                basis = "VEC preference count + calibrated model"
+            elif len(t) == 2 and s["status"] == "ok":
+                dropped = next((x for x in t if x["candidate"] not in (na, nb)), None)
+                newc = ca if na not in (t[0]["candidate"], t[1]["candidate"]) else cb
+                if dropped:
+                    s["meaning"].insert(0, f"The VEC is counting preferences between {pn(t[0]['code'])} and "
+                                           f"{pn(t[1]['code'])}, but the full count is likely to end with "
+                                           f"{pn(ca)} against {pn(cb)}, because {pn(dropped['code'])} is likely to be "
+                                           f"excluded first. The projection simulates that full count.")
+            if pa < 50:
+                (na, ca), (nb, cb), pa = (nb, cb), (na, ca), 100 - pa
+            final = [{"candidate": na, "code": ca, "pct": r1(pa)}, {"candidate": nb, "code": cb, "pct": r1(100 - pa)}]
+        s["projection"] = {"winner": winner, "win_prob": round(probs[winner], 3), "final": final,
+                           "probs": {k: round(v, 3) for k, v in sorted(probs.items(), key=lambda kv: -kv[1])},
+                           "basis": basis, "on_win_prob": round(probs.get("ON", 0.0), 3),
+                           "final_two_prob": round(ps.get("pair_prob") or 0, 3)}
+    sim.pop("per_seat", None)
+    sim["calibration"] = params
     regions = [analyse_region(s, rrecs.get(s)) for s in REGION_SLUGS]
     sw = statewide(seats)
     ptp = paths_to_power(seats)
