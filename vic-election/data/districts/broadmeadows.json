@@ -3,91 +3,89 @@
  "name": "Broadmeadows",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/broadmeadows-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T21:04:12+00:00",
+ "fetched_at": "2026-11-29T03:57:57+00:00",
  "title": "Broadmeadows election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 04:00:47",
+ "last_updated": "Sunday, 29 November 2026 14:55:02",
  "enrolment": 51575,
- "formal": 24465,
- "informal": 2620,
- "total_votes": 27085,
- "counted_pct": 52.52,
- "notes": [
-  "Close Back to Results by district Home Results 2026 state election results District election page Results by district Broadmeadows District results Broadmeadows District results Listen Provisional results Last updated: Sunday, 29 November 2026 04:00:47 These results are provisional."
- ],
+ "formal": 25855,
+ "informal": 2718,
+ "total_votes": 28573,
+ "counted_pct": 55.4,
+ "notes": [],
  "primary": [
   {
    "candidate": "YOLBULAN, Mutullah Can",
    "party": "Victorian Socialists",
-   "votes": 1951,
-   "pct": 7.97
+   "votes": 1991,
+   "pct": 7.7
   },
   {
    "candidate": "EL YOUSSEF, Mohamad",
    "party": "",
-   "votes": 366,
-   "pct": 1.5
+   "votes": 392,
+   "pct": 1.52
   },
   {
    "candidate": "DUZOVA, Baris",
    "party": "Liberal",
-   "votes": 4626,
-   "pct": 18.91
+   "votes": 4999,
+   "pct": 19.33
   },
   {
    "candidate": "NASIM, Maryam",
    "party": "The Greens",
-   "votes": 4157,
-   "pct": 16.99
+   "votes": 4284,
+   "pct": 16.57
   },
   {
    "candidate": "ELMUSTAPHA, Mohamad",
    "party": "",
-   "votes": 581,
-   "pct": 2.37
+   "votes": 606,
+   "pct": 2.34
   },
   {
    "candidate": "MATTHEWS-WARD, Kathleen",
    "party": "Australian Labor Party",
-   "votes": 6669,
-   "pct": 27.26
+   "votes": 7081,
+   "pct": 27.39
   },
   {
    "candidate": "WILSON, Russell",
    "party": "Family First",
-   "votes": 441,
-   "pct": 1.8
+   "votes": 477,
+   "pct": 1.84
   },
   {
    "candidate": "KEIRS, Ethan",
    "party": "One Nation Victoria",
-   "votes": 4201,
-   "pct": 17.17
+   "votes": 4497,
+   "pct": 17.39
   },
   {
    "candidate": "UNICOMB, Rachel",
    "party": "Animal Justice Party",
-   "votes": 364,
+   "votes": 384,
    "pct": 1.49
   },
   {
    "candidate": "BOLTON, Sue",
    "party": "Socialist Alliance",
-   "votes": 1109,
-   "pct": 4.53
+   "votes": 1144,
+   "pct": 4.42
   }
  ],
  "tcp": [
   {
    "candidate": "DUZOVA, Baris",
    "party": "Liberal",
-   "votes": 10551,
-   "pct": 43.21
+   "votes": 11351,
+   "pct": 43.98
   },
   {
    "candidate": "MATTHEWS-WARD, Kathleen",
    "party": "Australian Labor Party",
-   "votes": 13868,
-   "pct": 56.79
+   "votes": 14458,
+   "pct": 56.02
   }
  ],
  "links": {

@@ -3,63 +3,63 @@
  "name": "Narre Warren South",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/narre-warren-south-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T23:43:29+00:00",
+ "fetched_at": "2026-11-29T03:58:15+00:00",
  "title": "Narre Warren South election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 10:40:09",
+ "last_updated": "Sunday, 29 November 2026 14:55:08",
  "enrolment": 57195,
- "formal": 31239,
- "informal": 2341,
- "total_votes": 33580,
- "counted_pct": 58.71,
+ "formal": 32952,
+ "informal": 2389,
+ "total_votes": 35341,
+ "counted_pct": 61.79,
  "notes": [],
  "primary": [
   {
    "candidate": "McCRACKEN, Bailey",
    "party": "Victorian Socialists",
-   "votes": 740,
-   "pct": 2.37
+   "votes": 771,
+   "pct": 2.34
   },
   {
    "candidate": "CURRIE, Alan",
    "party": "Family First",
-   "votes": 770,
-   "pct": 2.46
+   "votes": 826,
+   "pct": 2.51
   },
   {
    "candidate": "HAMMOND, Trevor",
    "party": "One Nation Victoria",
-   "votes": 6904,
-   "pct": 22.1
+   "votes": 7342,
+   "pct": 22.28
   },
   {
    "candidate": "DENKER, Lydia",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 349,
-   "pct": 1.12
+   "votes": 364,
+   "pct": 1.1
   },
   {
    "candidate": "WATSON, Scott",
    "party": "",
-   "votes": 1179,
+   "votes": 1243,
    "pct": 3.77
   },
   {
    "candidate": "NAMBU, Jill",
    "party": "The Greens",
-   "votes": 4397,
-   "pct": 14.08
+   "votes": 4537,
+   "pct": 13.77
   },
   {
    "candidate": "KOOMEN, Stefan",
    "party": "Australian Labor Party",
-   "votes": 9046,
-   "pct": 28.96
+   "votes": 9421,
+   "pct": 28.59
   },
   {
    "candidate": "PETERSON, Norliah",
    "party": "Liberal",
-   "votes": 7854,
-   "pct": 25.14
+   "votes": 8448,
+   "pct": 25.64
   }
  ],
  "tcp": [
@@ -97,29 +97,29 @@
    {
     "booth": "Total first preference votes",
     "values": {
-     "McCRACKEN, Bailey Victorian Socialists": 740.0,
-     "CURRIE, Alan Family First": 770.0,
-     "HAMMOND, Trevor One Nation Victoria": 6904.0,
-     "DENKER, Lydia Libertarian (formerly Liberal Democrats)": 349.0,
-     "WATSON, Scott": 1179.0,
-     "NAMBU, Jill The Greens": 4397.0,
-     "KOOMEN, Stefan Australian Labor Party": 9046.0,
-     "PETERSON, Norliah Liberal": 7854.0,
-     "Informal votes": 2341.0,
-     "Total votes polled": 33580.0
+     "McCRACKEN, Bailey Victorian Socialists": 771.0,
+     "CURRIE, Alan Family First": 826.0,
+     "HAMMOND, Trevor One Nation Victoria": 7342.0,
+     "DENKER, Lydia Libertarian (formerly Liberal Democrats)": 364.0,
+     "WATSON, Scott": 1243.0,
+     "NAMBU, Jill The Greens": 4537.0,
+     "KOOMEN, Stefan Australian Labor Party": 9421.0,
+     "PETERSON, Norliah Liberal": 8448.0,
+     "Informal votes": 2389.0,
+     "Total votes polled": 35341.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "McCRACKEN, Bailey Victorian Socialists": 2.37,
-     "CURRIE, Alan Family First": 2.46,
-     "HAMMOND, Trevor One Nation Victoria": 22.1,
-     "DENKER, Lydia Libertarian (formerly Liberal Democrats)": 1.12,
+     "McCRACKEN, Bailey Victorian Socialists": 2.34,
+     "CURRIE, Alan Family First": 2.51,
+     "HAMMOND, Trevor One Nation Victoria": 22.28,
+     "DENKER, Lydia Libertarian (formerly Liberal Democrats)": 1.1,
      "WATSON, Scott": 3.77,
-     "NAMBU, Jill The Greens": 14.08,
-     "KOOMEN, Stefan Australian Labor Party": 28.96,
-     "PETERSON, Norliah Liberal": 25.14
+     "NAMBU, Jill The Greens": 13.77,
+     "KOOMEN, Stefan Australian Labor Party": 28.59,
+     "PETERSON, Norliah Liberal": 25.64
     }
    },
    {
@@ -557,16 +557,16 @@
    {
     "booth": "Postal votes",
     "values": {
-     "McCRACKEN, Bailey Victorian Socialists": 27.0,
-     "CURRIE, Alan Family First": 39.0,
-     "HAMMOND, Trevor One Nation Victoria": 376.0,
-     "DENKER, Lydia Libertarian (formerly Liberal Democrats)": 3.0,
-     "WATSON, Scott": 35.0,
-     "NAMBU, Jill The Greens": 110.0,
-     "KOOMEN, Stefan Australian Labor Party": 307.0,
-     "PETERSON, Norliah Liberal": 438.0,
-     "Informal votes": 41.0,
-     "Total votes polled": 1376.0
+     "McCRACKEN, Bailey Victorian Socialists": 58.0,
+     "CURRIE, Alan Family First": 95.0,
+     "HAMMOND, Trevor One Nation Victoria": 814.0,
+     "DENKER, Lydia Libertarian (formerly Liberal Democrats)": 18.0,
+     "WATSON, Scott": 99.0,
+     "NAMBU, Jill The Greens": 250.0,
+     "KOOMEN, Stefan Australian Labor Party": 682.0,
+     "PETERSON, Norliah Liberal": 1032.0,
+     "Informal votes": 89.0,
+     "Total votes polled": 3137.0
     }
    },
    {
@@ -587,16 +587,16 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "McCRACKEN, Bailey Victorian Socialists": 27.0,
-     "CURRIE, Alan Family First": 39.0,
-     "HAMMOND, Trevor One Nation Victoria": 376.0,
-     "DENKER, Lydia Libertarian (formerly Liberal Democrats)": 3.0,
-     "WATSON, Scott": 35.0,
-     "NAMBU, Jill The Greens": 110.0,
-     "KOOMEN, Stefan Australian Labor Party": 307.0,
-     "PETERSON, Norliah Liberal": 438.0,
-     "Informal votes": 41.0,
-     "Total votes polled": 1376.0
+     "McCRACKEN, Bailey Victorian Socialists": 58.0,
+     "CURRIE, Alan Family First": 95.0,
+     "HAMMOND, Trevor One Nation Victoria": 814.0,
+     "DENKER, Lydia Libertarian (formerly Liberal Democrats)": 18.0,
+     "WATSON, Scott": 99.0,
+     "NAMBU, Jill The Greens": 250.0,
+     "KOOMEN, Stefan Australian Labor Party": 682.0,
+     "PETERSON, Norliah Liberal": 1032.0,
+     "Informal votes": 89.0,
+     "Total votes polled": 3137.0
     }
    }
   ]

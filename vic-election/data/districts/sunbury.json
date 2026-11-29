@@ -3,95 +3,95 @@
  "name": "Sunbury",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/sunbury-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T23:43:46+00:00",
+ "fetched_at": "2026-11-29T03:57:45+00:00",
  "title": "Sunbury election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 10:40:13",
+ "last_updated": "Sunday, 29 November 2026 14:55:13",
  "enrolment": 51664,
- "formal": 12968,
- "informal": 1102,
- "total_votes": 14070,
- "counted_pct": 27.23,
+ "formal": 26360,
+ "informal": 1892,
+ "total_votes": 28252,
+ "counted_pct": 54.68,
  "notes": [],
  "primary": [
   {
    "candidate": "BREMNER, Adam",
    "party": "Victorian Socialists",
-   "votes": 927,
-   "pct": 7.15
+   "votes": 1725,
+   "pct": 6.54
   },
   {
    "candidate": "DABROWSKI, Elita",
    "party": "One Nation Victoria",
-   "votes": 3876,
-   "pct": 29.89
+   "votes": 7986,
+   "pct": 30.3
   },
   {
    "candidate": "VINE, Geoff",
    "party": "The West Party",
-   "votes": 76,
+   "votes": 156,
    "pct": 0.59
   },
   {
    "candidate": "COTTOM, Simmone",
    "party": "Liberal",
-   "votes": 3511,
-   "pct": 27.07
+   "votes": 7806,
+   "pct": 29.61
   },
   {
    "candidate": "BULL, Josh",
    "party": "Australian Labor Party",
-   "votes": 2374,
-   "pct": 18.31
+   "votes": 4665,
+   "pct": 17.7
   },
   {
    "candidate": "MOHR, Rohanna",
    "party": "Animal Justice Party",
-   "votes": 229,
-   "pct": 1.77
+   "votes": 438,
+   "pct": 1.66
   },
   {
    "candidate": "BETHI, Bhasker Reddy",
    "party": "The Republican",
-   "votes": 21,
-   "pct": 0.16
+   "votes": 32,
+   "pct": 0.12
   },
   {
    "candidate": "STAFFORD, John",
    "party": "Labour DLP",
-   "votes": 108,
-   "pct": 0.83
+   "votes": 216,
+   "pct": 0.82
   },
   {
    "candidate": "MEDCRAFT, Steve Jack",
    "party": "",
-   "votes": 150,
-   "pct": 1.16
+   "votes": 311,
+   "pct": 1.18
   },
   {
    "candidate": "GRANGER-BROWN, Lauren",
    "party": "The Greens",
-   "votes": 1406,
-   "pct": 10.84
+   "votes": 2522,
+   "pct": 9.57
   },
   {
    "candidate": "BATRES, Elmer",
    "party": "Family First",
-   "votes": 290,
-   "pct": 2.24
+   "votes": 503,
+   "pct": 1.91
   }
  ],
  "tcp": [
   {
    "candidate": "DABROWSKI, Elita",
    "party": "One Nation Victoria",
-   "votes": 7454,
-   "pct": 57.52
+   "votes": 14633,
+   "pct": 59.81
   },
   {
    "candidate": "BULL, Josh",
    "party": "Australian Labor Party",
-   "votes": 5504,
-   "pct": 42.48
+   "votes": 9832,
+   "pct": 40.19
   }
  ],
  "links": {
@@ -118,35 +118,35 @@
    {
     "booth": "Total first preference votes",
     "values": {
-     "BREMNER, Adam Victorian Socialists": 927.0,
-     "DABROWSKI, Elita One Nation Victoria": 3876.0,
-     "VINE, Geoff The West Party": 76.0,
-     "COTTOM, Simmone Liberal": 3511.0,
-     "BULL, Josh Australian Labor Party": 2374.0,
-     "MOHR, Rohanna Animal Justice Party": 229.0,
-     "BETHI, Bhasker Reddy The Republican": 21.0,
-     "STAFFORD, John Labour DLP": 108.0,
-     "MEDCRAFT, Steve Jack": 150.0,
-     "GRANGER BROWN, Lauren": 1406.0,
-     "BATRES, Elmer Family First": 290.0,
-     "Informal votes": 1102.0,
-     "Total votes polled": 14070.0
+     "BREMNER, Adam Victorian Socialists": 1725.0,
+     "DABROWSKI, Elita One Nation Victoria": 7986.0,
+     "VINE, Geoff The West Party": 156.0,
+     "COTTOM, Simmone Liberal": 7806.0,
+     "BULL, Josh Australian Labor Party": 4665.0,
+     "MOHR, Rohanna Animal Justice Party": 438.0,
+     "BETHI, Bhasker Reddy The Republican": 32.0,
+     "STAFFORD, John Labour DLP": 216.0,
+     "MEDCRAFT, Steve Jack": 311.0,
+     "GRANGER BROWN, Lauren": 2522.0,
+     "BATRES, Elmer Family First": 503.0,
+     "Informal votes": 1892.0,
+     "Total votes polled": 28252.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "BREMNER, Adam Victorian Socialists": 7.15,
-     "DABROWSKI, Elita One Nation Victoria": 29.89,
+     "BREMNER, Adam Victorian Socialists": 6.54,
+     "DABROWSKI, Elita One Nation Victoria": 30.3,
      "VINE, Geoff The West Party": 0.59,
-     "COTTOM, Simmone Liberal": 27.07,
-     "BULL, Josh Australian Labor Party": 18.31,
-     "MOHR, Rohanna Animal Justice Party": 1.77,
-     "BETHI, Bhasker Reddy The Republican": 0.16,
-     "STAFFORD, John Labour DLP": 0.83,
-     "MEDCRAFT, Steve Jack": 1.16,
-     "GRANGER BROWN, Lauren": 10.84,
-     "BATRES, Elmer Family First": 2.24
+     "COTTOM, Simmone Liberal": 29.61,
+     "BULL, Josh Australian Labor Party": 17.7,
+     "MOHR, Rohanna Animal Justice Party": 1.66,
+     "BETHI, Bhasker Reddy The Republican": 0.12,
+     "STAFFORD, John Labour DLP": 0.82,
+     "MEDCRAFT, Steve Jack": 1.18,
+     "GRANGER BROWN, Lauren": 9.57,
+     "BATRES, Elmer Family First": 1.91
     }
    },
    {
@@ -448,19 +448,19 @@
    {
     "booth": "Sunbury - EVC 1",
     "values": {
-     "BREMNER, Adam Victorian Socialists": 0.0,
-     "DABROWSKI, Elita One Nation Victoria": 0.0,
-     "VINE, Geoff The West Party": 0.0,
-     "COTTOM, Simmone Liberal": 0.0,
-     "BULL, Josh Australian Labor Party": 0.0,
-     "MOHR, Rohanna Animal Justice Party": 0.0,
-     "BETHI, Bhasker Reddy The Republican": 0.0,
-     "STAFFORD, John Labour DLP": 0.0,
-     "MEDCRAFT, Steve Jack": 0.0,
-     "GRANGER BROWN, Lauren": 0.0,
-     "BATRES, Elmer Family First": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "BREMNER, Adam Victorian Socialists": 737.0,
+     "DABROWSKI, Elita One Nation Victoria": 3508.0,
+     "VINE, Geoff The West Party": 74.0,
+     "COTTOM, Simmone Liberal": 3667.0,
+     "BULL, Josh Australian Labor Party": 1959.0,
+     "MOHR, Rohanna Animal Justice Party": 168.0,
+     "BETHI, Bhasker Reddy The Republican": 8.0,
+     "STAFFORD, John Labour DLP": 93.0,
+     "MEDCRAFT, Steve Jack": 141.0,
+     "GRANGER BROWN, Lauren": 976.0,
+     "BATRES, Elmer Family First": 182.0,
+     "Informal votes": 718.0,
+     "Total votes polled": 12231.0
     }
    },
    {
@@ -538,19 +538,19 @@
    {
     "booth": "Early votes total",
     "values": {
-     "BREMNER, Adam Victorian Socialists": 0.0,
-     "DABROWSKI, Elita One Nation Victoria": 0.0,
-     "VINE, Geoff The West Party": 0.0,
-     "COTTOM, Simmone Liberal": 0.0,
-     "BULL, Josh Australian Labor Party": 0.0,
-     "MOHR, Rohanna Animal Justice Party": 0.0,
-     "BETHI, Bhasker Reddy The Republican": 0.0,
-     "STAFFORD, John Labour DLP": 0.0,
-     "MEDCRAFT, Steve Jack": 0.0,
-     "GRANGER BROWN, Lauren": 0.0,
-     "BATRES, Elmer Family First": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "BREMNER, Adam Victorian Socialists": 737.0,
+     "DABROWSKI, Elita One Nation Victoria": 3508.0,
+     "VINE, Geoff The West Party": 74.0,
+     "COTTOM, Simmone Liberal": 3667.0,
+     "BULL, Josh Australian Labor Party": 1959.0,
+     "MOHR, Rohanna Animal Justice Party": 168.0,
+     "BETHI, Bhasker Reddy The Republican": 8.0,
+     "STAFFORD, John Labour DLP": 93.0,
+     "MEDCRAFT, Steve Jack": 141.0,
+     "GRANGER BROWN, Lauren": 976.0,
+     "BATRES, Elmer Family First": 182.0,
+     "Informal votes": 718.0,
+     "Total votes polled": 12231.0
     }
    },
    {
@@ -596,19 +596,19 @@
    {
     "booth": "Postal votes",
     "values": {
-     "BREMNER, Adam Victorian Socialists": 41.0,
-     "DABROWSKI, Elita One Nation Victoria": 399.0,
-     "VINE, Geoff The West Party": 7.0,
-     "COTTOM, Simmone Liberal": 504.0,
-     "BULL, Josh Australian Labor Party": 268.0,
-     "MOHR, Rohanna Animal Justice Party": 32.0,
-     "BETHI, Bhasker Reddy The Republican": 2.0,
-     "STAFFORD, John Labour DLP": 14.0,
-     "MEDCRAFT, Steve Jack": 21.0,
-     "GRANGER BROWN, Lauren": 85.0,
-     "BATRES, Elmer Family First": 41.0,
-     "Informal votes": 63.0,
-     "Total votes polled": 1477.0
+     "BREMNER, Adam Victorian Socialists": 102.0,
+     "DABROWSKI, Elita One Nation Victoria": 1001.0,
+     "VINE, Geoff The West Party": 13.0,
+     "COTTOM, Simmone Liberal": 1132.0,
+     "BULL, Josh Australian Labor Party": 600.0,
+     "MOHR, Rohanna Animal Justice Party": 73.0,
+     "BETHI, Bhasker Reddy The Republican": 5.0,
+     "STAFFORD, John Labour DLP": 29.0,
+     "MEDCRAFT, Steve Jack": 41.0,
+     "GRANGER BROWN, Lauren": 225.0,
+     "BATRES, Elmer Family First": 72.0,
+     "Informal votes": 135.0,
+     "Total votes polled": 3428.0
     }
    },
    {
@@ -632,19 +632,19 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "BREMNER, Adam Victorian Socialists": 41.0,
-     "DABROWSKI, Elita One Nation Victoria": 399.0,
-     "VINE, Geoff The West Party": 7.0,
-     "COTTOM, Simmone Liberal": 504.0,
-     "BULL, Josh Australian Labor Party": 268.0,
-     "MOHR, Rohanna Animal Justice Party": 32.0,
-     "BETHI, Bhasker Reddy The Republican": 2.0,
-     "STAFFORD, John Labour DLP": 14.0,
-     "MEDCRAFT, Steve Jack": 21.0,
-     "GRANGER BROWN, Lauren": 85.0,
-     "BATRES, Elmer Family First": 41.0,
-     "Informal votes": 63.0,
-     "Total votes polled": 1477.0
+     "BREMNER, Adam Victorian Socialists": 102.0,
+     "DABROWSKI, Elita One Nation Victoria": 1001.0,
+     "VINE, Geoff The West Party": 13.0,
+     "COTTOM, Simmone Liberal": 1132.0,
+     "BULL, Josh Australian Labor Party": 600.0,
+     "MOHR, Rohanna Animal Justice Party": 73.0,
+     "BETHI, Bhasker Reddy The Republican": 5.0,
+     "STAFFORD, John Labour DLP": 29.0,
+     "MEDCRAFT, Steve Jack": 41.0,
+     "GRANGER BROWN, Lauren": 225.0,
+     "BATRES, Elmer Family First": 72.0,
+     "Informal votes": 135.0,
+     "Total votes polled": 3428.0
     }
    }
   ]
@@ -661,18 +661,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "DABROWSKI, Elita One Nation Victoria": 7454.0,
-     "BULL, Josh Australian Labor Party": 5504.0,
-     "Miss-sorts": 10.0,
-     "Informal votes": 1102.0,
-     "Total votes polled": 14070.0
+     "DABROWSKI, Elita One Nation Victoria": 14633.0,
+     "BULL, Josh Australian Labor Party": 9832.0,
+     "Miss-sorts": 16.0,
+     "Informal votes": 1820.0,
+     "Total votes polled": 26301.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "DABROWSKI, Elita One Nation Victoria": 57.52,
-     "BULL, Josh Australian Labor Party": 42.48
+     "DABROWSKI, Elita One Nation Victoria": 59.81,
+     "BULL, Josh Australian Labor Party": 40.19
     }
    },
    {
@@ -846,11 +846,11 @@
    {
     "booth": "Sunbury - EVC 1",
     "values": {
-     "DABROWSKI, Elita One Nation Victoria": 0.0,
-     "BULL, Josh Australian Labor Party": 0.0,
-     "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "DABROWSKI, Elita One Nation Victoria": 7179.0,
+     "BULL, Josh Australian Labor Party": 4328.0,
+     "Miss-sorts": 6.0,
+     "Informal votes": 718.0,
+     "Total votes polled": 12231.0
     }
    },
    {
@@ -896,11 +896,11 @@
    {
     "booth": "Early votes total",
     "values": {
-     "DABROWSKI, Elita One Nation Victoria": 0.0,
-     "BULL, Josh Australian Labor Party": 0.0,
-     "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "DABROWSKI, Elita One Nation Victoria": 7179.0,
+     "BULL, Josh Australian Labor Party": 4328.0,
+     "Miss-sorts": 6.0,
+     "Informal votes": 718.0,
+     "Total votes polled": 12231.0
     }
    },
    {

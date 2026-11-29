@@ -3,101 +3,101 @@
  "name": "Tarneit",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/tarneit-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T23:44:25+00:00",
+ "fetched_at": "2026-11-29T03:58:26+00:00",
  "title": "Tarneit election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 10:40:13",
+ "last_updated": "Sunday, 29 November 2026 14:55:13",
  "enrolment": 60755,
- "formal": 14675,
- "informal": 1634,
- "total_votes": 16309,
- "counted_pct": 26.84,
+ "formal": 39828,
+ "informal": 3703,
+ "total_votes": 43531,
+ "counted_pct": 71.65,
  "notes": [],
  "primary": [
   {
    "candidate": "MOINUDDIN, Aijaz",
    "party": "",
-   "votes": 208,
-   "pct": 1.42
+   "votes": 528,
+   "pct": 1.33
   },
   {
    "candidate": "WIGHT, Dylan",
    "party": "Australian Labor Party",
-   "votes": 3212,
-   "pct": 21.89
+   "votes": 8724,
+   "pct": 21.9
   },
   {
    "candidate": "ISLAM, SM Zaberul",
    "party": "",
-   "votes": 87,
-   "pct": 0.59
+   "votes": 197,
+   "pct": 0.49
   },
   {
    "candidate": "ELSBURY, Andrew",
    "party": "The West Party",
-   "votes": 551,
-   "pct": 3.75
+   "votes": 1631,
+   "pct": 4.1
   },
   {
    "candidate": "VAN KEULEN, Leah",
    "party": "Victorian Socialists",
-   "votes": 701,
-   "pct": 4.78
+   "votes": 1737,
+   "pct": 4.36
   },
   {
    "candidate": "NIYONGABIRE, Horizana",
    "party": "Family First",
-   "votes": 288,
-   "pct": 1.96
+   "votes": 767,
+   "pct": 1.93
   },
   {
    "candidate": "AHMED, Rahima Ibrahim",
    "party": "",
-   "votes": 94,
-   "pct": 0.64
+   "votes": 195,
+   "pct": 0.49
   },
   {
    "candidate": "RAHN, Maurita",
    "party": "Animal Justice Party",
-   "votes": 150,
-   "pct": 1.02
+   "votes": 359,
+   "pct": 0.9
   },
   {
    "candidate": "VILLAGONZALO, Walter",
    "party": "One Nation Victoria",
-   "votes": 2752,
-   "pct": 18.75
+   "votes": 7839,
+   "pct": 19.68
   },
   {
    "candidate": "RIFAI, A. Raheem",
    "party": "The Greens",
-   "votes": 2738,
-   "pct": 18.66
+   "votes": 6300,
+   "pct": 15.82
   },
   {
    "candidate": "UPPARLAPALLE, Venkat Ram",
    "party": "Liberal",
-   "votes": 3806,
-   "pct": 25.94
+   "votes": 11299,
+   "pct": 28.37
   },
   {
    "candidate": "SUDHAGANI, Sindhu",
    "party": "The Republican",
-   "votes": 88,
-   "pct": 0.6
+   "votes": 252,
+   "pct": 0.63
   }
  ],
  "tcp": [
   {
    "candidate": "WIGHT, Dylan",
    "party": "Australian Labor Party",
-   "votes": 6644,
-   "pct": 48.36
+   "votes": 17665,
+   "pct": 45.52
   },
   {
    "candidate": "UPPARLAPALLE, Venkat Ram",
    "party": "Liberal",
-   "votes": 7094,
-   "pct": 51.64
+   "votes": 21139,
+   "pct": 54.48
   }
  ],
  "links": {

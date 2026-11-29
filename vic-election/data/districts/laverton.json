@@ -3,85 +3,83 @@
  "name": "Laverton",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/laverton-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T21:04:21+00:00",
+ "fetched_at": "2026-11-29T03:58:08+00:00",
  "title": "Laverton election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 04:00:52",
+ "last_updated": "Sunday, 29 November 2026 14:55:06",
  "enrolment": 56046,
- "formal": 34157,
- "informal": 2831,
- "total_votes": 36988,
- "counted_pct": 66.0,
- "notes": [
-  "Close Back to Results by district Home Results 2026 state election results District election page Results by district Laverton District results Laverton District results Listen Provisional results Last updated: Sunday, 29 November 2026 04:00:52 These results are provisional."
- ],
+ "formal": 34751,
+ "informal": 2853,
+ "total_votes": 37604,
+ "counted_pct": 67.09,
+ "notes": [],
  "primary": [
   {
    "candidate": "NGUYEN, Lucy",
    "party": "The Greens",
-   "votes": 6277,
-   "pct": 18.38
+   "votes": 6378,
+   "pct": 18.35
   },
   {
    "candidate": "MENDELSOHN, Emma",
    "party": "The West Party",
    "votes": 588,
-   "pct": 1.72
+   "pct": 1.69
   },
   {
    "candidate": "PAREDES, Rufo",
    "party": "One Nation Victoria",
-   "votes": 4882,
-   "pct": 14.29
+   "votes": 4995,
+   "pct": 14.37
   },
   {
    "candidate": "GARCIA, Jo",
    "party": "Family First",
-   "votes": 735,
+   "votes": 748,
    "pct": 2.15
   },
   {
    "candidate": "CONNOLLY, Sarah",
    "party": "Australian Labor Party",
-   "votes": 9709,
-   "pct": 28.42
+   "votes": 9866,
+   "pct": 28.39
   },
   {
    "candidate": "MANSOURI JAJAEE, Shohre",
    "party": "Animal Justice Party",
-   "votes": 366,
-   "pct": 1.07
+   "votes": 365,
+   "pct": 1.05
   },
   {
    "candidate": "CHITTEDI, Suchithra",
    "party": "The Republican",
-   "votes": 237,
-   "pct": 0.69
+   "votes": 243,
+   "pct": 0.7
   },
   {
    "candidate": "NOUNE, Ghada",
    "party": "Liberal",
-   "votes": 9064,
-   "pct": 26.54
+   "votes": 9235,
+   "pct": 26.57
   },
   {
    "candidate": "RUDD, Van Thanh",
    "party": "Victorian Socialists",
-   "votes": 2299,
-   "pct": 6.73
+   "votes": 2333,
+   "pct": 6.71
   }
  ],
  "tcp": [
   {
    "candidate": "CONNOLLY, Sarah",
    "party": "Australian Labor Party",
-   "votes": 12077,
-   "pct": 57.9
+   "votes": 13297,
+   "pct": 56.72
   },
   {
    "candidate": "NOUNE, Ghada",
    "party": "Liberal",
-   "votes": 8783,
-   "pct": 42.1
+   "votes": 10145,
+   "pct": 43.28
   }
  ],
  "links": {

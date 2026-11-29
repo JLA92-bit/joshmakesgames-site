@@ -3,73 +3,71 @@
  "name": "Mornington",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/mornington-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T21:04:25+00:00",
+ "fetched_at": "2026-11-29T03:58:14+00:00",
  "title": "Mornington election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 04:00:54",
+ "last_updated": "Sunday, 29 November 2026 14:55:08",
  "enrolment": 50151,
- "formal": 36900,
- "informal": 1955,
- "total_votes": 38855,
- "counted_pct": 77.48,
- "notes": [
-  "Close Back to Results by district Home Results 2026 state election results District election page Results by district Mornington District results Mornington District results Listen Provisional results Last updated: Sunday, 29 November 2026 04:00:54 These results are provisional."
- ],
+ "formal": 37601,
+ "informal": 1979,
+ "total_votes": 39580,
+ "counted_pct": 78.92,
+ "notes": [],
  "primary": [
   {
    "candidate": "BROWNLIE, Gene",
    "party": "Victorian Socialists",
-   "votes": 590,
-   "pct": 1.6
+   "votes": 593,
+   "pct": 1.58
   },
   {
    "candidate": "MACDONALD, Kerry",
    "party": "Australian Labor Party",
-   "votes": 3844,
-   "pct": 10.42
+   "votes": 3933,
+   "pct": 10.46
   },
   {
    "candidate": "CREWTHER, Chris",
    "party": "Liberal",
-   "votes": 19334,
-   "pct": 52.4
+   "votes": 19804,
+   "pct": 52.67
   },
   {
    "candidate": "BEARDS, Ashli",
    "party": "One Nation Victoria",
-   "votes": 5883,
-   "pct": 15.94
+   "votes": 5962,
+   "pct": 15.86
   },
   {
    "candidate": "TITCHER, Kai",
    "party": "The Greens",
-   "votes": 3527,
-   "pct": 9.56
+   "votes": 3547,
+   "pct": 9.43
   },
   {
    "candidate": "GOFFIN, Melissa",
    "party": "",
-   "votes": 2811,
-   "pct": 7.62
+   "votes": 2842,
+   "pct": 7.56
   },
   {
    "candidate": "MAHER, Adrian",
    "party": "",
-   "votes": 911,
-   "pct": 2.47
+   "votes": 920,
+   "pct": 2.45
   }
  ],
  "tcp": [
   {
    "candidate": "CREWTHER, Chris",
    "party": "Liberal",
-   "votes": 17832,
-   "pct": 71.47
+   "votes": 26924,
+   "pct": 71.87
   },
   {
    "candidate": "GOFFIN, Melissa",
    "party": "",
-   "votes": 7117,
-   "pct": 28.53
+   "votes": 10536,
+   "pct": 28.13
   }
  ],
  "links": {

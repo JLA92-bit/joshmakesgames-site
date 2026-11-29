@@ -3,79 +3,77 @@
  "name": "Dandenong",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/dandenong-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T21:04:15+00:00",
+ "fetched_at": "2026-11-29T03:58:03+00:00",
  "title": "Dandenong election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 04:00:49",
+ "last_updated": "Sunday, 29 November 2026 14:55:04",
  "enrolment": 54251,
- "formal": 33923,
- "informal": 3774,
- "total_votes": 37697,
- "counted_pct": 69.49,
- "notes": [
-  "Close Back to Results by district Home Results 2026 state election results District election page Results by district Dandenong District results Dandenong District results Listen Provisional results Last updated: Sunday, 29 November 2026 04:00:49 These results are provisional."
- ],
+ "formal": 35415,
+ "informal": 3842,
+ "total_votes": 39257,
+ "counted_pct": 72.36,
+ "notes": [],
  "primary": [
   {
    "candidate": "BILLINGS, William",
    "party": "Liberal",
-   "votes": 8622,
-   "pct": 25.42
+   "votes": 9020,
+   "pct": 25.47
   },
   {
    "candidate": "McMAHON, Jack",
    "party": "Victorian Socialists",
-   "votes": 1008,
-   "pct": 2.97
+   "votes": 1032,
+   "pct": 2.91
   },
   {
    "candidate": "KHAN, Arshad Ali",
    "party": "",
-   "votes": 548,
-   "pct": 1.62
+   "votes": 578,
+   "pct": 1.63
   },
   {
    "candidate": "HARVEY, Jacqueline",
    "party": "Family First",
-   "votes": 951,
+   "votes": 992,
    "pct": 2.8
   },
   {
    "candidate": "WILLIAMS, Gabrielle",
    "party": "Australian Labor Party",
-   "votes": 12137,
-   "pct": 35.78
+   "votes": 12618,
+   "pct": 35.63
   },
   {
    "candidate": "FORTE, Jordan",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 344,
-   "pct": 1.01
+   "votes": 348,
+   "pct": 0.98
   },
   {
    "candidate": "D'ARCY, Catherine",
    "party": "The Greens",
-   "votes": 4717,
-   "pct": 13.91
+   "votes": 4868,
+   "pct": 13.75
   },
   {
    "candidate": "WRIGHT, Glenda",
    "party": "One Nation Victoria",
-   "votes": 5596,
-   "pct": 16.5
+   "votes": 5959,
+   "pct": 16.83
   }
  ],
  "tcp": [
   {
    "candidate": "WILLIAMS, Gabrielle",
    "party": "Australian Labor Party",
-   "votes": 12600,
-   "pct": 63.36
+   "votes": 17223,
+   "pct": 65.69
   },
   {
    "candidate": "WRIGHT, Glenda",
    "party": "One Nation Victoria",
-   "votes": 7285,
-   "pct": 36.64
+   "votes": 8996,
+   "pct": 34.31
   }
  ],
  "links": {

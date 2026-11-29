@@ -3,79 +3,77 @@
  "name": "Essendon",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/essendon-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T21:04:16+00:00",
+ "fetched_at": "2026-11-29T03:58:03+00:00",
  "title": "Essendon election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 04:00:49",
+ "last_updated": "Sunday, 29 November 2026 14:55:04",
  "enrolment": 53729,
- "formal": 26410,
- "informal": 1415,
- "total_votes": 27825,
- "counted_pct": 51.79,
- "notes": [
-  "Close Back to Results by district Home Results 2026 state election results District election page Results by district Essendon District results Essendon District results Listen Provisional results Last updated: Sunday, 29 November 2026 04:00:49 These results are provisional."
- ],
+ "formal": 36077,
+ "informal": 1822,
+ "total_votes": 37899,
+ "counted_pct": 70.54,
+ "notes": [],
  "primary": [
   {
    "candidate": "BARNES, John",
    "party": "One Nation Victoria",
-   "votes": 2595,
-   "pct": 9.83
+   "votes": 4234,
+   "pct": 11.74
   },
   {
    "candidate": "ADAMS, Ava",
    "party": "",
-   "votes": 1407,
-   "pct": 5.33
+   "votes": 1875,
+   "pct": 5.2
   },
   {
    "candidate": "LE DEUX, Tommy",
    "party": "Liberal",
-   "votes": 7160,
-   "pct": 27.11
+   "votes": 10900,
+   "pct": 30.21
   },
   {
    "candidate": "MOHAMUD, Anab",
    "party": "",
-   "votes": 149,
-   "pct": 0.56
+   "votes": 164,
+   "pct": 0.45
   },
   {
    "candidate": "THEODOSIS, Kat",
    "party": "Australian Labor Party",
-   "votes": 5337,
-   "pct": 20.21
+   "votes": 6748,
+   "pct": 18.7
   },
   {
    "candidate": "WILLIAMS, James",
    "party": "The Greens",
-   "votes": 4844,
-   "pct": 18.34
+   "votes": 5750,
+   "pct": 15.94
   },
   {
    "candidate": "YILDIZ, Oscar",
    "party": "",
-   "votes": 2397,
-   "pct": 9.08
+   "votes": 3530,
+   "pct": 9.78
   },
   {
    "candidate": "KEDEM, Michal",
    "party": "Victorian Socialists",
-   "votes": 2521,
-   "pct": 9.55
+   "votes": 2876,
+   "pct": 7.97
   }
  ],
  "tcp": [
   {
    "candidate": "LE DEUX, Tommy",
    "party": "Liberal",
-   "votes": 8078,
-   "pct": 49.4
+   "votes": 18950,
+   "pct": 52.55
   },
   {
    "candidate": "THEODOSIS, Kat",
    "party": "Australian Labor Party",
-   "votes": 8275,
-   "pct": 50.6
+   "votes": 17111,
+   "pct": 47.45
   }
  ],
  "links": {

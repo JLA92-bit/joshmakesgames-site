@@ -3,69 +3,69 @@
  "name": "Kororoit",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/kororoit-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T23:43:06+00:00",
+ "fetched_at": "2026-11-29T03:57:00+00:00",
  "title": "Kororoit election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 10:40:06",
+ "last_updated": "Sunday, 29 November 2026 14:55:06",
  "enrolment": 61816,
- "formal": 18556,
- "informal": 1760,
- "total_votes": 20316,
- "counted_pct": 32.87,
+ "formal": 20473,
+ "informal": 1826,
+ "total_votes": 22299,
+ "counted_pct": 36.07,
  "notes": [],
  "primary": [
   {
    "candidate": "SOUTHERN, Donna",
    "party": "The West Party",
-   "votes": 439,
-   "pct": 2.37
+   "votes": 488,
+   "pct": 2.38
   },
   {
    "candidate": "PATTERSON, Nick",
    "party": "Family First",
-   "votes": 719,
-   "pct": 3.87
+   "votes": 770,
+   "pct": 3.76
   },
   {
    "candidate": "MCDONALD, Joyce",
    "party": "The Greens",
-   "votes": 2023,
-   "pct": 10.9
+   "votes": 2194,
+   "pct": 10.72
   },
   {
    "candidate": "PIDI, Divya",
    "party": "The Republican",
-   "votes": 136,
-   "pct": 0.73
+   "votes": 145,
+   "pct": 0.71
   },
   {
    "candidate": "HASSAN, Rayan",
    "party": "Victorian Socialists",
-   "votes": 1111,
-   "pct": 5.99
+   "votes": 1169,
+   "pct": 5.71
   },
   {
    "candidate": "CHAKOMA, Jack",
    "party": "Liberal",
-   "votes": 4641,
-   "pct": 25.01
+   "votes": 5204,
+   "pct": 25.42
   },
   {
    "candidate": "GRIGOROVITCH, Luba",
    "party": "Australian Labor Party",
-   "votes": 5179,
-   "pct": 27.91
+   "votes": 5647,
+   "pct": 27.58
   },
   {
    "candidate": "MELNIKOV, Seva",
    "party": "One Nation Victoria",
-   "votes": 3936,
-   "pct": 21.21
+   "votes": 4438,
+   "pct": 21.68
   },
   {
    "candidate": "KANDPAL, Vasundhara",
    "party": "Animal Justice Party",
-   "votes": 372,
-   "pct": 2.0
+   "votes": 418,
+   "pct": 2.04
   }
  ],
  "tcp": [
@@ -104,31 +104,31 @@
    {
     "booth": "Total first preference votes",
     "values": {
-     "SOUTHERN, Donna The West Party": 439.0,
-     "PATTERSON, Nick Family First": 719.0,
-     "MCDONALD, Joyce The Greens": 2023.0,
-     "PIDI, Divya The Republican": 136.0,
-     "HASSAN, Rayan Victorian Socialists": 1111.0,
-     "CHAKOMA, Jack Liberal": 4641.0,
-     "GRIGOROVITCH, Luba Australian Labor Party": 5179.0,
-     "MELNIKOV, Seva One Nation Victoria": 3936.0,
-     "KANDPAL, Vasundhara Animal Justice Party": 372.0,
-     "Informal votes": 1760.0,
-     "Total votes polled": 20316.0
+     "SOUTHERN, Donna The West Party": 488.0,
+     "PATTERSON, Nick Family First": 770.0,
+     "MCDONALD, Joyce The Greens": 2194.0,
+     "PIDI, Divya The Republican": 145.0,
+     "HASSAN, Rayan Victorian Socialists": 1169.0,
+     "CHAKOMA, Jack Liberal": 5204.0,
+     "GRIGOROVITCH, Luba Australian Labor Party": 5647.0,
+     "MELNIKOV, Seva One Nation Victoria": 4438.0,
+     "KANDPAL, Vasundhara Animal Justice Party": 418.0,
+     "Informal votes": 1826.0,
+     "Total votes polled": 22299.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "SOUTHERN, Donna The West Party": 2.37,
-     "PATTERSON, Nick Family First": 3.87,
-     "MCDONALD, Joyce The Greens": 10.9,
-     "PIDI, Divya The Republican": 0.73,
-     "HASSAN, Rayan Victorian Socialists": 5.99,
-     "CHAKOMA, Jack Liberal": 25.01,
-     "GRIGOROVITCH, Luba Australian Labor Party": 27.91,
-     "MELNIKOV, Seva One Nation Victoria": 21.21,
-     "KANDPAL, Vasundhara Animal Justice Party": 2.0
+     "SOUTHERN, Donna The West Party": 2.38,
+     "PATTERSON, Nick Family First": 3.76,
+     "MCDONALD, Joyce The Greens": 10.72,
+     "PIDI, Divya The Republican": 0.71,
+     "HASSAN, Rayan Victorian Socialists": 5.71,
+     "CHAKOMA, Jack Liberal": 25.42,
+     "GRIGOROVITCH, Luba Australian Labor Party": 27.58,
+     "MELNIKOV, Seva One Nation Victoria": 21.68,
+     "KANDPAL, Vasundhara Animal Justice Party": 2.04
     }
    },
    {
@@ -578,17 +578,17 @@
    {
     "booth": "Postal votes",
     "values": {
-     "SOUTHERN, Donna The West Party": 30.0,
-     "PATTERSON, Nick Family First": 50.0,
-     "MCDONALD, Joyce The Greens": 94.0,
-     "PIDI, Divya The Republican": 4.0,
-     "HASSAN, Rayan Victorian Socialists": 22.0,
-     "CHAKOMA, Jack Liberal": 397.0,
-     "GRIGOROVITCH, Luba Australian Labor Party": 406.0,
-     "MELNIKOV, Seva One Nation Victoria": 378.0,
-     "KANDPAL, Vasundhara Animal Justice Party": 41.0,
-     "Informal votes": 61.0,
-     "Total votes polled": 1483.0
+     "SOUTHERN, Donna The West Party": 79.0,
+     "PATTERSON, Nick Family First": 101.0,
+     "MCDONALD, Joyce The Greens": 265.0,
+     "PIDI, Divya The Republican": 13.0,
+     "HASSAN, Rayan Victorian Socialists": 80.0,
+     "CHAKOMA, Jack Liberal": 960.0,
+     "GRIGOROVITCH, Luba Australian Labor Party": 874.0,
+     "MELNIKOV, Seva One Nation Victoria": 880.0,
+     "KANDPAL, Vasundhara Animal Justice Party": 87.0,
+     "Informal votes": 127.0,
+     "Total votes polled": 3466.0
     }
    },
    {
@@ -610,17 +610,17 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "SOUTHERN, Donna The West Party": 30.0,
-     "PATTERSON, Nick Family First": 50.0,
-     "MCDONALD, Joyce The Greens": 94.0,
-     "PIDI, Divya The Republican": 4.0,
-     "HASSAN, Rayan Victorian Socialists": 22.0,
-     "CHAKOMA, Jack Liberal": 397.0,
-     "GRIGOROVITCH, Luba Australian Labor Party": 406.0,
-     "MELNIKOV, Seva One Nation Victoria": 378.0,
-     "KANDPAL, Vasundhara Animal Justice Party": 41.0,
-     "Informal votes": 61.0,
-     "Total votes polled": 1483.0
+     "SOUTHERN, Donna The West Party": 79.0,
+     "PATTERSON, Nick Family First": 101.0,
+     "MCDONALD, Joyce The Greens": 265.0,
+     "PIDI, Divya The Republican": 13.0,
+     "HASSAN, Rayan Victorian Socialists": 80.0,
+     "CHAKOMA, Jack Liberal": 960.0,
+     "GRIGOROVITCH, Luba Australian Labor Party": 874.0,
+     "MELNIKOV, Seva One Nation Victoria": 880.0,
+     "KANDPAL, Vasundhara Animal Justice Party": 87.0,
+     "Informal votes": 127.0,
+     "Total votes polled": 3466.0
     }
    }
   ]

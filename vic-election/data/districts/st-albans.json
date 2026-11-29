@@ -3,13 +3,13 @@
  "name": "St Albans",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/st-albans-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T23:43:43+00:00",
+ "fetched_at": "2026-11-29T03:57:36+00:00",
  "title": "St Albans election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 10:40:13",
+ "last_updated": "Sunday, 29 November 2026 14:55:13",
  "enrolment": 47825,
- "formal": 26272,
- "informal": 2756,
- "total_votes": 29028,
+ "formal": 26268,
+ "informal": 2764,
+ "total_votes": 29032,
  "counted_pct": 60.7,
  "notes": [],
  "primary": [
@@ -23,7 +23,7 @@
    "candidate": "HUYNH, Thuc Bao",
    "party": "The Greens",
    "votes": 2883,
-   "pct": 10.97
+   "pct": 10.98
   },
   {
    "candidate": "NGUYEN, Leanna",
@@ -58,8 +58,8 @@
   {
    "candidate": "COWELL, John",
    "party": "One Nation Victoria",
-   "votes": 4406,
-   "pct": 16.77
+   "votes": 4402,
+   "pct": 16.76
   },
   {
    "candidate": "DAVINDER KAUR",
@@ -72,14 +72,14 @@
   {
    "candidate": "SULEYMAN, Natalie",
    "party": "Australian Labor Party",
-   "votes": 9313,
-   "pct": 53.83
+   "votes": 14116,
+   "pct": 53.79
   },
   {
    "candidate": "DUNSTAN, Rob",
    "party": "Liberal",
-   "votes": 7989,
-   "pct": 46.17
+   "votes": 12129,
+   "pct": 46.21
   }
  ],
  "links": {
@@ -111,23 +111,23 @@
      "DUNSTAN, Rob Liberal": 6676.0,
      "JANTEN, Kerry": 174.0,
      "HAKIZIMANA, Alex Family First": 439.0,
-     "COWELL, John One Nation Victoria": 4406.0,
+     "COWELL, John One Nation Victoria": 4402.0,
      "DAVINDER KAUR The Republican": 120.0,
-     "Informal votes": 2756.0,
-     "Total votes polled": 29028.0
+     "Informal votes": 2764.0,
+     "Total votes polled": 29032.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
      "WALKER, Luân The West Party": 4.23,
-     "HUYNH, Thuc Bao The Greens": 10.97,
+     "HUYNH, Thuc Bao The Greens": 10.98,
      "NGUYEN, Leanna Victorian Socialists": 7.53,
      "SULEYMAN, Natalie Australian Labor Party": 32.3,
      "DUNSTAN, Rob Liberal": 25.41,
      "JANTEN, Kerry": 0.66,
      "HAKIZIMANA, Alex Family First": 1.67,
-     "COWELL, John One Nation Victoria": 16.77,
+     "COWELL, John One Nation Victoria": 16.76,
      "DAVINDER KAUR The Republican": 0.46
     }
    },
@@ -373,10 +373,10 @@
      "DUNSTAN, Rob Liberal": 911.0,
      "JANTEN, Kerry": 20.0,
      "HAKIZIMANA, Alex Family First": 59.0,
-     "COWELL, John One Nation Victoria": 388.0,
+     "COWELL, John One Nation Victoria": 384.0,
      "DAVINDER KAUR The Republican": 21.0,
-     "Informal votes": 393.0,
-     "Total votes polled": 3472.0
+     "Informal votes": 401.0,
+     "Total votes polled": 3476.0
     }
    },
    {
@@ -453,10 +453,10 @@
      "DUNSTAN, Rob Liberal": 4705.0,
      "JANTEN, Kerry": 119.0,
      "HAKIZIMANA, Alex Family First": 265.0,
-     "COWELL, John One Nation Victoria": 2781.0,
+     "COWELL, John One Nation Victoria": 2777.0,
      "DAVINDER KAUR The Republican": 84.0,
-     "Informal votes": 1892.0,
-     "Total votes polled": 20209.0
+     "Informal votes": 1900.0,
+     "Total votes polled": 20213.0
     }
    },
    {
@@ -557,18 +557,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "SULEYMAN, Natalie Australian Labor Party": 9313.0,
-     "DUNSTAN, Rob Liberal": 7989.0,
-     "Miss-sorts": 18.0,
-     "Informal votes": 1837.0,
-     "Total votes polled": 19157.0
+     "SULEYMAN, Natalie Australian Labor Party": 14116.0,
+     "DUNSTAN, Rob Liberal": 12129.0,
+     "Miss-sorts": 23.0,
+     "Informal votes": 2764.0,
+     "Total votes polled": 29032.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "SULEYMAN, Natalie Australian Labor Party": 53.83,
-     "DUNSTAN, Rob Liberal": 46.17
+     "SULEYMAN, Natalie Australian Labor Party": 53.79,
+     "DUNSTAN, Rob Liberal": 46.21
     }
    },
    {
@@ -722,11 +722,11 @@
    {
     "booth": "Laverton - EVC 4",
     "values": {
-     "SULEYMAN, Natalie Australian Labor Party": 0.0,
-     "DUNSTAN, Rob Liberal": 0.0,
-     "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "SULEYMAN, Natalie Australian Labor Party": 1658.0,
+     "DUNSTAN, Rob Liberal": 1414.0,
+     "Miss-sorts": 3.0,
+     "Informal votes": 401.0,
+     "Total votes polled": 3476.0
     }
    },
    {
@@ -742,11 +742,11 @@
    {
     "booth": "St Albans - EVC 2",
     "values": {
-     "SULEYMAN, Natalie Australian Labor Party": 0.0,
-     "DUNSTAN, Rob Liberal": 0.0,
-     "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "SULEYMAN, Natalie Australian Labor Party": 3145.0,
+     "DUNSTAN, Rob Liberal": 2726.0,
+     "Miss-sorts": 2.0,
+     "Informal votes": 526.0,
+     "Total votes polled": 6399.0
     }
    },
    {
@@ -772,11 +772,11 @@
    {
     "booth": "Early votes total",
     "values": {
-     "SULEYMAN, Natalie Australian Labor Party": 5368.0,
-     "DUNSTAN, Rob Liberal": 3983.0,
-     "Miss-sorts": 14.0,
-     "Informal votes": 973.0,
-     "Total votes polled": 10338.0
+     "SULEYMAN, Natalie Australian Labor Party": 10171.0,
+     "DUNSTAN, Rob Liberal": 8123.0,
+     "Miss-sorts": 19.0,
+     "Informal votes": 1900.0,
+     "Total votes polled": 20213.0
     }
    },
    {

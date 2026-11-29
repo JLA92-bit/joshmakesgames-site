@@ -1,9 +1,9 @@
 {
- "scraped_at": "2026-11-28T23:42:47+00:00",
+ "scraped_at": "2026-11-29T03:56:40+00:00",
  "base": "/results/2026-results/district-election-page",
  "discovery_log": [],
  "errors": [],
- "iteration": 55,
+ "iteration": 56,
  "region_urls": {
   "eastern-victoria": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Eastern-Victoria-Region-results",
   "north-eastern-metropolitan": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/North-Eastern-Metropolitan-Region-results",
@@ -15,12 +15,12 @@
   "western-victoria": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Western-Victoria-Region-results"
  },
  "fetched": {
-  "hot": 17,
+  "hot": 16,
   "cold": 24,
-  "regions": 0
+  "regions": 8
  },
  "blocked_responses": 0,
  "status": "ok",
- "requests": 79,
- "seconds": 107.8
+ "requests": 84,
+ "seconds": 124.2
 }

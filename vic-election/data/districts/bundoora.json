@@ -3,79 +3,77 @@
  "name": "Bundoora",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/bundoora-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T21:04:11+00:00",
+ "fetched_at": "2026-11-29T03:57:59+00:00",
  "title": "Bundoora election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 04:00:47",
+ "last_updated": "Sunday, 29 November 2026 14:55:02",
  "enrolment": 48975,
- "formal": 33375,
- "informal": 1800,
- "total_votes": 35175,
- "counted_pct": 71.82,
- "notes": [
-  "Close Back to Results by district Home Results 2026 state election results District election page Results by district Bundoora District results Bundoora District results Listen Provisional results Last updated: Sunday, 29 November 2026 04:00:47 These results are provisional."
- ],
+ "formal": 33904,
+ "informal": 1819,
+ "total_votes": 35723,
+ "counted_pct": 72.94,
+ "notes": [],
  "primary": [
   {
    "candidate": "MURPHY-WEBSTER, Melissa",
    "party": "",
-   "votes": 927,
-   "pct": 2.78
+   "votes": 939,
+   "pct": 2.77
   },
   {
    "candidate": "LAITALA, Nina",
    "party": "The Greens",
-   "votes": 5178,
-   "pct": 15.51
+   "votes": 5226,
+   "pct": 15.41
   },
   {
    "candidate": "PARR, Chris",
    "party": "Liberal",
-   "votes": 10874,
-   "pct": 32.58
+   "votes": 11077,
+   "pct": 32.67
   },
   {
    "candidate": "WHALLEY, Bruce",
    "party": "One Nation Victoria",
-   "votes": 5946,
-   "pct": 17.82
+   "votes": 6055,
+   "pct": 17.86
   },
   {
    "candidate": "RANCIE, Rae",
    "party": "Family First",
-   "votes": 546,
+   "votes": 557,
    "pct": 1.64
   },
   {
    "candidate": "NICOLOSI, Chloe",
    "party": "Animal Justice Party",
-   "votes": 506,
-   "pct": 1.52
+   "votes": 520,
+   "pct": 1.53
   },
   {
    "candidate": "BROOKS, Colin",
    "party": "Australian Labor Party",
-   "votes": 8155,
-   "pct": 24.43
+   "votes": 8274,
+   "pct": 24.4
   },
   {
    "candidate": "SANYAL, Sagar",
    "party": "Victorian Socialists",
-   "votes": 1243,
-   "pct": 3.72
+   "votes": 1256,
+   "pct": 3.7
   }
  ],
  "tcp": [
   {
    "candidate": "PARR, Chris",
    "party": "Liberal",
-   "votes": 18425,
-   "pct": 55.24
+   "votes": 18766,
+   "pct": 55.38
   },
   {
    "candidate": "BROOKS, Colin",
    "party": "Australian Labor Party",
-   "votes": 14931,
-   "pct": 44.76
+   "votes": 15119,
+   "pct": 44.62
   }
  ],
  "links": {

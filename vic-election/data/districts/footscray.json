@@ -3,121 +3,119 @@
  "name": "Footscray",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/footscray-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T21:04:18+00:00",
+ "fetched_at": "2026-11-29T03:58:05+00:00",
  "title": "Footscray election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 04:00:49",
+ "last_updated": "Sunday, 29 November 2026 14:55:04",
  "enrolment": 51960,
- "formal": 30346,
- "informal": 2852,
- "total_votes": 33198,
- "counted_pct": 63.89,
- "notes": [
-  "Close Back to Results by district Home Results 2026 state election results District election page Results by district Footscray District results Footscray District results Listen Provisional results Last updated: Sunday, 29 November 2026 04:00:49 These results are provisional."
- ],
+ "formal": 32972,
+ "informal": 3201,
+ "total_votes": 36173,
+ "counted_pct": 69.62,
+ "notes": [],
  "primary": [
   {
    "candidate": "DINH, Hai",
    "party": "",
-   "votes": 490,
-   "pct": 1.61
+   "votes": 597,
+   "pct": 1.81
   },
   {
    "candidate": "PEREYRA, Elena",
    "party": "The Greens",
-   "votes": 7529,
-   "pct": 24.81
+   "votes": 8033,
+   "pct": 24.36
   },
   {
    "candidate": "NGUYEN, Minh Quan",
    "party": "The West Party",
-   "votes": 410,
-   "pct": 1.35
+   "votes": 513,
+   "pct": 1.56
   },
   {
    "candidate": "FELATE, Andualem",
    "party": "The Republican",
-   "votes": 70,
-   "pct": 0.23
+   "votes": 79,
+   "pct": 0.24
   },
   {
    "candidate": "HESS, Kristina",
    "party": "I'm Voting to Avoid the Fine",
-   "votes": 106,
-   "pct": 0.35
+   "votes": 129,
+   "pct": 0.39
   },
   {
    "candidate": "LOPEZ, Alexander",
    "party": "One Nation Victoria",
-   "votes": 2509,
-   "pct": 8.27
+   "votes": 2795,
+   "pct": 8.48
   },
   {
    "candidate": "LEWIS, Daniel",
    "party": "Free Palestine",
-   "votes": 84,
-   "pct": 0.28
+   "votes": 100,
+   "pct": 0.3
   },
   {
    "candidate": "IBRAHIM, Marcus",
    "party": "",
-   "votes": 51,
+   "votes": 55,
    "pct": 0.17
   },
   {
    "candidate": "FLORES, Ana",
    "party": "Family First",
-   "votes": 217,
-   "pct": 0.72
+   "votes": 244,
+   "pct": 0.74
   },
   {
    "candidate": "HALL, Katie",
    "party": "Australian Labor Party",
-   "votes": 6658,
-   "pct": 21.94
+   "votes": 7317,
+   "pct": 22.19
   },
   {
    "candidate": "MARSH, Jess",
    "party": "",
-   "votes": 1802,
-   "pct": 5.94
+   "votes": 1865,
+   "pct": 5.66
   },
   {
    "candidate": "CALDER, Daryle",
    "party": "Climate Action Now",
-   "votes": 49,
+   "votes": 54,
    "pct": 0.16
   },
   {
    "candidate": "CUMMING, Catherine",
    "party": "",
-   "votes": 259,
-   "pct": 0.85
+   "votes": 284,
+   "pct": 0.86
   },
   {
    "candidate": "CHANG, Tim",
    "party": "Liberal",
-   "votes": 5541,
-   "pct": 18.26
+   "votes": 6113,
+   "pct": 18.54
   },
   {
    "candidate": "DUFF, Jasmine",
    "party": "Victorian Socialists",
-   "votes": 4571,
-   "pct": 15.06
+   "votes": 4794,
+   "pct": 14.54
   }
  ],
  "tcp": [
   {
    "candidate": "PEREYRA, Elena",
    "party": "The Greens",
-   "votes": 18706,
-   "pct": 61.68
+   "votes": 19726,
+   "pct": 61.31
   },
   {
    "candidate": "HALL, Katie",
    "party": "Australian Labor Party",
-   "votes": 11620,
-   "pct": 38.32
+   "votes": 12447,
+   "pct": 38.69
   }
  ],
  "links": {

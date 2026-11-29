@@ -3,73 +3,71 @@
  "name": "Malvern",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/malvern-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T21:04:23+00:00",
+ "fetched_at": "2026-11-29T03:58:11+00:00",
  "title": "Malvern election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 04:00:52",
+ "last_updated": "Sunday, 29 November 2026 14:55:06",
  "enrolment": 49058,
- "formal": 17031,
- "informal": 509,
- "total_votes": 17540,
- "counted_pct": 35.75,
- "notes": [
-  "Close Back to Results by district Home Results 2026 state election results District election page Results by district Malvern District results Malvern District results Listen Provisional results Last updated: Sunday, 29 November 2026 04:00:52 These results are provisional."
- ],
+ "formal": 24008,
+ "informal": 698,
+ "total_votes": 24706,
+ "counted_pct": 50.36,
+ "notes": [],
  "primary": [
   {
    "candidate": "SEGAL, David",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 153,
-   "pct": 0.9
+   "votes": 228,
+   "pct": 0.95
   },
   {
    "candidate": "MARTIN, Peter",
    "party": "Australian Labor Party",
-   "votes": 1745,
-   "pct": 10.25
+   "votes": 2313,
+   "pct": 9.63
   },
   {
    "candidate": "BODE, Edward",
    "party": "One Nation Victoria",
-   "votes": 1134,
-   "pct": 6.66
+   "votes": 1546,
+   "pct": 6.44
   },
   {
    "candidate": "LEONARD, Gavin",
    "party": "Victorian Socialists",
-   "votes": 495,
-   "pct": 2.91
+   "votes": 595,
+   "pct": 2.48
   },
   {
    "candidate": "KATSIKIS, Georgia",
    "party": "The Greens",
-   "votes": 2883,
-   "pct": 16.93
+   "votes": 3456,
+   "pct": 14.4
   },
   {
    "candidate": "ZIGOURAS, Christina",
    "party": "",
-   "votes": 1179,
-   "pct": 6.92
+   "votes": 1499,
+   "pct": 6.24
   },
   {
    "candidate": "HAMER, Amelia",
    "party": "Liberal",
-   "votes": 9442,
-   "pct": 55.44
+   "votes": 14371,
+   "pct": 59.86
   }
  ],
  "tcp": [
   {
    "candidate": "ZIGOURAS, Christina",
    "party": "",
-   "votes": 5127,
-   "pct": 31.97
+   "votes": 5527,
+   "pct": 31.79
   },
   {
    "candidate": "HAMER, Amelia",
    "party": "Liberal",
-   "votes": 10909,
-   "pct": 68.03
+   "votes": 11858,
+   "pct": 68.21
   }
  ],
  "links": {
