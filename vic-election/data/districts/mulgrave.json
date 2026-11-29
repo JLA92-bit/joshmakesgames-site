@@ -3,9 +3,9 @@
  "name": "Mulgrave",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/mulgrave-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T11:46:37+00:00",
+ "fetched_at": "2026-11-29T11:57:08+00:00",
  "title": "Mulgrave election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:23",
+ "last_updated": "Sunday, 29 November 2026 22:02:47",
  "enrolment": 48090,
  "formal": 28423,
  "informal": 1889,
@@ -66,16 +66,16 @@
  ],
  "tcp": [
   {
-   "candidate": "TRAN, Charles",
-   "party": "Liberal",
-   "votes": 0,
-   "pct": 0.0
-  },
-  {
    "candidate": "FOSTER, Eden",
    "party": "Australian Labor Party",
-   "votes": 0,
-   "pct": 0.0
+   "votes": 12793,
+   "pct": 53.23
+  },
+  {
+   "candidate": "COOK, Ian",
+   "party": "",
+   "votes": 11242,
+   "pct": 46.77
   }
  ],
  "links": {
