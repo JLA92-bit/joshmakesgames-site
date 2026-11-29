@@ -1,9 +1,15 @@
 {
- "scraped_at": "2026-11-29T10:27:59+00:00",
+ "scraped_at": "2026-11-29T10:31:01+00:00",
  "base": "/results/2026-results/district-election-page",
- "discovery_log": [],
+ "discovery_log": [
+  {
+   "probe": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/pakenham-district-results",
+   "status": 200,
+   "ok": true
+  }
+ ],
  "errors": [],
- "iteration": 140,
+ "iteration": 141,
  "region_urls": {
   "eastern-victoria": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Eastern-Victoria-Region-results",
   "north-eastern-metropolitan": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/North-Eastern-Metropolitan-Region-results",
@@ -17,10 +23,10 @@
  "fetched": {
   "hot": 13,
   "cold": 25,
-  "regions": 8
+  "regions": 0
  },
- "blocked_responses": 2,
+ "blocked_responses": 0,
  "status": "ok",
- "requests": 80,
- "seconds": 124.8
+ "requests": 69,
+ "seconds": 76.0
 }
