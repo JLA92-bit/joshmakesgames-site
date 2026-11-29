@@ -3,21 +3,21 @@
  "name": "Caulfield",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/caulfield-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T23:44:01+00:00",
+ "fetched_at": "2026-11-29T06:23:30+00:00",
  "title": "Caulfield election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 10:40:04",
+ "last_updated": "Sunday, 29 November 2026 17:20:04",
  "enrolment": 51087,
- "formal": 32624,
+ "formal": 32625,
  "informal": 1179,
- "total_votes": 33803,
+ "total_votes": 33804,
  "counted_pct": 66.17,
  "notes": [],
  "primary": [
   {
    "candidate": "DOLEJŠÍ, Angel",
    "party": "The Greens",
-   "votes": 6088,
-   "pct": 18.66
+   "votes": 6083,
+   "pct": 18.65
   },
   {
    "candidate": "SHROOT, Yaakov Ziv",
@@ -28,14 +28,14 @@
   {
    "candidate": "ABABNEH, Malak",
    "party": "Victorian Socialists",
-   "votes": 1292,
-   "pct": 3.96
+   "votes": 1294,
+   "pct": 3.97
   },
   {
    "candidate": "STAFRACE, Mikaela",
    "party": "Australian Labor Party",
-   "votes": 4562,
-   "pct": 13.98
+   "votes": 4566,
+   "pct": 14.0
   },
   {
    "candidate": "GILBERT, Geneviève",
@@ -46,28 +46,28 @@
   {
    "candidate": "SOUTHWICK, David",
    "party": "Liberal",
-   "votes": 17473,
+   "votes": 17474,
    "pct": 53.56
   },
   {
    "candidate": "ABELMAN, Michael",
    "party": "One Nation Victoria",
-   "votes": 2573,
-   "pct": 7.89
+   "votes": 2572,
+   "pct": 7.88
   }
  ],
  "tcp": [
   {
    "candidate": "STAFRACE, Mikaela",
    "party": "Australian Labor Party",
-   "votes": 9491,
-   "pct": 37.24
+   "votes": 11382,
+   "pct": 34.91
   },
   {
    "candidate": "SOUTHWICK, David",
    "party": "Liberal",
-   "votes": 15996,
-   "pct": 62.76
+   "votes": 21226,
+   "pct": 65.09
   }
  ],
  "links": {

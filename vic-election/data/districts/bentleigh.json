@@ -3,65 +3,65 @@
  "name": "Bentleigh",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/bentleigh-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T23:43:58+00:00",
+ "fetched_at": "2026-11-29T06:23:24+00:00",
  "title": "Bentleigh election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 10:40:02",
+ "last_updated": "Sunday, 29 November 2026 17:20:02",
  "enrolment": 54956,
- "formal": 24848,
- "informal": 638,
- "total_votes": 25486,
- "counted_pct": 46.38,
+ "formal": 41936,
+ "informal": 986,
+ "total_votes": 42922,
+ "counted_pct": 78.1,
  "notes": [],
  "primary": [
   {
    "candidate": "PUTT, Tynan",
    "party": "Liberal",
-   "votes": 11471,
-   "pct": 46.16
+   "votes": 19582,
+   "pct": 46.69
   },
   {
    "candidate": "VAINORAS, Tony",
    "party": "Citizens Party",
-   "votes": 201,
-   "pct": 0.81
+   "votes": 335,
+   "pct": 0.8
   },
   {
    "candidate": "LONSING, Herbert",
    "party": "One Nation Victoria",
-   "votes": 3308,
-   "pct": 13.31
+   "votes": 5499,
+   "pct": 13.11
   },
   {
    "candidate": "PROCTOR, Claire",
    "party": "The Greens",
-   "votes": 3128,
-   "pct": 12.59
+   "votes": 5392,
+   "pct": 12.86
   },
   {
    "candidate": "STAIKOS, Nick",
    "party": "Australian Labor Party",
-   "votes": 6066,
-   "pct": 24.41
+   "votes": 9984,
+   "pct": 23.81
   },
   {
    "candidate": "KRUGER, Liam",
    "party": "Victorian Socialists",
-   "votes": 674,
-   "pct": 2.71
+   "votes": 1144,
+   "pct": 2.73
   }
  ],
  "tcp": [
   {
    "candidate": "PUTT, Tynan",
    "party": "Liberal",
-   "votes": 15376,
-   "pct": 61.88
+   "votes": 25307,
+   "pct": 62.18
   },
   {
    "candidate": "STAIKOS, Nick",
    "party": "Australian Labor Party",
-   "votes": 9471,
-   "pct": 38.12
+   "votes": 15393,
+   "pct": 37.82
   }
  ],
  "links": {

@@ -3,83 +3,83 @@
  "name": "Macedon",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/macedon-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T23:44:14+00:00",
+ "fetched_at": "2026-11-29T06:23:42+00:00",
  "title": "Macedon election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 10:40:07",
+ "last_updated": "Sunday, 29 November 2026 17:20:07",
  "enrolment": 51446,
- "formal": 26637,
- "informal": 1301,
- "total_votes": 27938,
- "counted_pct": 54.31,
+ "formal": 36043,
+ "informal": 1632,
+ "total_votes": 37675,
+ "counted_pct": 73.23,
  "notes": [],
  "primary": [
   {
    "candidate": "BONANNO, Dom",
    "party": "",
-   "votes": 784,
-   "pct": 2.94
+   "votes": 928,
+   "pct": 2.57
   },
   {
    "candidate": "DEATH, Annette",
    "party": "Australian Labor Party",
-   "votes": 4212,
-   "pct": 15.81
+   "votes": 5871,
+   "pct": 16.29
   },
   {
    "candidate": "WILSON, Catherine",
    "party": "Victorian Socialists",
-   "votes": 785,
-   "pct": 2.95
+   "votes": 1053,
+   "pct": 2.92
   },
   {
    "candidate": "MCRAE MCLEOD, Marley",
    "party": "The Greens",
-   "votes": 3851,
-   "pct": 14.46
+   "votes": 5248,
+   "pct": 14.56
   },
   {
    "candidate": "SETON, Michael",
    "party": "",
-   "votes": 727,
-   "pct": 2.73
+   "votes": 1029,
+   "pct": 2.85
   },
   {
    "candidate": "MAYNE, Bernadette",
    "party": "Family First",
-   "votes": 287,
-   "pct": 1.08
+   "votes": 378,
+   "pct": 1.05
   },
   {
    "candidate": "KORINFSKY, Natalie",
    "party": "Animal Justice Party",
-   "votes": 1242,
-   "pct": 4.66
+   "votes": 1842,
+   "pct": 5.11
   },
   {
    "candidate": "KENDALL, Kate",
    "party": "Liberal",
-   "votes": 8849,
-   "pct": 33.22
+   "votes": 12108,
+   "pct": 33.59
   },
   {
    "candidate": "PAROLIN, Damien",
    "party": "One Nation Victoria",
-   "votes": 5900,
-   "pct": 22.15
+   "votes": 7586,
+   "pct": 21.05
   }
  ],
  "tcp": [
   {
    "candidate": "DEATH, Annette",
    "party": "Australian Labor Party",
-   "votes": 9603,
-   "pct": 38.72
+   "votes": 13547,
+   "pct": 39.61
   },
   {
    "candidate": "KENDALL, Kate",
    "party": "Liberal",
-   "votes": 15198,
-   "pct": 61.28
+   "votes": 20650,
+   "pct": 60.39
   }
  ],
  "links": {

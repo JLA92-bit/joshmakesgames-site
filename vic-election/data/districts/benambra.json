@@ -3,83 +3,83 @@
  "name": "Benambra",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/benambra-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T23:43:56+00:00",
+ "fetched_at": "2026-11-29T06:23:20+00:00",
  "title": "Benambra election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 10:40:02",
+ "last_updated": "Sunday, 29 November 2026 17:20:02",
  "enrolment": 51973,
- "formal": 28506,
- "informal": 1860,
- "total_votes": 30366,
- "counted_pct": 58.43,
+ "formal": 38405,
+ "informal": 2313,
+ "total_votes": 40718,
+ "counted_pct": 78.34,
  "notes": [],
  "primary": [
   {
    "candidate": "FUERY, Mike",
    "party": "Animal Justice Party",
-   "votes": 602,
-   "pct": 2.11
+   "votes": 776,
+   "pct": 2.02
   },
   {
    "candidate": "PARTON, Graham",
    "party": "The Greens",
-   "votes": 1290,
-   "pct": 4.53
+   "votes": 1583,
+   "pct": 4.12
   },
   {
    "candidate": "YOUNG, Oliver",
    "party": "Australian Labor Party",
-   "votes": 1163,
-   "pct": 4.08
+   "votes": 1478,
+   "pct": 3.85
   },
   {
    "candidate": "VANGALEN, Alex",
    "party": "Victorian Socialists",
-   "votes": 298,
-   "pct": 1.05
+   "votes": 351,
+   "pct": 0.91
   },
   {
    "candidate": "McKEEMAN, Lachie",
    "party": "",
-   "votes": 9350,
-   "pct": 32.8
+   "votes": 12382,
+   "pct": 32.24
   },
   {
    "candidate": "MARTIN, Steve",
    "party": "Liberal",
-   "votes": 7636,
-   "pct": 26.79
+   "votes": 10762,
+   "pct": 28.02
   },
   {
    "candidate": "SHEPPARD, Kellie",
    "party": "One Nation Victoria",
-   "votes": 7548,
-   "pct": 26.48
+   "votes": 10294,
+   "pct": 26.8
   },
   {
    "candidate": "PEPPER, Evette",
    "party": "Family First",
-   "votes": 396,
-   "pct": 1.39
+   "votes": 499,
+   "pct": 1.3
   },
   {
    "candidate": "QUILTY, Tim",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 223,
-   "pct": 0.78
+   "votes": 280,
+   "pct": 0.73
   }
  ],
  "tcp": [
   {
    "candidate": "McKEEMAN, Lachie",
    "party": "",
-   "votes": 14647,
-   "pct": 51.4
+   "votes": 19130,
+   "pct": 49.82
   },
   {
    "candidate": "MARTIN, Steve",
    "party": "Liberal",
-   "votes": 13851,
-   "pct": 48.6
+   "votes": 19266,
+   "pct": 50.18
   }
  ],
  "links": {

@@ -3,71 +3,71 @@
  "name": "Evelyn",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/evelyn-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T23:44:06+00:00",
+ "fetched_at": "2026-11-29T06:23:33+00:00",
  "title": "Evelyn election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 10:40:04",
+ "last_updated": "Sunday, 29 November 2026 17:20:04",
  "enrolment": 53163,
- "formal": 17060,
- "informal": 780,
- "total_votes": 17840,
- "counted_pct": 33.56,
+ "formal": 37862,
+ "informal": 1386,
+ "total_votes": 39248,
+ "counted_pct": 73.83,
  "notes": [],
  "primary": [
   {
    "candidate": "SHERLOCK, Analise",
    "party": "Australian Labor Party",
-   "votes": 2224,
-   "pct": 13.04
+   "votes": 4781,
+   "pct": 12.63
   },
   {
    "candidate": "O'BRIEN, Michelle",
    "party": "Family First",
-   "votes": 515,
-   "pct": 3.02
+   "votes": 993,
+   "pct": 2.62
   },
   {
    "candidate": "HENLEY, Andrew",
    "party": "The Greens",
-   "votes": 2372,
-   "pct": 13.9
+   "votes": 4793,
+   "pct": 12.66
   },
   {
    "candidate": "VALLENCE, Bridget",
    "party": "Liberal",
-   "votes": 6793,
-   "pct": 39.82
+   "votes": 16163,
+   "pct": 42.69
   },
   {
    "candidate": "HEALD, Jan",
    "party": "Animal Justice Party",
-   "votes": 325,
-   "pct": 1.91
+   "votes": 657,
+   "pct": 1.74
   },
   {
    "candidate": "KILLEY, Daniel",
    "party": "One Nation Victoria",
-   "votes": 4264,
-   "pct": 24.99
+   "votes": 9431,
+   "pct": 24.91
   },
   {
    "candidate": "SCANLON, James",
    "party": "Victorian Socialists",
-   "votes": 567,
-   "pct": 3.32
+   "votes": 1044,
+   "pct": 2.76
   }
  ],
  "tcp": [
   {
    "candidate": "SHERLOCK, Analise",
    "party": "Australian Labor Party",
-   "votes": 5107,
-   "pct": 29.95
+   "votes": 10423,
+   "pct": 27.67
   },
   {
    "candidate": "VALLENCE, Bridget",
    "party": "Liberal",
-   "votes": 11946,
-   "pct": 70.05
+   "votes": 27243,
+   "pct": 72.33
   }
  ],
  "links": {
@@ -90,27 +90,27 @@
    {
     "booth": "Total first preference votes",
     "values": {
-     "SHERLOCK, Analise Australian Labor Party": 2224.0,
-     "O'BRIEN, Michelle Family First": 515.0,
-     "HENLEY, Andrew The Greens": 2372.0,
-     "VALLENCE, Bridget Liberal": 6793.0,
-     "HEALD, Jan Animal Justice Party": 325.0,
-     "KILLEY, Daniel One Nation Victoria": 4264.0,
-     "SCANLON, James Victorian Socialists": 567.0,
-     "Informal votes": 780.0,
-     "Total votes polled": 17840.0
+     "SHERLOCK, Analise Australian Labor Party": 4781.0,
+     "O'BRIEN, Michelle Family First": 993.0,
+     "HENLEY, Andrew The Greens": 4793.0,
+     "VALLENCE, Bridget Liberal": 16163.0,
+     "HEALD, Jan Animal Justice Party": 657.0,
+     "KILLEY, Daniel One Nation Victoria": 9431.0,
+     "SCANLON, James Victorian Socialists": 1044.0,
+     "Informal votes": 1386.0,
+     "Total votes polled": 39248.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "SHERLOCK, Analise Australian Labor Party": 13.04,
-     "O'BRIEN, Michelle Family First": 3.02,
-     "HENLEY, Andrew The Greens": 13.9,
-     "VALLENCE, Bridget Liberal": 39.82,
-     "HEALD, Jan Animal Justice Party": 1.91,
-     "KILLEY, Daniel One Nation Victoria": 24.99,
-     "SCANLON, James Victorian Socialists": 3.32
+     "SHERLOCK, Analise Australian Labor Party": 12.63,
+     "O'BRIEN, Michelle Family First": 2.62,
+     "HENLEY, Andrew The Greens": 12.66,
+     "VALLENCE, Bridget Liberal": 42.69,
+     "HEALD, Jan Animal Justice Party": 1.74,
+     "KILLEY, Daniel One Nation Victoria": 24.91,
+     "SCANLON, James Victorian Socialists": 2.76
     }
    },
    {
@@ -446,71 +446,71 @@
    {
     "booth": "Croydon - EVC 3",
     "values": {
-     "SHERLOCK, Analise Australian Labor Party": 0.0,
-     "O'BRIEN, Michelle Family First": 0.0,
-     "HENLEY, Andrew The Greens": 0.0,
-     "VALLENCE, Bridget Liberal": 0.0,
-     "HEALD, Jan Animal Justice Party": 0.0,
-     "KILLEY, Daniel One Nation Victoria": 0.0,
-     "SCANLON, James Victorian Socialists": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "SHERLOCK, Analise Australian Labor Party": 223.0,
+     "O'BRIEN, Michelle Family First": 51.0,
+     "HENLEY, Andrew The Greens": 213.0,
+     "VALLENCE, Bridget Liberal": 785.0,
+     "HEALD, Jan Animal Justice Party": 24.0,
+     "KILLEY, Daniel One Nation Victoria": 399.0,
+     "SCANLON, James Victorian Socialists": 33.0,
+     "Informal votes": 62.0,
+     "Total votes polled": 1790.0
     }
    },
    {
     "booth": "Evelyn - EVC 1",
     "values": {
-     "SHERLOCK, Analise Australian Labor Party": 0.0,
-     "O'BRIEN, Michelle Family First": 0.0,
-     "HENLEY, Andrew The Greens": 0.0,
-     "VALLENCE, Bridget Liberal": 0.0,
-     "HEALD, Jan Animal Justice Party": 0.0,
-     "KILLEY, Daniel One Nation Victoria": 0.0,
-     "SCANLON, James Victorian Socialists": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "SHERLOCK, Analise Australian Labor Party": 401.0,
+     "O'BRIEN, Michelle Family First": 75.0,
+     "HENLEY, Andrew The Greens": 432.0,
+     "VALLENCE, Bridget Liberal": 1334.0,
+     "HEALD, Jan Animal Justice Party": 47.0,
+     "KILLEY, Daniel One Nation Victoria": 810.0,
+     "SCANLON, James Victorian Socialists": 71.0,
+     "Informal votes": 12.0,
+     "Total votes polled": 3182.0
     }
    },
    {
     "booth": "Evelyn - EVC 2",
     "values": {
-     "SHERLOCK, Analise Australian Labor Party": 0.0,
-     "O'BRIEN, Michelle Family First": 0.0,
-     "HENLEY, Andrew The Greens": 0.0,
-     "VALLENCE, Bridget Liberal": 0.0,
-     "HEALD, Jan Animal Justice Party": 0.0,
-     "KILLEY, Daniel One Nation Victoria": 0.0,
-     "SCANLON, James Victorian Socialists": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "SHERLOCK, Analise Australian Labor Party": 764.0,
+     "O'BRIEN, Michelle Family First": 163.0,
+     "HENLEY, Andrew The Greens": 740.0,
+     "VALLENCE, Bridget Liberal": 2604.0,
+     "HEALD, Jan Animal Justice Party": 118.0,
+     "KILLEY, Daniel One Nation Victoria": 1665.0,
+     "SCANLON, James Victorian Socialists": 142.0,
+     "Informal votes": 180.0,
+     "Total votes polled": 6376.0
     }
    },
    {
     "booth": "Evelyn - EVC 3",
     "values": {
-     "SHERLOCK, Analise Australian Labor Party": 0.0,
-     "O'BRIEN, Michelle Family First": 0.0,
-     "HENLEY, Andrew The Greens": 0.0,
-     "VALLENCE, Bridget Liberal": 0.0,
-     "HEALD, Jan Animal Justice Party": 0.0,
-     "KILLEY, Daniel One Nation Victoria": 0.0,
-     "SCANLON, James Victorian Socialists": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "SHERLOCK, Analise Australian Labor Party": 994.0,
+     "O'BRIEN, Michelle Family First": 159.0,
+     "HENLEY, Andrew The Greens": 929.0,
+     "VALLENCE, Bridget Liberal": 3981.0,
+     "HEALD, Jan Animal Justice Party": 117.0,
+     "KILLEY, Daniel One Nation Victoria": 2048.0,
+     "SCANLON, James Victorian Socialists": 201.0,
+     "Informal votes": 306.0,
+     "Total votes polled": 8735.0
     }
    },
    {
     "booth": "Evelyn - MEVC",
     "values": {
-     "SHERLOCK, Analise Australian Labor Party": 0.0,
-     "O'BRIEN, Michelle Family First": 0.0,
-     "HENLEY, Andrew The Greens": 0.0,
-     "VALLENCE, Bridget Liberal": 0.0,
-     "HEALD, Jan Animal Justice Party": 0.0,
-     "KILLEY, Daniel One Nation Victoria": 0.0,
-     "SCANLON, James Victorian Socialists": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "SHERLOCK, Analise Australian Labor Party": 46.0,
+     "O'BRIEN, Michelle Family First": 4.0,
+     "HENLEY, Andrew The Greens": 19.0,
+     "VALLENCE, Bridget Liberal": 76.0,
+     "HEALD, Jan Animal Justice Party": 5.0,
+     "KILLEY, Daniel One Nation Victoria": 12.0,
+     "SCANLON, James Victorian Socialists": 7.0,
+     "Informal votes": 20.0,
+     "Total votes polled": 189.0
     }
    },
    {
@@ -530,15 +530,15 @@
    {
     "booth": "Early votes total",
     "values": {
-     "SHERLOCK, Analise Australian Labor Party": 0.0,
-     "O'BRIEN, Michelle Family First": 0.0,
-     "HENLEY, Andrew The Greens": 0.0,
-     "VALLENCE, Bridget Liberal": 0.0,
-     "HEALD, Jan Animal Justice Party": 0.0,
-     "KILLEY, Daniel One Nation Victoria": 0.0,
-     "SCANLON, James Victorian Socialists": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "SHERLOCK, Analise Australian Labor Party": 2428.0,
+     "O'BRIEN, Michelle Family First": 452.0,
+     "HENLEY, Andrew The Greens": 2333.0,
+     "VALLENCE, Bridget Liberal": 8780.0,
+     "HEALD, Jan Animal Justice Party": 311.0,
+     "KILLEY, Daniel One Nation Victoria": 4934.0,
+     "SCANLON, James Victorian Socialists": 454.0,
+     "Informal votes": 580.0,
+     "Total votes polled": 20272.0
     }
    },
    {
@@ -576,15 +576,15 @@
    {
     "booth": "Postal votes",
     "values": {
-     "SHERLOCK, Analise Australian Labor Party": 395.0,
-     "O'BRIEN, Michelle Family First": 68.0,
-     "HENLEY, Andrew The Greens": 227.0,
-     "VALLENCE, Bridget Liberal": 1764.0,
-     "HEALD, Jan Animal Justice Party": 62.0,
-     "KILLEY, Daniel One Nation Victoria": 740.0,
-     "SCANLON, James Victorian Socialists": 47.0,
-     "Informal votes": 65.0,
-     "Total votes polled": 3368.0
+     "SHERLOCK, Analise Australian Labor Party": 524.0,
+     "O'BRIEN, Michelle Family First": 94.0,
+     "HENLEY, Andrew The Greens": 315.0,
+     "VALLENCE, Bridget Liberal": 2354.0,
+     "HEALD, Jan Animal Justice Party": 83.0,
+     "KILLEY, Daniel One Nation Victoria": 973.0,
+     "SCANLON, James Victorian Socialists": 70.0,
+     "Informal votes": 91.0,
+     "Total votes polled": 4504.0
     }
    },
    {
@@ -604,15 +604,15 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "SHERLOCK, Analise Australian Labor Party": 395.0,
-     "O'BRIEN, Michelle Family First": 68.0,
-     "HENLEY, Andrew The Greens": 227.0,
-     "VALLENCE, Bridget Liberal": 1764.0,
-     "HEALD, Jan Animal Justice Party": 62.0,
-     "KILLEY, Daniel One Nation Victoria": 740.0,
-     "SCANLON, James Victorian Socialists": 47.0,
-     "Informal votes": 65.0,
-     "Total votes polled": 3368.0
+     "SHERLOCK, Analise Australian Labor Party": 524.0,
+     "O'BRIEN, Michelle Family First": 94.0,
+     "HENLEY, Andrew The Greens": 315.0,
+     "VALLENCE, Bridget Liberal": 2354.0,
+     "HEALD, Jan Animal Justice Party": 83.0,
+     "KILLEY, Daniel One Nation Victoria": 973.0,
+     "SCANLON, James Victorian Socialists": 70.0,
+     "Informal votes": 91.0,
+     "Total votes polled": 4504.0
     }
    }
   ]
@@ -629,18 +629,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "SHERLOCK, Analise Australian Labor Party": 5107.0,
-     "VALLENCE, Bridget Liberal": 11946.0,
-     "Miss-sorts": 7.0,
-     "Informal votes": 780.0,
-     "Total votes polled": 17840.0
+     "SHERLOCK, Analise Australian Labor Party": 10423.0,
+     "VALLENCE, Bridget Liberal": 27243.0,
+     "Miss-sorts": 27.0,
+     "Informal votes": 1366.0,
+     "Total votes polled": 39059.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "SHERLOCK, Analise Australian Labor Party": 29.95,
-     "VALLENCE, Bridget Liberal": 70.05
+     "SHERLOCK, Analise Australian Labor Party": 27.67,
+     "VALLENCE, Bridget Liberal": 72.33
     }
    },
    {
@@ -884,41 +884,41 @@
    {
     "booth": "Croydon - EVC 3",
     "values": {
-     "SHERLOCK, Analise Australian Labor Party": 0.0,
-     "VALLENCE, Bridget Liberal": 0.0,
+     "SHERLOCK, Analise Australian Labor Party": 480.0,
+     "VALLENCE, Bridget Liberal": 1248.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 62.0,
+     "Total votes polled": 1790.0
     }
    },
    {
     "booth": "Evelyn - EVC 1",
     "values": {
-     "SHERLOCK, Analise Australian Labor Party": 0.0,
-     "VALLENCE, Bridget Liberal": 0.0,
-     "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "SHERLOCK, Analise Australian Labor Party": 871.0,
+     "VALLENCE, Bridget Liberal": 2288.0,
+     "Miss-sorts": 11.0,
+     "Informal votes": 12.0,
+     "Total votes polled": 3182.0
     }
    },
    {
     "booth": "Evelyn - EVC 2",
     "values": {
-     "SHERLOCK, Analise Australian Labor Party": 0.0,
-     "VALLENCE, Bridget Liberal": 0.0,
+     "SHERLOCK, Analise Australian Labor Party": 1651.0,
+     "VALLENCE, Bridget Liberal": 4545.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 180.0,
+     "Total votes polled": 6376.0
     }
    },
    {
     "booth": "Evelyn - EVC 3",
     "values": {
-     "SHERLOCK, Analise Australian Labor Party": 0.0,
-     "VALLENCE, Bridget Liberal": 0.0,
-     "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "SHERLOCK, Analise Australian Labor Party": 2089.0,
+     "VALLENCE, Bridget Liberal": 6331.0,
+     "Miss-sorts": 9.0,
+     "Informal votes": 306.0,
+     "Total votes polled": 8735.0
     }
    },
    {
@@ -944,11 +944,11 @@
    {
     "booth": "Early votes total",
     "values": {
-     "SHERLOCK, Analise Australian Labor Party": 0.0,
-     "VALLENCE, Bridget Liberal": 0.0,
-     "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "SHERLOCK, Analise Australian Labor Party": 5091.0,
+     "VALLENCE, Bridget Liberal": 14412.0,
+     "Miss-sorts": 20.0,
+     "Informal votes": 560.0,
+     "Total votes polled": 20083.0
     }
    },
    {
@@ -978,11 +978,11 @@
    {
     "booth": "Postal votes",
     "values": {
-     "SHERLOCK, Analise Australian Labor Party": 691.0,
-     "VALLENCE, Bridget Liberal": 2611.0,
+     "SHERLOCK, Analise Australian Labor Party": 916.0,
+     "VALLENCE, Bridget Liberal": 3496.0,
      "Miss-sorts": 1.0,
-     "Informal votes": 65.0,
-     "Total votes polled": 3368.0
+     "Informal votes": 91.0,
+     "Total votes polled": 4504.0
     }
    },
    {
@@ -998,11 +998,11 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "SHERLOCK, Analise Australian Labor Party": 691.0,
-     "VALLENCE, Bridget Liberal": 2611.0,
+     "SHERLOCK, Analise Australian Labor Party": 916.0,
+     "VALLENCE, Bridget Liberal": 3496.0,
      "Miss-sorts": 1.0,
-     "Informal votes": 65.0,
-     "Total votes polled": 3368.0
+     "Informal votes": 91.0,
+     "Total votes polled": 4504.0
     }
    }
   ]

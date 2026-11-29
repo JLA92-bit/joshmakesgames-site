@@ -3,9 +3,9 @@
  "name": "Ripon",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ripon-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T06:20:00+00:00",
+ "fetched_at": "2026-11-29T06:22:59+00:00",
  "title": "Ripon election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 17:15:10",
+ "last_updated": "Sunday, 29 November 2026 17:20:11",
  "enrolment": 54525,
  "formal": 31750,
  "informal": 2824,
@@ -90,14 +90,14 @@
   {
    "candidate": "HAYLETT, Martha",
    "party": "Australian Labor Party",
-   "votes": 11438,
-   "pct": 37.99
+   "votes": 11615,
+   "pct": 37.69
   },
   {
    "candidate": "BUXTON, Donna",
    "party": "One Nation Victoria",
-   "votes": 18668,
-   "pct": 62.01
+   "votes": 19206,
+   "pct": 62.31
   }
  ],
  "links": {
@@ -1153,18 +1153,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "HAYLETT, Martha Australian Labor Party": 11438.0,
-     "BUXTON, Donna One Nation Victoria": 18668.0,
+     "HAYLETT, Martha Australian Labor Party": 11615.0,
+     "BUXTON, Donna One Nation Victoria": 19206.0,
      "Miss-sorts": 12.0,
-     "Informal votes": 2702.0,
-     "Total votes polled": 32820.0
+     "Informal votes": 2787.0,
+     "Total votes polled": 33620.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "HAYLETT, Martha Australian Labor Party": 37.99,
-     "BUXTON, Donna One Nation Victoria": 62.01
+     "HAYLETT, Martha Australian Labor Party": 37.69,
+     "BUXTON, Donna One Nation Victoria": 62.31
     }
    },
    {
@@ -1324,11 +1324,11 @@
    {
     "booth": "Inglewood",
     "values": {
-     "HAYLETT, Martha Australian Labor Party": 0.0,
-     "BUXTON, Donna One Nation Victoria": 0.0,
+     "HAYLETT, Martha Australian Labor Party": 177.0,
+     "BUXTON, Donna One Nation Victoria": 538.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 85.0,
+     "Total votes polled": 800.0
     }
    },
    {
@@ -1554,11 +1554,11 @@
    {
     "booth": "Ordinary votes total",
     "values": {
-     "HAYLETT, Martha Australian Labor Party": 5652.0,
-     "BUXTON, Donna One Nation Victoria": 10266.0,
+     "HAYLETT, Martha Australian Labor Party": 5829.0,
+     "BUXTON, Donna One Nation Victoria": 10804.0,
      "Miss-sorts": 7.0,
-     "Informal votes": 1661.0,
-     "Total votes polled": 17586.0
+     "Informal votes": 1746.0,
+     "Total votes polled": 18386.0
     }
    },
    {

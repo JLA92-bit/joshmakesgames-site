@@ -3,9 +3,9 @@
  "name": "Yan Yean",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/yan-yean-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T03:58:29+00:00",
+ "fetched_at": "2026-11-29T06:24:00+00:00",
  "title": "Yan Yean election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 14:55:15",
+ "last_updated": "Sunday, 29 November 2026 17:20:14",
  "enrolment": 57294,
  "formal": 29581,
  "informal": 1368,
@@ -66,14 +66,14 @@
   {
    "candidate": "KATHAGE, Lauren",
    "party": "Australian Labor Party",
-   "votes": 11599,
-   "pct": 41.95
+   "votes": 12226,
+   "pct": 41.35
   },
   {
    "candidate": "JOHNSON, Jeremy",
    "party": "One Nation Victoria",
-   "votes": 16052,
-   "pct": 58.05
+   "votes": 17340,
+   "pct": 58.65
   }
  ],
  "links": {
@@ -628,18 +628,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 11599.0,
-     "JOHNSON, Jeremy One Nation Victoria": 16052.0,
+     "KATHAGE, Lauren Australian Labor Party": 12226.0,
+     "JOHNSON, Jeremy One Nation Victoria": 17340.0,
      "Miss-sorts": 15.0,
-     "Informal votes": 1325.0,
-     "Total votes polled": 28991.0
+     "Informal votes": 1368.0,
+     "Total votes polled": 30949.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 41.95,
-     "JOHNSON, Jeremy One Nation Victoria": 58.05
+     "KATHAGE, Lauren Australian Labor Party": 41.35,
+     "JOHNSON, Jeremy One Nation Victoria": 58.65
     }
    },
    {
@@ -947,11 +947,11 @@
    {
     "booth": "Postal votes",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 597.0,
-     "JOHNSON, Jeremy One Nation Victoria": 1271.0,
+     "KATHAGE, Lauren Australian Labor Party": 1224.0,
+     "JOHNSON, Jeremy One Nation Victoria": 2559.0,
      "Miss-sorts": 3.0,
-     "Informal votes": 47.0,
-     "Total votes polled": 1918.0
+     "Informal votes": 90.0,
+     "Total votes polled": 3876.0
     }
    },
    {
@@ -967,11 +967,11 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 597.0,
-     "JOHNSON, Jeremy One Nation Victoria": 1271.0,
+     "KATHAGE, Lauren Australian Labor Party": 1224.0,
+     "JOHNSON, Jeremy One Nation Victoria": 2559.0,
      "Miss-sorts": 3.0,
-     "Informal votes": 47.0,
-     "Total votes polled": 1918.0
+     "Informal votes": 90.0,
+     "Total votes polled": 3876.0
     }
    }
   ]
