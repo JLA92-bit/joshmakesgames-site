@@ -3,9 +3,9 @@
  "name": "Werribee",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/werribee-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T07:04:54+00:00",
+ "fetched_at": "2026-11-29T07:14:58+00:00",
  "title": "Werribee election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 18:00:14",
+ "last_updated": "Sunday, 29 November 2026 18:10:14",
  "enrolment": 62801,
  "formal": 45276,
  "informal": 3089,
@@ -78,14 +78,14 @@
   {
    "candidate": "CLARK, Reece",
    "party": "Liberal",
-   "votes": 9437,
-   "pct": 54.41
+   "votes": 17826,
+   "pct": 55.79
   },
   {
    "candidate": "LISTER, John",
    "party": "Australian Labor Party",
-   "votes": 7907,
-   "pct": 45.59
+   "votes": 14125,
+   "pct": 44.21
   }
  ],
  "links": {
@@ -659,18 +659,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "CLARK, Reece Liberal": 9437.0,
-     "LISTER, John Australian Labor Party": 7907.0,
-     "Miss-sorts": 27.0,
-     "Informal votes": 1361.0,
-     "Total votes polled": 18732.0
+     "CLARK, Reece Liberal": 17826.0,
+     "LISTER, John Australian Labor Party": 14125.0,
+     "Miss-sorts": 41.0,
+     "Informal votes": 2235.0,
+     "Total votes polled": 34227.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "CLARK, Reece Liberal": 54.41,
-     "LISTER, John Australian Labor Party": 45.59
+     "CLARK, Reece Liberal": 55.79,
+     "LISTER, John Australian Labor Party": 44.21
     }
    },
    {
@@ -884,11 +884,11 @@
    {
     "booth": "Werribee - EVC 2",
     "values": {
-     "CLARK, Reece Liberal": 0.0,
-     "LISTER, John Australian Labor Party": 0.0,
-     "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "CLARK, Reece Liberal": 8389.0,
+     "LISTER, John Australian Labor Party": 6218.0,
+     "Miss-sorts": 14.0,
+     "Informal votes": 874.0,
+     "Total votes polled": 15495.0
     }
    },
    {
@@ -914,11 +914,11 @@
    {
     "booth": "Early votes total",
     "values": {
-     "CLARK, Reece Liberal": 1432.0,
-     "LISTER, John Australian Labor Party": 1047.0,
-     "Miss-sorts": 17.0,
-     "Informal votes": 199.0,
-     "Total votes polled": 2695.0
+     "CLARK, Reece Liberal": 9821.0,
+     "LISTER, John Australian Labor Party": 7265.0,
+     "Miss-sorts": 31.0,
+     "Informal votes": 1073.0,
+     "Total votes polled": 18190.0
     }
    },
    {

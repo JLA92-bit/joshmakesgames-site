@@ -1,9 +1,15 @@
 {
- "scraped_at": "2026-11-29T07:10:00+00:00",
+ "scraped_at": "2026-11-29T07:12:59+00:00",
  "base": "/results/2026-results/district-election-page",
  "discovery_log": [],
- "errors": [],
- "iteration": 74,
+ "errors": [
+  {
+   "slug": "gippsland-south",
+   "error": "HTTP 999",
+   "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/gippsland-south-district-results"
+  }
+ ],
+ "iteration": 75,
  "region_urls": {
   "eastern-victoria": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Eastern-Victoria-Region-results",
   "north-eastern-metropolitan": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/North-Eastern-Metropolitan-Region-results",
@@ -17,10 +23,10 @@
  "fetched": {
   "hot": 13,
   "cold": 25,
-  "regions": 8
+  "regions": 0
  },
- "blocked_responses": 0,
+ "blocked_responses": 4,
  "status": "ok",
- "requests": 52,
- "seconds": 73.2
+ "requests": 73,
+ "seconds": 127.5
 }
