@@ -3,15 +3,17 @@
  "name": "Ivanhoe",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ivanhoe-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T11:43:25+00:00",
+ "fetched_at": "2026-11-29T11:54:01+00:00",
  "title": "Ivanhoe election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:20",
+ "last_updated": "Sunday, 29 November 2026 22:02:45",
  "enrolment": 50245,
  "formal": 34962,
  "informal": 1934,
  "total_votes": 36896,
  "counted_pct": 73.43,
- "notes": [],
+ "notes": [
+  "We will update this pairing with a 3-candidate-preferred count once recheck begins for this district, from Monday 30 November."
+ ],
  "primary": [
   {
    "candidate": "KENNEDY, Michelle",
@@ -62,7 +64,22 @@
    "pct": 0.51
   }
  ],
+ "tcp": [
+  {
+   "candidate": "CARBINES, Anthony",
+   "party": "Australian Labor Party",
+   "votes": 17160,
+   "pct": 49.09
+  },
+  {
+   "candidate": "LOPEZ RIOS, Oscar",
+   "party": "Liberal",
+   "votes": 17797,
+   "pct": 50.91
+  }
+ ],
  "links": {
-  "booths_primary": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ivanhoe-district-results/Ivanhoe-District-results-by-voting-centre"
+  "booths_primary": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ivanhoe-district-results/Ivanhoe-District-results-by-voting-centre",
+  "booths_tcp": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ivanhoe-district-results/Ivanhoe-2CP-results-by-voting-centre"
  }
 }
