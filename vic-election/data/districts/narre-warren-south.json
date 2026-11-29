@@ -3,9 +3,9 @@
  "name": "Narre Warren South",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/narre-warren-south-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T11:37:28+00:00",
+ "fetched_at": "2026-11-29T11:46:39+00:00",
  "title": "Narre Warren South election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:28:51",
+ "last_updated": "Sunday, 29 November 2026 22:37:23",
  "enrolment": 57195,
  "formal": 35554,
  "informal": 2595,
@@ -66,16 +66,16 @@
  ],
  "tcp": [
   {
-   "candidate": "HAMMOND, Trevor",
-   "party": "One Nation Victoria",
-   "votes": 8159,
-   "pct": 46.58
-  },
-  {
    "candidate": "KOOMEN, Stefan",
    "party": "Australian Labor Party",
-   "votes": 9358,
-   "pct": 53.42
+   "votes": 0,
+   "pct": 0.0
+  },
+  {
+   "candidate": "PETERSON, Norliah",
+   "party": "Liberal",
+   "votes": 0,
+   "pct": 0.0
   }
  ],
  "links": {
