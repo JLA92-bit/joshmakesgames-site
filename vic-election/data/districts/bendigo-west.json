@@ -3,73 +3,71 @@
  "name": "Bendigo West",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/bendigo-west-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T21:11:35+00:00",
+ "fetched_at": "2026-11-29T06:20:25+00:00",
  "title": "Bendigo West election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 04:00:47",
+ "last_updated": "Sunday, 29 November 2026 17:15:02",
  "enrolment": 49735,
- "formal": 34480,
- "informal": 1636,
- "total_votes": 36116,
- "counted_pct": 72.62,
- "notes": [
-  "Close Back to Results by district Home Results 2026 state election results District election page Results by district Bendigo West District results Bendigo West District results Listen Provisional results Last updated: Sunday, 29 November 2026 04:00:47 These results are provisional."
- ],
+ "formal": 39059,
+ "informal": 1958,
+ "total_votes": 41017,
+ "counted_pct": 82.47,
+ "notes": [],
  "primary": [
   {
    "candidate": "SHALEVSKI, Tayne",
    "party": "Victorian Socialists",
-   "votes": 1774,
-   "pct": 5.15
+   "votes": 1965,
+   "pct": 5.03
   },
   {
    "candidate": "HUTCHINGS, David",
    "party": "The Nationals",
-   "votes": 9527,
-   "pct": 27.63
+   "votes": 11054,
+   "pct": 28.3
   },
   {
    "candidate": "TRANTER, Debra",
    "party": "Animal Justice Party",
-   "votes": 1569,
-   "pct": 4.55
+   "votes": 1755,
+   "pct": 4.49
   },
   {
    "candidate": "BALDWIN, Brenton",
    "party": "Australian Labor Party",
-   "votes": 6834,
-   "pct": 19.82
+   "votes": 7704,
+   "pct": 19.72
   },
   {
    "candidate": "SHAW, Liza",
    "party": "The Greens",
-   "votes": 6105,
-   "pct": 17.71
+   "votes": 6642,
+   "pct": 17.01
   },
   {
    "candidate": "HARISOPOULOS, Christos",
    "party": "Family First",
-   "votes": 698,
-   "pct": 2.02
+   "votes": 814,
+   "pct": 2.08
   },
   {
    "candidate": "MORGAN, Ellen",
    "party": "One Nation Victoria",
-   "votes": 7973,
-   "pct": 23.12
+   "votes": 9125,
+   "pct": 23.36
   }
  ],
  "tcp": [
   {
    "candidate": "HUTCHINGS, David",
    "party": "The Nationals",
-   "votes": 14262,
-   "pct": 53.36
+   "votes": 17487,
+   "pct": 54.34
   },
   {
    "candidate": "BALDWIN, Brenton",
    "party": "Australian Labor Party",
-   "votes": 12468,
-   "pct": 46.64
+   "votes": 14694,
+   "pct": 45.66
   }
  ],
  "links": {

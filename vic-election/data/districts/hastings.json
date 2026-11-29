@@ -3,9 +3,9 @@
  "name": "Hastings",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/hastings-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T03:57:00+00:00",
+ "fetched_at": "2026-11-29T06:19:21+00:00",
  "title": "Hastings District results | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 14:55:06",
+ "last_updated": "Sunday, 29 November 2026 17:15:06",
  "enrolment": 50849,
  "formal": 37474,
  "informal": 1800,
@@ -60,14 +60,14 @@
   {
    "candidate": "MERCURIO, Paul",
    "party": "Australian Labor Party",
-   "votes": 14943,
-   "pct": 40.94
+   "votes": 15292,
+   "pct": 40.82
   },
   {
    "candidate": "ANGELICO, Peter",
    "party": "One Nation Victoria",
-   "votes": 21561,
-   "pct": 59.06
+   "votes": 22167,
+   "pct": 59.18
   }
  ],
  "links": {
@@ -531,18 +531,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "MERCURIO, Paul Australian Labor Party": 14943.0,
-     "ANGELICO, Peter One Nation Victoria": 21561.0,
+     "MERCURIO, Paul Australian Labor Party": 15292.0,
+     "ANGELICO, Peter One Nation Victoria": 22167.0,
      "Miss-sorts": 15.0,
-     "Informal votes": 1767.0,
-     "Total votes polled": 38286.0
+     "Informal votes": 1800.0,
+     "Total votes polled": 39274.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "MERCURIO, Paul Australian Labor Party": 40.94,
-     "ANGELICO, Peter One Nation Victoria": 59.06
+     "MERCURIO, Paul Australian Labor Party": 40.82,
+     "ANGELICO, Peter One Nation Victoria": 59.18
     }
    },
    {
@@ -810,11 +810,11 @@
    {
     "booth": "Postal votes",
     "values": {
-     "MERCURIO, Paul Australian Labor Party": 1558.0,
-     "ANGELICO, Peter One Nation Victoria": 861.0,
+     "MERCURIO, Paul Australian Labor Party": 1907.0,
+     "ANGELICO, Peter One Nation Victoria": 1467.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 51.0,
-     "Total votes polled": 2470.0
+     "Informal votes": 84.0,
+     "Total votes polled": 3458.0
     }
    },
    {
@@ -830,11 +830,11 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "MERCURIO, Paul Australian Labor Party": 1558.0,
-     "ANGELICO, Peter One Nation Victoria": 861.0,
+     "MERCURIO, Paul Australian Labor Party": 1907.0,
+     "ANGELICO, Peter One Nation Victoria": 1467.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 51.0,
-     "Total votes polled": 2470.0
+     "Informal votes": 84.0,
+     "Total votes polled": 3458.0
     }
    }
   ]

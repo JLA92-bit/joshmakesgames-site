@@ -3,73 +3,71 @@
  "name": "Monbulk",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/monbulk-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T21:11:53+00:00",
+ "fetched_at": "2026-11-29T06:20:43+00:00",
  "title": "Monbulk election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 04:00:54",
+ "last_updated": "Sunday, 29 November 2026 17:20:08",
  "enrolment": 50003,
- "formal": 28785,
- "informal": 1000,
- "total_votes": 29785,
- "counted_pct": 59.57,
- "notes": [
-  "Close Back to Results by district Home Results 2026 state election results District election page Results by district Monbulk District results Monbulk District results Listen Provisional results Last updated: Sunday, 29 November 2026 04:00:54 These results are provisional."
- ],
+ "formal": 34879,
+ "informal": 1260,
+ "total_votes": 36139,
+ "counted_pct": 72.27,
+ "notes": [],
  "primary": [
   {
    "candidate": "FITZMAURICE, Clare",
    "party": "Liberal",
-   "votes": 7981,
-   "pct": 27.73
+   "votes": 10168,
+   "pct": 29.15
   },
   {
    "candidate": "MANNERS, Craig",
    "party": "Family First",
-   "votes": 539,
-   "pct": 1.87
+   "votes": 668,
+   "pct": 1.92
   },
   {
    "candidate": "DE MARTINO, Daniela",
    "party": "Australian Labor Party",
-   "votes": 6177,
-   "pct": 21.46
+   "votes": 7312,
+   "pct": 20.96
   },
   {
    "candidate": "DOWELL, Adrian",
    "party": "One Nation Victoria",
-   "votes": 5868,
-   "pct": 20.39
+   "votes": 7328,
+   "pct": 21.01
   },
   {
    "candidate": "BLAIR, Merran",
    "party": "The Greens",
-   "votes": 5969,
-   "pct": 20.74
+   "votes": 6798,
+   "pct": 19.49
   },
   {
    "candidate": "WORMALD, Alyssa",
    "party": "Animal Justice Party",
-   "votes": 845,
-   "pct": 2.94
+   "votes": 1010,
+   "pct": 2.9
   },
   {
    "candidate": "BRIGGS, Noah",
    "party": "Victorian Socialists",
-   "votes": 1406,
-   "pct": 4.88
+   "votes": 1595,
+   "pct": 4.57
   }
  ],
  "tcp": [
   {
    "candidate": "FITZMAURICE, Clare",
    "party": "Liberal",
-   "votes": 10612,
-   "pct": 52.92
+   "votes": 17209,
+   "pct": 52.12
   },
   {
    "candidate": "DE MARTINO, Daniela",
    "party": "Australian Labor Party",
-   "votes": 9441,
-   "pct": 47.08
+   "votes": 15810,
+   "pct": 47.88
   }
  ],
  "links": {

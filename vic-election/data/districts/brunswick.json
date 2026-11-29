@@ -3,79 +3,77 @@
  "name": "Brunswick",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/brunswick-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T21:11:38+00:00",
+ "fetched_at": "2026-11-29T06:20:28+00:00",
  "title": "Brunswick election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 04:00:47",
+ "last_updated": "Sunday, 29 November 2026 17:15:02",
  "enrolment": 56194,
- "formal": 36109,
- "informal": 1681,
- "total_votes": 37790,
- "counted_pct": 67.25,
- "notes": [
-  "Close Back to Results by district Home Results 2026 state election results District election page Results by district Brunswick District results Brunswick District results Listen Provisional results Last updated: Sunday, 29 November 2026 04:00:47 These results are provisional."
- ],
+ "formal": 37560,
+ "informal": 1719,
+ "total_votes": 39279,
+ "counted_pct": 69.9,
+ "notes": [],
  "primary": [
   {
    "candidate": "FARMER, Naomi",
    "party": "Victorian Socialists",
-   "votes": 6768,
-   "pct": 18.74
+   "votes": 6910,
+   "pct": 18.4
   },
   {
    "candidate": "MARGELIS, John",
    "party": "Liberal",
-   "votes": 4371,
-   "pct": 12.11
+   "votes": 4761,
+   "pct": 12.68
   },
   {
    "candidate": "PULFORD, Adam",
    "party": "The Greens",
-   "votes": 16207,
-   "pct": 44.88
+   "votes": 16642,
+   "pct": 44.31
   },
   {
    "candidate": "HELMAN, Adam",
    "party": "One Nation Victoria",
-   "votes": 1661,
-   "pct": 4.6
+   "votes": 1773,
+   "pct": 4.72
   },
   {
    "candidate": "ROSE, India",
    "party": "Animal Justice Party",
-   "votes": 606,
-   "pct": 1.68
+   "votes": 637,
+   "pct": 1.7
   },
   {
    "candidate": "STEGER, Gabe",
    "party": "Australian Labor Party",
-   "votes": 5744,
-   "pct": 15.91
+   "votes": 6043,
+   "pct": 16.09
   },
   {
    "candidate": "AMANATIDIS, Jack",
    "party": "",
-   "votes": 169,
-   "pct": 0.47
+   "votes": 186,
+   "pct": 0.5
   },
   {
    "candidate": "YUAN, Melissa",
    "party": "",
-   "votes": 583,
-   "pct": 1.61
+   "votes": 608,
+   "pct": 1.62
   }
  ],
  "tcp": [
   {
    "candidate": "PULFORD, Adam",
    "party": "The Greens",
-   "votes": 26804,
-   "pct": 74.28
+   "votes": 27726,
+   "pct": 73.87
   },
   {
    "candidate": "STEGER, Gabe",
    "party": "Australian Labor Party",
-   "votes": 9279,
-   "pct": 25.72
+   "votes": 9807,
+   "pct": 26.13
   }
  ],
  "links": {

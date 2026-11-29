@@ -3,71 +3,71 @@
  "name": "Murray Plains",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/murray-plains-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T03:57:18+00:00",
+ "fetched_at": "2026-11-29T06:19:40+00:00",
  "title": "Murray Plains election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 14:55:08",
+ "last_updated": "Sunday, 29 November 2026 17:15:08",
  "enrolment": 48371,
- "formal": 37500,
- "informal": 1725,
- "total_votes": 39225,
- "counted_pct": 81.09,
+ "formal": 37907,
+ "informal": 1795,
+ "total_votes": 39702,
+ "counted_pct": 82.08,
  "notes": [],
  "primary": [
   {
    "candidate": "COLLARD, Peita",
    "party": "Animal Justice Party",
-   "votes": 841,
-   "pct": 2.24
+   "votes": 856,
+   "pct": 2.26
   },
   {
    "candidate": "HOSKING, Brett",
    "party": "The Nationals",
-   "votes": 14571,
-   "pct": 38.86
+   "votes": 14769,
+   "pct": 38.96
   },
   {
    "candidate": "MCDONALD, Ewan",
    "party": "Family First",
-   "votes": 745,
-   "pct": 1.99
+   "votes": 761,
+   "pct": 2.01
   },
   {
    "candidate": "SMITH, Garner",
    "party": "One Nation Victoria",
-   "votes": 16716,
-   "pct": 44.58
+   "votes": 16832,
+   "pct": 44.4
   },
   {
    "candidate": "GRUNDY, Christine",
    "party": "Australian Labor Party",
-   "votes": 2301,
-   "pct": 6.14
+   "votes": 2332,
+   "pct": 6.15
   },
   {
    "candidate": "SANIF, Asyiqin",
    "party": "Victorian Socialists",
-   "votes": 346,
+   "votes": 348,
    "pct": 0.92
   },
   {
    "candidate": "COOK, Zoe",
    "party": "The Greens",
-   "votes": 1980,
-   "pct": 5.28
+   "votes": 2009,
+   "pct": 5.3
   }
  ],
  "tcp": [
   {
    "candidate": "HOSKING, Brett",
    "party": "The Nationals",
-   "votes": 19038,
-   "pct": 51.8
+   "votes": 19310,
+   "pct": 51.97
   },
   {
    "candidate": "SMITH, Garner",
    "party": "One Nation Victoria",
-   "votes": 17712,
-   "pct": 48.2
+   "votes": 17847,
+   "pct": 48.03
   }
  ],
  "links": {
@@ -90,27 +90,27 @@
    {
     "booth": "Total first preference votes",
     "values": {
-     "COLLARD, Peita Animal Justice Party": 841.0,
-     "HOSKING, Brett The Nationals": 14571.0,
-     "MCDONALD, Ewan Family First": 745.0,
-     "SMITH, Garner One Nation Victoria": 16716.0,
-     "GRUNDY, Christine Australian Labor Party": 2301.0,
-     "SANIF, Asyiqin Victorian Socialists": 346.0,
-     "COOK, Zoe The Greens": 1980.0,
-     "Informal votes": 1725.0,
-     "Total votes polled": 39225.0
+     "COLLARD, Peita Animal Justice Party": 856.0,
+     "HOSKING, Brett The Nationals": 14769.0,
+     "MCDONALD, Ewan Family First": 761.0,
+     "SMITH, Garner One Nation Victoria": 16832.0,
+     "GRUNDY, Christine Australian Labor Party": 2332.0,
+     "SANIF, Asyiqin Victorian Socialists": 348.0,
+     "COOK, Zoe The Greens": 2009.0,
+     "Informal votes": 1795.0,
+     "Total votes polled": 39702.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "COLLARD, Peita Animal Justice Party": 2.24,
-     "HOSKING, Brett The Nationals": 38.86,
-     "MCDONALD, Ewan Family First": 1.99,
-     "SMITH, Garner One Nation Victoria": 44.58,
-     "GRUNDY, Christine Australian Labor Party": 6.14,
+     "COLLARD, Peita Animal Justice Party": 2.26,
+     "HOSKING, Brett The Nationals": 38.96,
+     "MCDONALD, Ewan Family First": 2.01,
+     "SMITH, Garner One Nation Victoria": 44.4,
+     "GRUNDY, Christine Australian Labor Party": 6.15,
      "SANIF, Asyiqin Victorian Socialists": 0.92,
-     "COOK, Zoe The Greens": 5.28
+     "COOK, Zoe The Greens": 5.3
     }
    },
    {
@@ -670,15 +670,15 @@
    {
     "booth": "Murray Plains - MEVC",
     "values": {
-     "COLLARD, Peita Animal Justice Party": 0.0,
-     "HOSKING, Brett The Nationals": 0.0,
-     "MCDONALD, Ewan Family First": 0.0,
-     "SMITH, Garner One Nation Victoria": 0.0,
-     "GRUNDY, Christine Australian Labor Party": 0.0,
-     "SANIF, Asyiqin Victorian Socialists": 0.0,
-     "COOK, Zoe The Greens": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "COLLARD, Peita Animal Justice Party": 15.0,
+     "HOSKING, Brett The Nationals": 198.0,
+     "MCDONALD, Ewan Family First": 16.0,
+     "SMITH, Garner One Nation Victoria": 116.0,
+     "GRUNDY, Christine Australian Labor Party": 31.0,
+     "SANIF, Asyiqin Victorian Socialists": 2.0,
+     "COOK, Zoe The Greens": 29.0,
+     "Informal votes": 70.0,
+     "Total votes polled": 477.0
     }
    },
    {
@@ -698,15 +698,15 @@
    {
     "booth": "Early votes total",
     "values": {
-     "COLLARD, Peita Animal Justice Party": 445.0,
-     "HOSKING, Brett The Nationals": 7882.0,
-     "MCDONALD, Ewan Family First": 353.0,
-     "SMITH, Garner One Nation Victoria": 8635.0,
-     "GRUNDY, Christine Australian Labor Party": 1299.0,
-     "SANIF, Asyiqin Victorian Socialists": 160.0,
-     "COOK, Zoe The Greens": 1025.0,
-     "Informal votes": 824.0,
-     "Total votes polled": 20623.0
+     "COLLARD, Peita Animal Justice Party": 460.0,
+     "HOSKING, Brett The Nationals": 8080.0,
+     "MCDONALD, Ewan Family First": 369.0,
+     "SMITH, Garner One Nation Victoria": 8751.0,
+     "GRUNDY, Christine Australian Labor Party": 1330.0,
+     "SANIF, Asyiqin Victorian Socialists": 162.0,
+     "COOK, Zoe The Greens": 1054.0,
+     "Informal votes": 894.0,
+     "Total votes polled": 21100.0
     }
    },
    {
@@ -797,18 +797,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "HOSKING, Brett The Nationals": 19038.0,
-     "SMITH, Garner One Nation Victoria": 17712.0,
+     "HOSKING, Brett The Nationals": 19310.0,
+     "SMITH, Garner One Nation Victoria": 17847.0,
      "Miss-sorts": 61.0,
-     "Informal votes": 1715.0,
-     "Total votes polled": 38526.0
+     "Informal votes": 1785.0,
+     "Total votes polled": 39003.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "HOSKING, Brett The Nationals": 51.8,
-     "SMITH, Garner One Nation Victoria": 48.2
+     "HOSKING, Brett The Nationals": 51.97,
+     "SMITH, Garner One Nation Victoria": 48.03
     }
    },
    {
@@ -1212,11 +1212,11 @@
    {
     "booth": "Murray Plains - MEVC",
     "values": {
-     "HOSKING, Brett The Nationals": 0.0,
-     "SMITH, Garner One Nation Victoria": 0.0,
+     "HOSKING, Brett The Nationals": 272.0,
+     "SMITH, Garner One Nation Victoria": 135.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 70.0,
+     "Total votes polled": 477.0
     }
    },
    {
@@ -1232,11 +1232,11 @@
    {
     "booth": "Early votes total",
     "values": {
-     "HOSKING, Brett The Nationals": 10452.0,
-     "SMITH, Garner One Nation Victoria": 9291.0,
+     "HOSKING, Brett The Nationals": 10724.0,
+     "SMITH, Garner One Nation Victoria": 9426.0,
      "Miss-sorts": 56.0,
-     "Informal votes": 824.0,
-     "Total votes polled": 20623.0
+     "Informal votes": 894.0,
+     "Total votes polled": 21100.0
     }
    },
    {

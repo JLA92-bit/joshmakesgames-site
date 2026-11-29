@@ -3,85 +3,83 @@
  "name": "Melbourne",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/melbourne-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T21:11:53+00:00",
+ "fetched_at": "2026-11-29T06:20:41+00:00",
  "title": "Melbourne election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 04:00:54",
+ "last_updated": "Sunday, 29 November 2026 17:20:08",
  "enrolment": 57336,
- "formal": 36068,
- "informal": 1472,
- "total_votes": 37540,
- "counted_pct": 65.47,
- "notes": [
-  "Close Back to Results by district Home Results 2026 state election results District election page Results by district Melbourne District results Melbourne District results Listen Provisional results Last updated: Sunday, 29 November 2026 04:00:54 These results are provisional."
- ],
+ "formal": 36746,
+ "informal": 1490,
+ "total_votes": 38236,
+ "counted_pct": 66.69,
+ "notes": [],
  "primary": [
   {
    "candidate": "TUCKFIELD, Rowan",
    "party": "",
-   "votes": 399,
+   "votes": 408,
    "pct": 1.11
   },
   {
    "candidate": "SANDELL, Ellen",
    "party": "The Greens",
-   "votes": 13733,
-   "pct": 38.08
+   "votes": 13960,
+   "pct": 37.99
   },
   {
    "candidate": "MCCATHIE, Rob",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 264,
+   "votes": 270,
    "pct": 0.73
   },
   {
    "candidate": "GRIFFITHS, Davydd",
    "party": "Australian Labor Party",
-   "votes": 6082,
-   "pct": 16.86
+   "votes": 6188,
+   "pct": 16.84
   },
   {
    "candidate": "YUSUF, Mohamed",
    "party": "",
-   "votes": 444,
+   "votes": 451,
    "pct": 1.23
   },
   {
    "candidate": "JONES, Naomi",
    "party": "Animal Justice Party",
-   "votes": 587,
-   "pct": 1.63
+   "votes": 596,
+   "pct": 1.62
   },
   {
    "candidate": "CAMILLO, Rafael",
    "party": "Liberal",
-   "votes": 7805,
-   "pct": 21.64
+   "votes": 8016,
+   "pct": 21.81
   },
   {
    "candidate": "VAN DEN LAMB, Jordan",
    "party": "Victorian Socialists",
-   "votes": 4396,
-   "pct": 12.19
+   "votes": 4449,
+   "pct": 12.11
   },
   {
    "candidate": "COURTIS, Phillip",
    "party": "One Nation Victoria",
-   "votes": 2358,
-   "pct": 6.54
+   "votes": 2408,
+   "pct": 6.55
   }
  ],
  "tcp": [
   {
    "candidate": "SANDELL, Ellen",
    "party": "The Greens",
-   "votes": 22867,
-   "pct": 63.93
+   "votes": 23467,
+   "pct": 63.87
   },
   {
    "candidate": "GRIFFITHS, Davydd",
    "party": "Australian Labor Party",
-   "votes": 12903,
-   "pct": 36.07
+   "votes": 13275,
+   "pct": 36.13
   }
  ],
  "links": {

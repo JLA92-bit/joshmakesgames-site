@@ -3,73 +3,71 @@
  "name": "Euroa",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/euroa-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T21:11:44+00:00",
+ "fetched_at": "2026-11-29T06:20:34+00:00",
  "title": "Euroa election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 04:00:49",
+ "last_updated": "Sunday, 29 November 2026 17:20:04",
  "enrolment": 53147,
- "formal": 24337,
- "informal": 1117,
- "total_votes": 25454,
- "counted_pct": 47.89,
- "notes": [
-  "Close Back to Results by district Home Results 2026 state election results District election page Results by district Euroa District results Euroa District results Listen Provisional results Last updated: Sunday, 29 November 2026 04:00:49 These results are provisional."
- ],
+ "formal": 27955,
+ "informal": 1228,
+ "total_votes": 29183,
+ "counted_pct": 54.91,
+ "notes": [],
  "primary": [
   {
    "candidate": "CLEELAND, Annabelle",
    "party": "The Nationals",
-   "votes": 10164,
-   "pct": 41.76
+   "votes": 11861,
+   "pct": 42.43
   },
   {
    "candidate": "TAOUK, Moussa",
    "party": "Family First",
-   "votes": 417,
-   "pct": 1.71
+   "votes": 456,
+   "pct": 1.63
   },
   {
    "candidate": "REGAN, Alysia",
    "party": "The Greens",
-   "votes": 1733,
-   "pct": 7.12
+   "votes": 1942,
+   "pct": 6.95
   },
   {
    "candidate": "KELLY, Karina",
    "party": "Animal Justice Party",
-   "votes": 522,
+   "votes": 598,
    "pct": 2.14
   },
   {
    "candidate": "KELLY, Julian",
    "party": "Australian Labor Party",
-   "votes": 2400,
-   "pct": 9.86
+   "votes": 2805,
+   "pct": 10.03
   },
   {
    "candidate": "CAMPBELL, Steve",
    "party": "One Nation Victoria",
-   "votes": 8622,
-   "pct": 35.43
+   "votes": 9751,
+   "pct": 34.88
   },
   {
    "candidate": "LYLE, Zoe",
    "party": "Victorian Socialists",
-   "votes": 479,
-   "pct": 1.97
+   "votes": 542,
+   "pct": 1.94
   }
  ],
  "tcp": [
   {
    "candidate": "CLEELAND, Annabelle",
    "party": "The Nationals",
-   "votes": 12301,
-   "pct": 61.2
+   "votes": 13798,
+   "pct": 62.16
   },
   {
    "candidate": "CAMPBELL, Steve",
    "party": "One Nation Victoria",
-   "votes": 7798,
-   "pct": 38.8
+   "votes": 8400,
+   "pct": 37.84
   }
  ],
  "links": {

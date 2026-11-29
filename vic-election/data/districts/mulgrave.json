@@ -3,79 +3,77 @@
  "name": "Mulgrave",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/mulgrave-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T21:11:56+00:00",
+ "fetched_at": "2026-11-29T06:20:44+00:00",
  "title": "Mulgrave election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 04:00:54",
+ "last_updated": "Sunday, 29 November 2026 17:20:08",
  "enrolment": 48090,
- "formal": 28177,
- "informal": 1875,
- "total_votes": 30052,
- "counted_pct": 62.49,
- "notes": [
-  "Close Back to Results by district Home Results 2026 state election results District election page Results by district Mulgrave District results Mulgrave District results Listen Provisional results Last updated: Sunday, 29 November 2026 04:00:54 These results are provisional."
- ],
+ "formal": 28423,
+ "informal": 1889,
+ "total_votes": 30312,
+ "counted_pct": 63.03,
+ "notes": [],
  "primary": [
   {
    "candidate": "REBBECHI, Cody",
    "party": "One Nation Victoria",
-   "votes": 4107,
-   "pct": 14.58
+   "votes": 4155,
+   "pct": 14.62
   },
   {
    "candidate": "SCHOFIELD, Paul J",
    "party": "The Greens",
-   "votes": 3020,
-   "pct": 10.72
+   "votes": 3062,
+   "pct": 10.77
   },
   {
    "candidate": "TRAN, Charles",
    "party": "Liberal",
-   "votes": 9418,
-   "pct": 33.42
+   "votes": 9460,
+   "pct": 33.28
   },
   {
    "candidate": "FOSTER, Eden",
    "party": "Australian Labor Party",
-   "votes": 7990,
-   "pct": 28.36
+   "votes": 8069,
+   "pct": 28.39
   },
   {
    "candidate": "THEODOSSOPOULOU, Fotini",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 298,
+   "votes": 301,
    "pct": 1.06
   },
   {
    "candidate": "DOBRZYNSKI, Stewart",
    "party": "Family First",
-   "votes": 445,
+   "votes": 450,
    "pct": 1.58
   },
   {
    "candidate": "COOK, Ian",
    "party": "",
-   "votes": 2259,
-   "pct": 8.02
+   "votes": 2273,
+   "pct": 8.0
   },
   {
    "candidate": "BUCHANAN, Connor",
    "party": "Victorian Socialists",
-   "votes": 640,
-   "pct": 2.27
+   "votes": 653,
+   "pct": 2.3
   }
  ],
  "tcp": [
   {
    "candidate": "FOSTER, Eden",
    "party": "Australian Labor Party",
-   "votes": 12641,
-   "pct": 53.14
+   "votes": 12793,
+   "pct": 53.23
   },
   {
    "candidate": "COOK, Ian",
    "party": "",
-   "votes": 11148,
-   "pct": 46.86
+   "votes": 11242,
+   "pct": 46.77
   }
  ],
  "links": {

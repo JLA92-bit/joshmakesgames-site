@@ -3,73 +3,71 @@
  "name": "Glen Waverley",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/glen-waverley-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T21:11:47+00:00",
+ "fetched_at": "2026-11-29T06:20:37+00:00",
  "title": "Glen Waverley election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 04:00:52",
+ "last_updated": "Sunday, 29 November 2026 17:20:06",
  "enrolment": 50821,
- "formal": 34982,
- "informal": 1348,
- "total_votes": 36330,
- "counted_pct": 71.49,
- "notes": [
-  "Close Back to Results by district Home Results 2026 state election results District election page Results by district Glen Waverley District results Glen Waverley District results Listen Provisional results Last updated: Sunday, 29 November 2026 04:00:52 These results are provisional."
- ],
+ "formal": 36918,
+ "informal": 1402,
+ "total_votes": 38320,
+ "counted_pct": 75.4,
+ "notes": [],
  "primary": [
   {
    "candidate": "SUN, Jacky",
    "party": "Liberal",
-   "votes": 17211,
-   "pct": 49.2
+   "votes": 18318,
+   "pct": 49.62
   },
   {
    "candidate": "WHITE, Toyo",
    "party": "The Greens",
-   "votes": 4359,
-   "pct": 12.46
+   "votes": 4500,
+   "pct": 12.19
   },
   {
    "candidate": "NADARAJAH, Segar",
    "party": "Labour DLP",
-   "votes": 359,
-   "pct": 1.03
+   "votes": 384,
+   "pct": 1.04
   },
   {
    "candidate": "COX, Brad",
    "party": "One Nation Victoria",
-   "votes": 3457,
-   "pct": 9.88
+   "votes": 3621,
+   "pct": 9.81
   },
   {
    "candidate": "DOBIE, Anna",
    "party": "Family First",
-   "votes": 620,
-   "pct": 1.77
+   "votes": 668,
+   "pct": 1.81
   },
   {
    "candidate": "SIOW, Nicholas",
    "party": "Victorian Socialists",
-   "votes": 833,
-   "pct": 2.38
+   "votes": 860,
+   "pct": 2.33
   },
   {
    "candidate": "MULLAHY, John",
    "party": "Australian Labor Party",
-   "votes": 8143,
-   "pct": 23.28
+   "votes": 8567,
+   "pct": 23.21
   }
  ],
  "tcp": [
   {
    "candidate": "SUN, Jacky",
    "party": "Liberal",
-   "votes": 22180,
-   "pct": 63.42
+   "votes": 23549,
+   "pct": 63.8
   },
   {
    "candidate": "MULLAHY, John",
    "party": "Australian Labor Party",
-   "votes": 12795,
-   "pct": 36.58
+   "votes": 13362,
+   "pct": 36.2
   }
  ],
  "links": {

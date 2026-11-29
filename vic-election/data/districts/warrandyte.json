@@ -3,67 +3,65 @@
  "name": "Warrandyte",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/warrandyte-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T21:12:07+00:00",
+ "fetched_at": "2026-11-29T06:20:56+00:00",
  "title": "Warrandyte election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 04:00:59",
+ "last_updated": "Sunday, 29 November 2026 17:20:13",
  "enrolment": 52068,
- "formal": 32451,
- "informal": 792,
- "total_votes": 33243,
- "counted_pct": 63.85,
- "notes": [
-  "Close Back to Results by district Home Results 2026 state election results District election page Results by district Warrandyte District results Warrandyte District results Listen Provisional results Last updated: Sunday, 29 November 2026 04:00:59 These results are provisional."
- ],
+ "formal": 37864,
+ "informal": 889,
+ "total_votes": 38753,
+ "counted_pct": 74.43,
+ "notes": [],
  "primary": [
   {
    "candidate": "STANLEY, John",
    "party": "Victorian Socialists",
-   "votes": 935,
-   "pct": 2.88
+   "votes": 1085,
+   "pct": 2.87
   },
   {
    "candidate": "WERNER, Nicole",
    "party": "Liberal",
-   "votes": 18208,
-   "pct": 56.11
+   "votes": 21436,
+   "pct": 56.61
   },
   {
    "candidate": "PATERSON, Rebecca",
    "party": "Australian Labor Party",
-   "votes": 4467,
-   "pct": 13.77
+   "votes": 5174,
+   "pct": 13.66
   },
   {
    "candidate": "SCHWAB, Caleb",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 273,
+   "votes": 318,
    "pct": 0.84
   },
   {
    "candidate": "MURADIAN, Vanessa",
    "party": "The Greens",
-   "votes": 4522,
-   "pct": 13.93
+   "votes": 5072,
+   "pct": 13.4
   },
   {
    "candidate": "BURNSIDE, Mark",
    "party": "One Nation Victoria",
-   "votes": 4046,
-   "pct": 12.47
+   "votes": 4779,
+   "pct": 12.62
   }
  ],
  "tcp": [
   {
    "candidate": "WERNER, Nicole",
    "party": "Liberal",
-   "votes": 23907,
-   "pct": 73.67
+   "votes": 28044,
+   "pct": 74.07
   },
   {
    "candidate": "PATERSON, Rebecca",
    "party": "Australian Labor Party",
-   "votes": 8544,
-   "pct": 26.33
+   "votes": 9820,
+   "pct": 25.93
   }
  ],
  "links": {

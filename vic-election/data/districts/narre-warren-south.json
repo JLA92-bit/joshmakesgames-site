@@ -3,9 +3,9 @@
  "name": "Narre Warren South",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/narre-warren-south-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T03:58:15+00:00",
+ "fetched_at": "2026-11-29T06:19:50+00:00",
  "title": "Narre Warren South election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 14:55:08",
+ "last_updated": "Sunday, 29 November 2026 17:15:08",
  "enrolment": 57195,
  "formal": 32952,
  "informal": 2389,
@@ -66,14 +66,14 @@
   {
    "candidate": "HAMMOND, Trevor",
    "party": "One Nation Victoria",
-   "votes": 6037,
-   "pct": 45.73
+   "votes": 7037,
+   "pct": 47.18
   },
   {
    "candidate": "KOOMEN, Stefan",
    "party": "Australian Labor Party",
-   "votes": 7165,
-   "pct": 54.27
+   "votes": 7878,
+   "pct": 52.82
   }
  ],
  "links": {
@@ -613,18 +613,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "HAMMOND, Trevor One Nation Victoria": 6037.0,
-     "KOOMEN, Stefan Australian Labor Party": 7165.0,
+     "HAMMOND, Trevor One Nation Victoria": 7037.0,
+     "KOOMEN, Stefan Australian Labor Party": 7878.0,
      "Miss-sorts": 5.0,
-     "Informal votes": 1100.0,
-     "Total votes polled": 14307.0
+     "Informal votes": 1148.0,
+     "Total votes polled": 16068.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "HAMMOND, Trevor One Nation Victoria": 45.73,
-     "KOOMEN, Stefan Australian Labor Party": 54.27
+     "HAMMOND, Trevor One Nation Victoria": 47.18,
+     "KOOMEN, Stefan Australian Labor Party": 52.82
     }
    },
    {
@@ -922,11 +922,11 @@
    {
     "booth": "Postal votes",
     "values": {
-     "HAMMOND, Trevor One Nation Victoria": 801.0,
-     "KOOMEN, Stefan Australian Labor Party": 534.0,
+     "HAMMOND, Trevor One Nation Victoria": 1801.0,
+     "KOOMEN, Stefan Australian Labor Party": 1247.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 41.0,
-     "Total votes polled": 1376.0
+     "Informal votes": 89.0,
+     "Total votes polled": 3137.0
     }
    },
    {
@@ -942,11 +942,11 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "HAMMOND, Trevor One Nation Victoria": 801.0,
-     "KOOMEN, Stefan Australian Labor Party": 534.0,
+     "HAMMOND, Trevor One Nation Victoria": 1801.0,
+     "KOOMEN, Stefan Australian Labor Party": 1247.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 41.0,
-     "Total votes polled": 1376.0
+     "Informal votes": 89.0,
+     "Total votes polled": 3137.0
     }
    }
   ]

@@ -3,79 +3,77 @@
  "name": "Cranbourne",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/cranbourne-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T21:11:41+00:00",
+ "fetched_at": "2026-11-29T06:20:31+00:00",
  "title": "Cranbourne election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 04:00:49",
+ "last_updated": "Sunday, 29 November 2026 17:15:04",
  "enrolment": 58761,
- "formal": 35502,
- "informal": 2416,
- "total_votes": 37918,
- "counted_pct": 64.53,
- "notes": [
-  "Close Back to Results by district Home Results 2026 state election results District election page Results by district Cranbourne District results Cranbourne District results Listen Provisional results Last updated: Sunday, 29 November 2026 04:00:49 These results are provisional."
- ],
+ "formal": 36958,
+ "informal": 2456,
+ "total_votes": 39414,
+ "counted_pct": 67.08,
+ "notes": [],
  "primary": [
   {
    "candidate": "URQUIOLA, Liam",
    "party": "Legalise Cannabis Victoria",
-   "votes": 1293,
-   "pct": 3.64
+   "votes": 1351,
+   "pct": 3.66
   },
   {
    "candidate": "BAIRD, Craig",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 421,
-   "pct": 1.19
+   "votes": 427,
+   "pct": 1.16
   },
   {
    "candidate": "MERCER, Annalise",
    "party": "The Greens",
-   "votes": 4219,
-   "pct": 11.88
+   "votes": 4359,
+   "pct": 11.79
   },
   {
    "candidate": "TRIPODI, Gino",
    "party": "Liberal",
-   "votes": 10464,
-   "pct": 29.47
+   "votes": 10953,
+   "pct": 29.64
   },
   {
    "candidate": "RICHARDS, Pauline",
    "party": "Australian Labor Party",
-   "votes": 9098,
-   "pct": 25.63
+   "votes": 9379,
+   "pct": 25.38
   },
   {
    "candidate": "YUNIS, Reem",
    "party": "Victorian Socialists",
-   "votes": 773,
-   "pct": 2.18
+   "votes": 784,
+   "pct": 2.12
   },
   {
    "candidate": "HIRST, Andrew",
    "party": "One Nation Victoria",
-   "votes": 8403,
-   "pct": 23.67
+   "votes": 8826,
+   "pct": 23.88
   },
   {
    "candidate": "FOREMAN, Shane",
    "party": "Family First",
-   "votes": 831,
-   "pct": 2.34
+   "votes": 879,
+   "pct": 2.38
   }
  ],
  "tcp": [
   {
    "candidate": "RICHARDS, Pauline",
    "party": "Australian Labor Party",
-   "votes": 18010,
-   "pct": 50.77
+   "votes": 18579,
+   "pct": 50.31
   },
   {
    "candidate": "HIRST, Andrew",
    "party": "One Nation Victoria",
-   "votes": 17464,
-   "pct": 49.23
+   "votes": 18351,
+   "pct": 49.69
   }
  ],
  "links": {

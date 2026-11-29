@@ -3,21 +3,21 @@
  "name": "Sunbury",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/sunbury-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T03:57:45+00:00",
+ "fetched_at": "2026-11-29T06:20:09+00:00",
  "title": "Sunbury election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 14:55:13",
+ "last_updated": "Sunday, 29 November 2026 17:15:12",
  "enrolment": 51664,
- "formal": 26360,
+ "formal": 26359,
  "informal": 1892,
- "total_votes": 28252,
+ "total_votes": 28251,
  "counted_pct": 54.68,
  "notes": [],
  "primary": [
   {
    "candidate": "BREMNER, Adam",
    "party": "Victorian Socialists",
-   "votes": 1725,
-   "pct": 6.54
+   "votes": 1726,
+   "pct": 6.55
   },
   {
    "candidate": "DABROWSKI, Elita",
@@ -34,7 +34,7 @@
   {
    "candidate": "COTTOM, Simmone",
    "party": "Liberal",
-   "votes": 7806,
+   "votes": 7804,
    "pct": 29.61
   },
   {
@@ -84,14 +84,14 @@
   {
    "candidate": "DABROWSKI, Elita",
    "party": "One Nation Victoria",
-   "votes": 14633,
-   "pct": 59.81
+   "votes": 15848,
+   "pct": 60.16
   },
   {
    "candidate": "BULL, Josh",
    "party": "Australian Labor Party",
-   "votes": 9832,
-   "pct": 40.19
+   "votes": 10495,
+   "pct": 39.84
   }
  ],
  "links": {
@@ -118,10 +118,10 @@
    {
     "booth": "Total first preference votes",
     "values": {
-     "BREMNER, Adam Victorian Socialists": 1725.0,
+     "BREMNER, Adam Victorian Socialists": 1726.0,
      "DABROWSKI, Elita One Nation Victoria": 7986.0,
      "VINE, Geoff The West Party": 156.0,
-     "COTTOM, Simmone Liberal": 7806.0,
+     "COTTOM, Simmone Liberal": 7804.0,
      "BULL, Josh Australian Labor Party": 4665.0,
      "MOHR, Rohanna Animal Justice Party": 438.0,
      "BETHI, Bhasker Reddy The Republican": 32.0,
@@ -130,13 +130,13 @@
      "GRANGER BROWN, Lauren": 2522.0,
      "BATRES, Elmer Family First": 503.0,
      "Informal votes": 1892.0,
-     "Total votes polled": 28252.0
+     "Total votes polled": 28251.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "BREMNER, Adam Victorian Socialists": 6.54,
+     "BREMNER, Adam Victorian Socialists": 6.55,
      "DABROWSKI, Elita One Nation Victoria": 30.3,
      "VINE, Geoff The West Party": 0.59,
      "COTTOM, Simmone Liberal": 29.61,
@@ -596,10 +596,10 @@
    {
     "booth": "Postal votes",
     "values": {
-     "BREMNER, Adam Victorian Socialists": 102.0,
+     "BREMNER, Adam Victorian Socialists": 103.0,
      "DABROWSKI, Elita One Nation Victoria": 1001.0,
      "VINE, Geoff The West Party": 13.0,
-     "COTTOM, Simmone Liberal": 1132.0,
+     "COTTOM, Simmone Liberal": 1130.0,
      "BULL, Josh Australian Labor Party": 600.0,
      "MOHR, Rohanna Animal Justice Party": 73.0,
      "BETHI, Bhasker Reddy The Republican": 5.0,
@@ -608,7 +608,7 @@
      "GRANGER BROWN, Lauren": 225.0,
      "BATRES, Elmer Family First": 72.0,
      "Informal votes": 135.0,
-     "Total votes polled": 3428.0
+     "Total votes polled": 3427.0
     }
    },
    {
@@ -632,10 +632,10 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "BREMNER, Adam Victorian Socialists": 102.0,
+     "BREMNER, Adam Victorian Socialists": 103.0,
      "DABROWSKI, Elita One Nation Victoria": 1001.0,
      "VINE, Geoff The West Party": 13.0,
-     "COTTOM, Simmone Liberal": 1132.0,
+     "COTTOM, Simmone Liberal": 1130.0,
      "BULL, Josh Australian Labor Party": 600.0,
      "MOHR, Rohanna Animal Justice Party": 73.0,
      "BETHI, Bhasker Reddy The Republican": 5.0,
@@ -644,7 +644,7 @@
      "GRANGER BROWN, Lauren": 225.0,
      "BATRES, Elmer Family First": 72.0,
      "Informal votes": 135.0,
-     "Total votes polled": 3428.0
+     "Total votes polled": 3427.0
     }
    }
   ]
@@ -661,18 +661,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "DABROWSKI, Elita One Nation Victoria": 14633.0,
-     "BULL, Josh Australian Labor Party": 9832.0,
+     "DABROWSKI, Elita One Nation Victoria": 15848.0,
+     "BULL, Josh Australian Labor Party": 10495.0,
      "Miss-sorts": 16.0,
-     "Informal votes": 1820.0,
-     "Total votes polled": 26301.0
+     "Informal votes": 1892.0,
+     "Total votes polled": 28251.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "DABROWSKI, Elita One Nation Victoria": 59.81,
-     "BULL, Josh Australian Labor Party": 40.19
+     "DABROWSKI, Elita One Nation Victoria": 60.16,
+     "BULL, Josh Australian Labor Party": 39.84
     }
    },
    {
@@ -930,11 +930,11 @@
    {
     "booth": "Postal votes",
     "values": {
-     "DABROWSKI, Elita One Nation Victoria": 899.0,
-     "BULL, Josh Australian Labor Party": 515.0,
+     "DABROWSKI, Elita One Nation Victoria": 2114.0,
+     "BULL, Josh Australian Labor Party": 1178.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 63.0,
-     "Total votes polled": 1477.0
+     "Informal votes": 135.0,
+     "Total votes polled": 3427.0
     }
    },
    {
@@ -950,11 +950,11 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "DABROWSKI, Elita One Nation Victoria": 899.0,
-     "BULL, Josh Australian Labor Party": 515.0,
+     "DABROWSKI, Elita One Nation Victoria": 2114.0,
+     "BULL, Josh Australian Labor Party": 1178.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 63.0,
-     "Total votes polled": 1477.0
+     "Informal votes": 135.0,
+     "Total votes polled": 3427.0
     }
    }
   ]

@@ -3,73 +3,71 @@
  "name": "Polwarth",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/polwarth-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T21:12:00+00:00",
+ "fetched_at": "2026-11-29T06:20:49+00:00",
  "title": "Polwarth election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 04:00:56",
+ "last_updated": "Sunday, 29 November 2026 17:20:10",
  "enrolment": 55081,
- "formal": 34817,
- "informal": 1496,
- "total_votes": 36313,
- "counted_pct": 65.93,
- "notes": [
-  "Close Back to Results by district Home Results 2026 state election results District election page Results by district Polwarth District results Polwarth District results Listen Provisional results Last updated: Sunday, 29 November 2026 04:00:56 These results are provisional."
- ],
+ "formal": 39009,
+ "informal": 1764,
+ "total_votes": 40773,
+ "counted_pct": 74.02,
+ "notes": [],
  "primary": [
   {
    "candidate": "TOLLEY, Lula",
    "party": "Victorian Socialists",
-   "votes": 830,
-   "pct": 2.38
+   "votes": 945,
+   "pct": 2.42
   },
   {
    "candidate": "RIORDAN, Richard",
    "party": "Liberal",
-   "votes": 14964,
-   "pct": 42.98
+   "votes": 16826,
+   "pct": 43.13
   },
   {
    "candidate": "HUSSEIN, Hutch",
    "party": "Australian Labor Party",
-   "votes": 4797,
-   "pct": 13.78
+   "votes": 5323,
+   "pct": 13.65
   },
   {
    "candidate": "HOLDEN, Jesse",
    "party": "The Greens",
-   "votes": 6550,
-   "pct": 18.81
+   "votes": 7201,
+   "pct": 18.46
   },
   {
    "candidate": "CARBINS, Brenton",
    "party": "Citizens Party",
-   "votes": 208,
-   "pct": 0.6
+   "votes": 225,
+   "pct": 0.58
   },
   {
    "candidate": "MALCOLM, Anna",
    "party": "One Nation Victoria",
-   "votes": 6884,
-   "pct": 19.77
+   "votes": 7881,
+   "pct": 20.2
   },
   {
    "candidate": "COLLA, Vince",
    "party": "Family First",
-   "votes": 584,
-   "pct": 1.68
+   "votes": 608,
+   "pct": 1.56
   }
  ],
  "tcp": [
   {
    "candidate": "RIORDAN, Richard",
    "party": "Liberal",
-   "votes": 16044,
-   "pct": 70.05
+   "votes": 26434,
+   "pct": 67.78
   },
   {
    "candidate": "HUSSEIN, Hutch",
    "party": "Australian Labor Party",
-   "votes": 6861,
-   "pct": 29.95
+   "votes": 12563,
+   "pct": 32.22
   }
  ],
  "links": {

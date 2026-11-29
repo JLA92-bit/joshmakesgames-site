@@ -3,85 +3,83 @@
  "name": "Ovens Valley",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ovens-valley-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T21:11:59+00:00",
+ "fetched_at": "2026-11-29T06:20:49+00:00",
  "title": "Ovens Valley election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 04:00:56",
+ "last_updated": "Sunday, 29 November 2026 17:20:10",
  "enrolment": 49586,
- "formal": 31751,
- "informal": 1876,
- "total_votes": 33627,
- "counted_pct": 67.82,
- "notes": [
-  "Close Back to Results by district Home Results 2026 state election results District election page Results by district Ovens Valley District results Ovens Valley District results Listen Provisional results Last updated: Sunday, 29 November 2026 04:00:56 These results are provisional."
- ],
+ "formal": 35084,
+ "informal": 2056,
+ "total_votes": 37140,
+ "counted_pct": 74.9,
+ "notes": [],
  "primary": [
   {
    "candidate": "McCURDY, Tim",
    "party": "The Nationals",
-   "votes": 11167,
-   "pct": 35.17
+   "votes": 12281,
+   "pct": 35.0
   },
   {
    "candidate": "FIDGE, Julian",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 623,
-   "pct": 1.96
+   "votes": 708,
+   "pct": 2.02
   },
   {
    "candidate": "MURPHY, Bronwyn",
    "party": "Victorian Socialists",
-   "votes": 242,
-   "pct": 0.76
+   "votes": 290,
+   "pct": 0.83
   },
   {
    "candidate": "ROUEL, James",
    "party": "One Nation Victoria",
-   "votes": 9337,
-   "pct": 29.41
+   "votes": 10115,
+   "pct": 28.83
   },
   {
    "candidate": "MANNING, Steve",
    "party": "",
-   "votes": 6924,
-   "pct": 21.81
+   "votes": 7650,
+   "pct": 21.8
   },
   {
    "candidate": "NORTON-SMITH, Carol",
    "party": "Family First",
-   "votes": 317,
-   "pct": 1.0
+   "votes": 343,
+   "pct": 0.98
   },
   {
    "candidate": "SMITH, Jennifer",
    "party": "Australian Labor Party",
-   "votes": 1552,
-   "pct": 4.89
+   "votes": 1815,
+   "pct": 5.17
   },
   {
    "candidate": "GILBERT, Benjamin",
    "party": "The Greens",
-   "votes": 1250,
-   "pct": 3.94
+   "votes": 1494,
+   "pct": 4.26
   },
   {
    "candidate": "LITCHFIELD, Sue",
    "party": "Animal Justice Party",
-   "votes": 339,
-   "pct": 1.07
+   "votes": 388,
+   "pct": 1.11
   }
  ],
  "tcp": [
   {
    "candidate": "McCURDY, Tim",
    "party": "The Nationals",
-   "votes": 9723,
-   "pct": 60.13
+   "votes": 20213,
+   "pct": 63.48
   },
   {
    "candidate": "ROUEL, James",
    "party": "One Nation Victoria",
-   "votes": 6447,
-   "pct": 39.87
+   "votes": 11629,
+   "pct": 36.52
   }
  ],
  "links": {
