@@ -3,67 +3,65 @@
  "name": "Oakleigh",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/oakleigh-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T21:04:28+00:00",
+ "fetched_at": "2026-11-29T06:25:47+00:00",
  "title": "Oakleigh election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 04:00:56",
+ "last_updated": "Sunday, 29 November 2026 17:25:10",
  "enrolment": 54228,
- "formal": 34286,
- "informal": 908,
- "total_votes": 35194,
- "counted_pct": 64.9,
- "notes": [
-  "Close Back to Results by district Home Results 2026 state election results District election page Results by district Oakleigh District results Oakleigh District results Listen Provisional results Last updated: Sunday, 29 November 2026 04:00:56 These results are provisional."
- ],
+ "formal": 37285,
+ "informal": 946,
+ "total_votes": 38231,
+ "counted_pct": 70.5,
+ "notes": [],
  "primary": [
   {
    "candidate": "HSIEH, Hsiang-Han",
    "party": "The Greens",
-   "votes": 7023,
-   "pct": 20.48
+   "votes": 7493,
+   "pct": 20.1
   },
   {
    "candidate": "DIMOPOULOS, Steve",
    "party": "Australian Labor Party",
-   "votes": 9032,
-   "pct": 26.34
+   "votes": 9727,
+   "pct": 26.09
   },
   {
    "candidate": "JUNG, Martin",
    "party": "Liberal",
-   "votes": 11916,
-   "pct": 34.75
+   "votes": 13233,
+   "pct": 35.49
   },
   {
    "candidate": "CARTER, Brooke",
    "party": "One Nation Victoria",
-   "votes": 4357,
-   "pct": 12.71
+   "votes": 4721,
+   "pct": 12.66
   },
   {
    "candidate": "GRINTER, Matthew",
    "party": "Family First",
-   "votes": 548,
-   "pct": 1.6
+   "votes": 621,
+   "pct": 1.67
   },
   {
    "candidate": "BUGTER, Rowdy",
    "party": "Victorian Socialists",
-   "votes": 1410,
-   "pct": 4.11
+   "votes": 1490,
+   "pct": 4.0
   }
  ],
  "tcp": [
   {
    "candidate": "DIMOPOULOS, Steve",
    "party": "Australian Labor Party",
-   "votes": 16735,
-   "pct": 48.85
+   "votes": 17907,
+   "pct": 48.06
   },
   {
    "candidate": "JUNG, Martin",
    "party": "Liberal",
-   "votes": 17526,
-   "pct": 51.15
+   "votes": 19352,
+   "pct": 51.94
   }
  ],
  "links": {

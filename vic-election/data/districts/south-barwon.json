@@ -3,79 +3,77 @@
  "name": "South Barwon",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/south-barwon-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T21:04:33+00:00",
+ "fetched_at": "2026-11-29T06:25:53+00:00",
  "title": "South Barwon election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 04:00:59",
+ "last_updated": "Sunday, 29 November 2026 17:25:12",
  "enrolment": 61036,
- "formal": 36379,
- "informal": 1729,
- "total_votes": 38108,
- "counted_pct": 62.44,
- "notes": [
-  "Close Back to Results by district Home Results 2026 state election results District election page Results by district South Barwon District results South Barwon District results Listen Provisional results Last updated: Sunday, 29 November 2026 04:00:59 These results are provisional."
- ],
+ "formal": 44730,
+ "informal": 2065,
+ "total_votes": 46795,
+ "counted_pct": 76.67,
+ "notes": [],
  "primary": [
   {
    "candidate": "THISTLETON, Rebecca",
    "party": "Australian Labor Party",
-   "votes": 6249,
-   "pct": 17.18
+   "votes": 7767,
+   "pct": 17.36
   },
   {
    "candidate": "NELSON, Ron",
    "party": "",
-   "votes": 2061,
-   "pct": 5.67
+   "votes": 2510,
+   "pct": 5.61
   },
   {
    "candidate": "BARRON, Alan",
    "party": "Family First",
-   "votes": 690,
-   "pct": 1.9
+   "votes": 867,
+   "pct": 1.94
   },
   {
    "candidate": "HEDLEY, Freya",
    "party": "Socialist Alliance",
-   "votes": 292,
-   "pct": 0.8
+   "votes": 347,
+   "pct": 0.78
   },
   {
    "candidate": "GORMAN, Madilyn",
    "party": "Victorian Socialists",
-   "votes": 850,
-   "pct": 2.34
+   "votes": 1025,
+   "pct": 2.29
   },
   {
    "candidate": "GEARD, Josh",
    "party": "One Nation Victoria",
-   "votes": 7004,
-   "pct": 19.25
+   "votes": 8565,
+   "pct": 19.15
   },
   {
    "candidate": "SCHERRER, Izzy",
    "party": "The Greens",
-   "votes": 6855,
-   "pct": 18.84
+   "votes": 8145,
+   "pct": 18.21
   },
   {
    "candidate": "PETTIT, Libby",
    "party": "Liberal",
-   "votes": 12378,
-   "pct": 34.03
+   "votes": 15504,
+   "pct": 34.66
   }
  ],
  "tcp": [
   {
    "candidate": "THISTLETON, Rebecca",
    "party": "Australian Labor Party",
-   "votes": 6846,
-   "pct": 39.13
+   "votes": 6997,
+   "pct": 39.09
   },
   {
    "candidate": "PETTIT, Libby",
    "party": "Liberal",
-   "votes": 10651,
-   "pct": 60.87
+   "votes": 10903,
+   "pct": 60.91
   }
  ],
  "links": {

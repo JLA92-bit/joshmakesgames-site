@@ -3,91 +3,89 @@
  "name": "Werribee",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/werribee-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T21:04:36+00:00",
+ "fetched_at": "2026-11-29T06:25:56+00:00",
  "title": "Werribee election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 04:01:00",
+ "last_updated": "Sunday, 29 November 2026 17:25:14",
  "enrolment": 62801,
- "formal": 15656,
- "informal": 1214,
- "total_votes": 16870,
- "counted_pct": 26.86,
- "notes": [
-  "Close Back to Results by district Home Results 2026 state election results District election page Results by district Werribee District results Werribee District results Listen Provisional results Last updated: Sunday, 29 November 2026 04:01:00 These results are provisional."
- ],
+ "formal": 45276,
+ "informal": 3089,
+ "total_votes": 48365,
+ "counted_pct": 77.01,
+ "notes": [],
  "primary": [
   {
    "candidate": "HOPPER, Paul",
    "party": "The West Party",
-   "votes": 1253,
-   "pct": 8.0
+   "votes": 3780,
+   "pct": 8.35
   },
   {
    "candidate": "KUMAR, Tushar",
    "party": "The Greens",
-   "votes": 1841,
-   "pct": 11.76
+   "votes": 4482,
+   "pct": 9.9
   },
   {
    "candidate": "PATERAS, Paul",
    "party": "One Nation Victoria",
-   "votes": 3619,
-   "pct": 23.12
+   "votes": 10443,
+   "pct": 23.07
   },
   {
    "candidate": "CLARK, Reece",
    "party": "Liberal",
-   "votes": 3809,
-   "pct": 24.33
+   "votes": 11894,
+   "pct": 26.27
   },
   {
    "candidate": "EMERSON, Matt",
    "party": "Family First",
-   "votes": 450,
-   "pct": 2.87
+   "votes": 1287,
+   "pct": 2.84
   },
   {
    "candidate": "LISTER, John",
    "party": "Australian Labor Party",
-   "votes": 3408,
-   "pct": 21.77
+   "votes": 10204,
+   "pct": 22.54
   },
   {
    "candidate": "ORCHARD, Jeremy",
    "party": "Labour DLP",
-   "votes": 133,
-   "pct": 0.85
+   "votes": 307,
+   "pct": 0.68
   },
   {
    "candidate": "MUNRO, Sue",
    "party": "Victorian Socialists",
-   "votes": 969,
-   "pct": 6.19
+   "votes": 2448,
+   "pct": 5.41
   },
   {
    "candidate": "RAIZADA, Monica Sharma",
    "party": "",
-   "votes": 112,
-   "pct": 0.72
+   "votes": 284,
+   "pct": 0.63
   },
   {
    "candidate": "KAYAGURLA, Sandhya",
    "party": "The Republican",
-   "votes": 62,
-   "pct": 0.4
+   "votes": 147,
+   "pct": 0.32
   }
  ],
  "tcp": [
   {
    "candidate": "CLARK, Reece",
    "party": "Liberal",
-   "votes": 8005,
-   "pct": 53.85
+   "votes": 9437,
+   "pct": 54.41
   },
   {
    "candidate": "LISTER, John",
    "party": "Australian Labor Party",
-   "votes": 6860,
-   "pct": 46.15
+   "votes": 7907,
+   "pct": 45.59
   }
  ],
  "links": {

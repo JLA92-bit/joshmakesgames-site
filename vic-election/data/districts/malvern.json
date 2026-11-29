@@ -3,71 +3,71 @@
  "name": "Malvern",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/malvern-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T03:58:11+00:00",
+ "fetched_at": "2026-11-29T06:25:41+00:00",
  "title": "Malvern election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 14:55:06",
+ "last_updated": "Sunday, 29 November 2026 17:25:06",
  "enrolment": 49058,
- "formal": 24008,
- "informal": 698,
- "total_votes": 24706,
- "counted_pct": 50.36,
+ "formal": 33796,
+ "informal": 949,
+ "total_votes": 34745,
+ "counted_pct": 70.82,
  "notes": [],
  "primary": [
   {
    "candidate": "SEGAL, David",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 228,
-   "pct": 0.95
+   "votes": 311,
+   "pct": 0.92
   },
   {
    "candidate": "MARTIN, Peter",
    "party": "Australian Labor Party",
-   "votes": 2313,
-   "pct": 9.63
+   "votes": 2996,
+   "pct": 8.86
   },
   {
    "candidate": "BODE, Edward",
    "party": "One Nation Victoria",
-   "votes": 1546,
-   "pct": 6.44
+   "votes": 2051,
+   "pct": 6.07
   },
   {
    "candidate": "LEONARD, Gavin",
    "party": "Victorian Socialists",
-   "votes": 595,
-   "pct": 2.48
+   "votes": 799,
+   "pct": 2.36
   },
   {
    "candidate": "KATSIKIS, Georgia",
    "party": "The Greens",
-   "votes": 3456,
-   "pct": 14.4
+   "votes": 4587,
+   "pct": 13.57
   },
   {
    "candidate": "ZIGOURAS, Christina",
    "party": "",
-   "votes": 1499,
-   "pct": 6.24
+   "votes": 2077,
+   "pct": 6.15
   },
   {
    "candidate": "HAMER, Amelia",
    "party": "Liberal",
-   "votes": 14371,
-   "pct": 59.86
+   "votes": 20975,
+   "pct": 62.06
   }
  ],
  "tcp": [
   {
    "candidate": "ZIGOURAS, Christina",
    "party": "",
-   "votes": 5527,
-   "pct": 31.79
+   "votes": 8837,
+   "pct": 27.6
   },
   {
    "candidate": "HAMER, Amelia",
    "party": "Liberal",
-   "votes": 11858,
-   "pct": 68.21
+   "votes": 23184,
+   "pct": 72.4
   }
  ],
  "links": {

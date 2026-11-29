@@ -3,85 +3,83 @@
  "name": "Nepean",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/nepean-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T21:04:26+00:00",
+ "fetched_at": "2026-11-29T06:25:44+00:00",
  "title": "Nepean election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 04:00:54",
+ "last_updated": "Sunday, 29 November 2026 17:25:08",
  "enrolment": 51871,
- "formal": 33569,
- "informal": 2031,
- "total_votes": 35600,
- "counted_pct": 68.63,
- "notes": [
-  "Close Back to Results by district Home Results 2026 state election results District election page Results by district Nepean District results Nepean District results Listen Provisional results Last updated: Sunday, 29 November 2026 04:00:54 These results are provisional."
- ],
+ "formal": 38302,
+ "informal": 2208,
+ "total_votes": 40510,
+ "counted_pct": 78.1,
+ "notes": [],
  "primary": [
   {
    "candidate": "HEALY, Sianan",
    "party": "The Greens",
-   "votes": 4710,
-   "pct": 14.03
+   "votes": 5221,
+   "pct": 13.63
   },
   {
    "candidate": "SNOWBALL, Surbhi",
    "party": "Australian Labor Party",
-   "votes": 3279,
-   "pct": 9.77
+   "votes": 3602,
+   "pct": 9.4
   },
   {
    "candidate": "CHAMPION, Tamara",
    "party": "Animal Justice Party",
-   "votes": 556,
-   "pct": 1.66
+   "votes": 628,
+   "pct": 1.64
   },
   {
    "candidate": "HERCUS, Darren",
    "party": "One Nation Victoria",
-   "votes": 6873,
-   "pct": 20.47
+   "votes": 7521,
+   "pct": 19.64
   },
   {
    "candidate": "ROBBINS, Kim",
    "party": "",
-   "votes": 2588,
-   "pct": 7.71
+   "votes": 2992,
+   "pct": 7.81
   },
   {
    "candidate": "TOSCANO, Joseph",
    "party": "",
-   "votes": 102,
+   "votes": 113,
    "pct": 0.3
   },
   {
    "candidate": "WILLCOCKS, Seth",
    "party": "Victorian Socialists",
-   "votes": 377,
-   "pct": 1.12
+   "votes": 413,
+   "pct": 1.08
   },
   {
    "candidate": "MARSH, Anthony",
    "party": "Liberal",
-   "votes": 14713,
-   "pct": 43.83
+   "votes": 17406,
+   "pct": 45.44
   },
   {
    "candidate": "BROWN, Mike",
    "party": "Family First",
-   "votes": 371,
-   "pct": 1.11
+   "votes": 406,
+   "pct": 1.06
   }
  ],
  "tcp": [
   {
    "candidate": "HERCUS, Darren",
    "party": "One Nation Victoria",
-   "votes": 8654,
-   "pct": 26.83
+   "votes": 9866,
+   "pct": 25.79
   },
   {
    "candidate": "MARSH, Anthony",
    "party": "Liberal",
-   "votes": 23605,
-   "pct": 73.17
+   "votes": 28390,
+   "pct": 74.21
   }
  ],
  "links": {

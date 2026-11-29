@@ -3,45 +3,45 @@
  "name": "Dandenong",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/dandenong-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T03:58:03+00:00",
+ "fetched_at": "2026-11-29T06:25:32+00:00",
  "title": "Dandenong election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 14:55:04",
+ "last_updated": "Sunday, 29 November 2026 17:25:04",
  "enrolment": 54251,
- "formal": 35415,
- "informal": 3842,
- "total_votes": 39257,
- "counted_pct": 72.36,
+ "formal": 35436,
+ "informal": 3846,
+ "total_votes": 39282,
+ "counted_pct": 72.41,
  "notes": [],
  "primary": [
   {
    "candidate": "BILLINGS, William",
    "party": "Liberal",
    "votes": 9020,
-   "pct": 25.47
+   "pct": 25.45
   },
   {
    "candidate": "McMAHON, Jack",
    "party": "Victorian Socialists",
-   "votes": 1032,
+   "votes": 1031,
    "pct": 2.91
   },
   {
    "candidate": "KHAN, Arshad Ali",
    "party": "",
-   "votes": 578,
+   "votes": 577,
    "pct": 1.63
   },
   {
    "candidate": "HARVEY, Jacqueline",
    "party": "Family First",
-   "votes": 992,
+   "votes": 991,
    "pct": 2.8
   },
   {
    "candidate": "WILLIAMS, Gabrielle",
    "party": "Australian Labor Party",
-   "votes": 12618,
-   "pct": 35.63
+   "votes": 12619,
+   "pct": 35.61
   },
   {
    "candidate": "FORTE, Jordan",
@@ -52,28 +52,28 @@
   {
    "candidate": "D'ARCY, Catherine",
    "party": "The Greens",
-   "votes": 4868,
-   "pct": 13.75
+   "votes": 4891,
+   "pct": 13.8
   },
   {
    "candidate": "WRIGHT, Glenda",
    "party": "One Nation Victoria",
    "votes": 5959,
-   "pct": 16.83
+   "pct": 16.82
   }
  ],
  "tcp": [
   {
    "candidate": "WILLIAMS, Gabrielle",
    "party": "Australian Labor Party",
-   "votes": 17223,
-   "pct": 65.69
+   "votes": 21923,
+   "pct": 64.67
   },
   {
    "candidate": "WRIGHT, Glenda",
    "party": "One Nation Victoria",
-   "votes": 8996,
-   "pct": 34.31
+   "votes": 11977,
+   "pct": 35.33
   }
  ],
  "links": {

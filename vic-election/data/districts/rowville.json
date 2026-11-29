@@ -3,73 +3,71 @@
  "name": "Rowville",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/rowville-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T21:04:32+00:00",
+ "fetched_at": "2026-11-29T06:25:50+00:00",
  "title": "Rowville election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 04:00:57",
+ "last_updated": "Sunday, 29 November 2026 17:25:11",
  "enrolment": 50564,
- "formal": 37146,
- "informal": 1652,
- "total_votes": 38798,
- "counted_pct": 76.73,
- "notes": [
-  "Close Back to Results by district Home Results 2026 state election results District election page Results by district Rowville District results Rowville District results Listen Provisional results Last updated: Sunday, 29 November 2026 04:00:57 These results are provisional."
- ],
+ "formal": 38963,
+ "informal": 1700,
+ "total_votes": 40663,
+ "counted_pct": 80.42,
+ "notes": [],
  "primary": [
   {
    "candidate": "MASSEY, David",
    "party": "The Greens",
-   "votes": 4347,
-   "pct": 11.7
+   "votes": 4493,
+   "pct": 11.53
   },
   {
    "candidate": "WILLIAMS, Max",
    "party": "Liberal",
-   "votes": 18400,
-   "pct": 49.53
+   "votes": 19402,
+   "pct": 49.8
   },
   {
    "candidate": "DOBRZYNSKI, Fiona",
    "party": "Family First",
-   "votes": 938,
-   "pct": 2.53
+   "votes": 990,
+   "pct": 2.54
   },
   {
    "candidate": "SHAHBAZ, Muhammad",
    "party": "Australian Labor Party",
-   "votes": 5663,
+   "votes": 5943,
    "pct": 15.25
   },
   {
    "candidate": "WATT, Bradley",
    "party": "One Nation Victoria",
-   "votes": 6660,
-   "pct": 17.93
+   "votes": 6959,
+   "pct": 17.86
   },
   {
    "candidate": "ROBSON, Scott",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 303,
-   "pct": 0.82
+   "votes": 314,
+   "pct": 0.81
   },
   {
    "candidate": "HIEMSTRA, Lars",
    "party": "Victorian Socialists",
-   "votes": 835,
-   "pct": 2.25
+   "votes": 862,
+   "pct": 2.21
   }
  ],
  "tcp": [
   {
    "candidate": "WILLIAMS, Max",
    "party": "Liberal",
-   "votes": 27010,
-   "pct": 72.72
+   "votes": 28391,
+   "pct": 72.88
   },
   {
    "candidate": "SHAHBAZ, Muhammad",
    "party": "Australian Labor Party",
-   "votes": 10132,
-   "pct": 27.28
+   "votes": 10566,
+   "pct": 27.12
   }
  ],
  "links": {

@@ -3,77 +3,77 @@
  "name": "Bayswater",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/bayswater-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T03:57:54+00:00",
+ "fetched_at": "2026-11-29T06:25:23+00:00",
  "title": "Bayswater election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 14:55:02",
+ "last_updated": "Sunday, 29 November 2026 17:20:02",
  "enrolment": 51511,
- "formal": 31418,
- "informal": 1867,
- "total_votes": 33285,
- "counted_pct": 64.62,
+ "formal": 36905,
+ "informal": 2190,
+ "total_votes": 39095,
+ "counted_pct": 75.9,
  "notes": [],
  "primary": [
   {
    "candidate": "BLEAKNEY, Kayte",
    "party": "One Nation Victoria",
-   "votes": 6261,
-   "pct": 19.93
+   "votes": 7387,
+   "pct": 20.02
   },
   {
    "candidate": "KENNEDY, Jess",
    "party": "The Greens",
-   "votes": 4598,
-   "pct": 14.63
+   "votes": 5335,
+   "pct": 14.46
   },
   {
    "candidate": "BUXTON, Julie",
    "party": "Australian Labor Party",
-   "votes": 5912,
-   "pct": 18.82
+   "votes": 7005,
+   "pct": 18.98
   },
   {
    "candidate": "KITCHEN, David",
    "party": "Liberal",
-   "votes": 12056,
-   "pct": 38.37
+   "votes": 14130,
+   "pct": 38.29
   },
   {
    "candidate": "CLARKE, Mathew",
    "party": "",
-   "votes": 451,
-   "pct": 1.44
+   "votes": 522,
+   "pct": 1.41
   },
   {
    "candidate": "HUBBARD, Naomi",
    "party": "Labour DLP",
-   "votes": 178,
+   "votes": 211,
    "pct": 0.57
   },
   {
    "candidate": "FERGUSON, Alec",
    "party": "Victorian Socialists",
-   "votes": 1085,
-   "pct": 3.45
+   "votes": 1292,
+   "pct": 3.5
   },
   {
    "candidate": "COOMBES, Gary",
    "party": "Family First",
-   "votes": 877,
-   "pct": 2.79
+   "votes": 1023,
+   "pct": 2.77
   }
  ],
  "tcp": [
   {
    "candidate": "BUXTON, Julie",
    "party": "Australian Labor Party",
-   "votes": 11048,
-   "pct": 37.51
+   "votes": 13750,
+   "pct": 37.31
   },
   {
    "candidate": "KITCHEN, David",
    "party": "Liberal",
-   "votes": 18406,
-   "pct": 62.49
+   "votes": 23099,
+   "pct": 62.69
   }
  ],
  "links": {

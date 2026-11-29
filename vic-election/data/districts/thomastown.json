@@ -3,67 +3,65 @@
  "name": "Thomastown",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/thomastown-district-results",
  "status": 200,
- "fetched_at": "2026-11-28T21:04:35+00:00",
+ "fetched_at": "2026-11-29T06:25:53+00:00",
  "title": "Thomastown election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 04:00:59",
+ "last_updated": "Sunday, 29 November 2026 17:25:12",
  "enrolment": 56190,
- "formal": 29409,
- "informal": 1532,
- "total_votes": 30941,
- "counted_pct": 55.06,
- "notes": [
-  "Close Back to Results by district Home Results 2026 state election results District election page Results by district Thomastown District results Thomastown District results Listen Provisional results Last updated: Sunday, 29 November 2026 04:00:59 These results are provisional."
- ],
+ "formal": 34180,
+ "informal": 1811,
+ "total_votes": 35991,
+ "counted_pct": 64.05,
+ "notes": [],
  "primary": [
   {
    "candidate": "RANCIE, Rob",
    "party": "Family First",
-   "votes": 1144,
-   "pct": 3.89
+   "votes": 1379,
+   "pct": 4.03
   },
   {
    "candidate": "STOJCEVSKI, Belinda",
    "party": "Liberal",
-   "votes": 8158,
-   "pct": 27.74
+   "votes": 9437,
+   "pct": 27.61
   },
   {
    "candidate": "ANTHONY, Nadia",
    "party": "One Nation Victoria",
-   "votes": 5912,
-   "pct": 20.1
+   "votes": 7004,
+   "pct": 20.49
   },
   {
    "candidate": "REDDY, Priya",
    "party": "Victorian Socialists",
-   "votes": 3256,
-   "pct": 11.07
+   "votes": 3620,
+   "pct": 10.59
   },
   {
    "candidate": "HALFPENNY, Bronwyn",
    "party": "Australian Labor Party",
-   "votes": 7947,
-   "pct": 27.02
+   "votes": 9302,
+   "pct": 27.21
   },
   {
    "candidate": "TREWELLA, Gavin",
    "party": "The Greens",
-   "votes": 2992,
-   "pct": 10.17
+   "votes": 3438,
+   "pct": 10.06
   }
  ],
  "tcp": [
   {
    "candidate": "ANTHONY, Nadia",
    "party": "One Nation Victoria",
-   "votes": 6663,
-   "pct": 43.68
+   "votes": 8412,
+   "pct": 44.67
   },
   {
    "candidate": "HALFPENNY, Bronwyn",
    "party": "Australian Labor Party",
-   "votes": 8590,
-   "pct": 56.32
+   "votes": 10421,
+   "pct": 55.33
   }
  ],
  "links": {
