@@ -3,71 +3,73 @@
  "name": "Ashwood",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ashwood-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T17:15:58+00:00",
+ "fetched_at": "2026-11-30T12:17:25+00:00",
  "title": "Ashwood election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:16",
+ "last_updated": "Monday, 30 November 2026 21:25:23",
  "enrolment": 53131,
- "formal": 36626,
- "informal": 1318,
- "total_votes": 37944,
- "counted_pct": 71.42,
- "notes": [],
+ "formal": 38674,
+ "informal": 1490,
+ "total_votes": 40164,
+ "counted_pct": 75.59,
+ "notes": [
+  "We have started rechecking the votes for this district election."
+ ],
  "primary": [
   {
    "candidate": "UWIMANA, Enid",
    "party": "Family First",
-   "votes": 584,
-   "pct": 1.59
+   "votes": 626,
+   "pct": 1.62
   },
   {
    "candidate": "RANDALL, Tim",
    "party": "The Greens",
-   "votes": 6565,
-   "pct": 17.92
+   "votes": 6859,
+   "pct": 17.74
   },
   {
    "candidate": "FREGON, Matt",
    "party": "Australian Labor Party",
-   "votes": 6322,
-   "pct": 17.26
+   "votes": 6718,
+   "pct": 17.37
   },
   {
    "candidate": "VAN DER EYNDEN, Jacob",
    "party": "Victorian Socialists",
-   "votes": 934,
-   "pct": 2.55
+   "votes": 969,
+   "pct": 2.51
   },
   {
    "candidate": "ZOGRAPHOS, Theo",
    "party": "Liberal",
-   "votes": 17465,
-   "pct": 47.68
+   "votes": 18414,
+   "pct": 47.61
   },
   {
    "candidate": "JOSHI, Hitendra K.",
    "party": "",
-   "votes": 1683,
-   "pct": 4.6
+   "votes": 1755,
+   "pct": 4.54
   },
   {
    "candidate": "MITCHELL, Steven",
    "party": "One Nation Victoria",
-   "votes": 3073,
-   "pct": 8.39
+   "votes": 3333,
+   "pct": 8.62
   }
  ],
  "tcp": [
   {
    "candidate": "FREGON, Matt",
    "party": "Australian Labor Party",
-   "votes": 13012,
-   "pct": 37.04
+   "votes": 13484,
+   "pct": 37.01
   },
   {
    "candidate": "ZOGRAPHOS, Theo",
    "party": "Liberal",
-   "votes": 22116,
-   "pct": 62.96
+   "votes": 22953,
+   "pct": 62.99
   }
  ],
  "links": {

@@ -3,29 +3,29 @@
  "name": "Melbourne",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/melbourne-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T17:16:19+00:00",
+ "fetched_at": "2026-11-30T12:17:48+00:00",
  "title": "Melbourne election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:02:46",
+ "last_updated": "Monday, 30 November 2026 21:25:28",
  "enrolment": 57336,
- "formal": 36746,
- "informal": 1490,
- "total_votes": 38236,
- "counted_pct": 66.69,
+ "formal": 36820,
+ "informal": 1495,
+ "total_votes": 38315,
+ "counted_pct": 66.83,
  "notes": [
-  "We will update this pairing once recheck begins for this district, from Monday 30 November."
+  "We have started rechecking the votes for this district election."
  ],
  "primary": [
   {
    "candidate": "TUCKFIELD, Rowan",
    "party": "",
-   "votes": 408,
-   "pct": 1.11
+   "votes": 411,
+   "pct": 1.12
   },
   {
    "candidate": "SANDELL, Ellen",
    "party": "The Greens",
-   "votes": 13960,
-   "pct": 37.99
+   "votes": 13977,
+   "pct": 37.96
   },
   {
    "candidate": "MCCATHIE, Rob",
@@ -36,13 +36,13 @@
   {
    "candidate": "GRIFFITHS, Davydd",
    "party": "Australian Labor Party",
-   "votes": 6188,
-   "pct": 16.84
+   "votes": 6204,
+   "pct": 16.85
   },
   {
    "candidate": "YUSUF, Mohamed",
    "party": "",
-   "votes": 451,
+   "votes": 453,
    "pct": 1.23
   },
   {
@@ -54,34 +54,34 @@
   {
    "candidate": "CAMILLO, Rafael",
    "party": "Liberal",
-   "votes": 8016,
-   "pct": 21.81
+   "votes": 8038,
+   "pct": 21.83
   },
   {
    "candidate": "VAN DEN LAMB, Jordan",
    "party": "Victorian Socialists",
-   "votes": 4449,
-   "pct": 12.11
+   "votes": 4456,
+   "pct": 12.1
   },
   {
    "candidate": "COURTIS, Phillip",
    "party": "One Nation Victoria",
-   "votes": 2408,
-   "pct": 6.55
+   "votes": 2415,
+   "pct": 6.56
   }
  ],
  "tcp": [
   {
    "candidate": "SANDELL, Ellen",
    "party": "The Greens",
-   "votes": 23467,
-   "pct": 63.87
+   "votes": 2359,
+   "pct": 53.41
   },
   {
-   "candidate": "GRIFFITHS, Davydd",
-   "party": "Australian Labor Party",
-   "votes": 13275,
-   "pct": 36.13
+   "candidate": "CAMILLO, Rafael",
+   "party": "Liberal",
+   "votes": 2058,
+   "pct": 46.59
   }
  ],
  "links": {

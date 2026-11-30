@@ -3,56 +3,58 @@
  "name": "Monbulk",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/monbulk-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T17:16:20+00:00",
+ "fetched_at": "2026-11-30T12:17:50+00:00",
  "title": "Monbulk election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:22",
+ "last_updated": "Monday, 30 November 2026 21:25:29",
  "enrolment": 50003,
- "formal": 34879,
- "informal": 1260,
- "total_votes": 36139,
- "counted_pct": 72.27,
- "notes": [],
+ "formal": 34891,
+ "informal": 1280,
+ "total_votes": 36171,
+ "counted_pct": 72.34,
+ "notes": [
+  "We have started rechecking the votes for this district election."
+ ],
  "primary": [
   {
    "candidate": "FITZMAURICE, Clare",
    "party": "Liberal",
-   "votes": 10168,
-   "pct": 29.15
+   "votes": 10166,
+   "pct": 29.14
   },
   {
    "candidate": "MANNERS, Craig",
    "party": "Family First",
-   "votes": 668,
-   "pct": 1.92
+   "votes": 666,
+   "pct": 1.91
   },
   {
    "candidate": "DE MARTINO, Daniela",
    "party": "Australian Labor Party",
-   "votes": 7312,
-   "pct": 20.96
+   "votes": 7317,
+   "pct": 20.97
   },
   {
    "candidate": "DOWELL, Adrian",
    "party": "One Nation Victoria",
-   "votes": 7328,
+   "votes": 7329,
    "pct": 21.01
   },
   {
    "candidate": "BLAIR, Merran",
    "party": "The Greens",
-   "votes": 6798,
-   "pct": 19.49
+   "votes": 6804,
+   "pct": 19.5
   },
   {
    "candidate": "WORMALD, Alyssa",
    "party": "Animal Justice Party",
-   "votes": 1010,
-   "pct": 2.9
+   "votes": 1015,
+   "pct": 2.91
   },
   {
    "candidate": "BRIGGS, Noah",
    "party": "Victorian Socialists",
-   "votes": 1595,
+   "votes": 1594,
    "pct": 4.57
   }
  ],
@@ -60,14 +62,14 @@
   {
    "candidate": "FITZMAURICE, Clare",
    "party": "Liberal",
-   "votes": 18381,
-   "pct": 52.75
+   "votes": 18388,
+   "pct": 52.74
   },
   {
    "candidate": "DE MARTINO, Daniela",
    "party": "Australian Labor Party",
-   "votes": 16467,
-   "pct": 47.25
+   "votes": 16475,
+   "pct": 47.26
   }
  ],
  "links": {

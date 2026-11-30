@@ -3,79 +3,79 @@
  "name": "Brighton",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/brighton-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T17:16:05+00:00",
+ "fetched_at": "2026-11-30T12:17:32+00:00",
  "title": "Brighton election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:02:40",
+ "last_updated": "Monday, 30 November 2026 21:25:23",
  "enrolment": 50950,
- "formal": 35304,
- "informal": 1320,
- "total_votes": 36624,
- "counted_pct": 71.88,
+ "formal": 36656,
+ "informal": 1383,
+ "total_votes": 38039,
+ "counted_pct": 74.66,
  "notes": [
-  "We will update this pairing once recheck begins for this district, from Monday 30 November."
+  "We have started rechecking the votes for this district election."
  ],
  "primary": [
   {
    "candidate": "FAGAN, Alexander",
    "party": "One Nation Victoria",
-   "votes": 2781,
-   "pct": 7.88
+   "votes": 2877,
+   "pct": 7.85
   },
   {
    "candidate": "CASLEY, John",
    "party": "",
-   "votes": 175,
-   "pct": 0.5
+   "votes": 180,
+   "pct": 0.49
   },
   {
    "candidate": "HAIN, Anthony",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 248,
-   "pct": 0.7
+   "votes": 261,
+   "pct": 0.71
   },
   {
    "candidate": "MULLAHY, Bridget",
    "party": "Australian Labor Party",
-   "votes": 4316,
+   "votes": 4482,
    "pct": 12.23
   },
   {
    "candidate": "SMITH, Jessica",
    "party": "Victorian Socialists",
-   "votes": 823,
-   "pct": 2.33
+   "votes": 838,
+   "pct": 2.29
   },
   {
    "candidate": "NEWBURY, James",
    "party": "Liberal",
-   "votes": 20566,
-   "pct": 58.25
+   "votes": 21497,
+   "pct": 58.65
   },
   {
    "candidate": "VINCENT, Barry",
    "party": "Family First",
-   "votes": 184,
-   "pct": 0.52
+   "votes": 187,
+   "pct": 0.51
   },
   {
    "candidate": "BAIN, Ebony",
    "party": "The Greens",
-   "votes": 6211,
-   "pct": 17.59
+   "votes": 6334,
+   "pct": 17.28
   }
  ],
  "tcp": [
   {
-   "candidate": "MULLAHY, Bridget",
-   "party": "Australian Labor Party",
-   "votes": 7984,
-   "pct": 30.79
-  },
-  {
    "candidate": "NEWBURY, James",
    "party": "Liberal",
-   "votes": 17946,
-   "pct": 69.21
+   "votes": 5532,
+   "pct": 62.21
+  },
+  {
+   "candidate": "BAIN, Ebony",
+   "party": "The Greens",
+   "votes": 3360,
+   "pct": 37.79
   }
  ],
  "links": {

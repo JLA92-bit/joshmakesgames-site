@@ -3,73 +3,73 @@
  "name": "Caulfield",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/caulfield-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T17:16:08+00:00",
+ "fetched_at": "2026-11-30T12:17:35+00:00",
  "title": "Caulfield election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:02:42",
+ "last_updated": "Monday, 30 November 2026 21:25:25",
  "enrolment": 51087,
- "formal": 32625,
- "informal": 1179,
- "total_votes": 33804,
- "counted_pct": 66.17,
+ "formal": 33625,
+ "informal": 1218,
+ "total_votes": 34843,
+ "counted_pct": 68.2,
  "notes": [
-  "We will update this pairing once recheck begins for this district, from Monday 30 November."
+  "We have started rechecking the votes for this district election."
  ],
  "primary": [
   {
    "candidate": "DOLEJŠÍ, Angel",
    "party": "The Greens",
-   "votes": 6083,
-   "pct": 18.65
+   "votes": 6161,
+   "pct": 18.32
   },
   {
    "candidate": "SHROOT, Yaakov Ziv",
    "party": "",
-   "votes": 405,
-   "pct": 1.24
+   "votes": 420,
+   "pct": 1.25
   },
   {
    "candidate": "ABABNEH, Malak",
    "party": "Victorian Socialists",
-   "votes": 1294,
-   "pct": 3.97
+   "votes": 1327,
+   "pct": 3.95
   },
   {
    "candidate": "STAFRACE, Mikaela",
    "party": "Australian Labor Party",
-   "votes": 4566,
-   "pct": 14.0
+   "votes": 4649,
+   "pct": 13.83
   },
   {
    "candidate": "GILBERT, Geneviève",
    "party": "Family First",
-   "votes": 231,
-   "pct": 0.71
+   "votes": 235,
+   "pct": 0.7
   },
   {
    "candidate": "SOUTHWICK, David",
    "party": "Liberal",
-   "votes": 17474,
-   "pct": 53.56
+   "votes": 18177,
+   "pct": 54.06
   },
   {
    "candidate": "ABELMAN, Michael",
    "party": "One Nation Victoria",
-   "votes": 2572,
-   "pct": 7.88
+   "votes": 2656,
+   "pct": 7.9
   }
  ],
  "tcp": [
   {
-   "candidate": "STAFRACE, Mikaela",
-   "party": "Australian Labor Party",
-   "votes": 11382,
-   "pct": 34.91
+   "candidate": "DOLEJŠÍ, Angel",
+   "party": "The Greens",
+   "votes": 4313,
+   "pct": 34.77
   },
   {
    "candidate": "SOUTHWICK, David",
    "party": "Liberal",
-   "votes": 21226,
-   "pct": 65.09
+   "votes": 8090,
+   "pct": 65.23
   }
  ],
  "links": {

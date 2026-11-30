@@ -3,71 +3,73 @@
  "name": "Euroa",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/euroa-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T17:16:11+00:00",
+ "fetched_at": "2026-11-30T12:17:40+00:00",
  "title": "Euroa election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:19",
+ "last_updated": "Monday, 30 November 2026 21:25:25",
  "enrolment": 53147,
- "formal": 28000,
- "informal": 1242,
- "total_votes": 29242,
- "counted_pct": 55.02,
- "notes": [],
+ "formal": 37088,
+ "informal": 1723,
+ "total_votes": 38811,
+ "counted_pct": 73.03,
+ "notes": [
+  "We have started rechecking the votes for this district election."
+ ],
  "primary": [
   {
    "candidate": "CLEELAND, Annabelle",
    "party": "The Nationals",
-   "votes": 11882,
-   "pct": 42.44
+   "votes": 16558,
+   "pct": 44.65
   },
   {
    "candidate": "TAOUK, Moussa",
    "party": "Family First",
-   "votes": 454,
-   "pct": 1.62
+   "votes": 606,
+   "pct": 1.63
   },
   {
    "candidate": "REGAN, Alysia",
    "party": "The Greens",
-   "votes": 1943,
-   "pct": 6.94
+   "votes": 2611,
+   "pct": 7.04
   },
   {
    "candidate": "KELLY, Karina",
    "party": "Animal Justice Party",
-   "votes": 592,
-   "pct": 2.11
+   "votes": 757,
+   "pct": 2.04
   },
   {
    "candidate": "KELLY, Julian",
    "party": "Australian Labor Party",
-   "votes": 2810,
-   "pct": 10.04
+   "votes": 3603,
+   "pct": 9.71
   },
   {
    "candidate": "CAMPBELL, Steve",
    "party": "One Nation Victoria",
-   "votes": 9778,
-   "pct": 34.92
+   "votes": 12286,
+   "pct": 33.13
   },
   {
    "candidate": "LYLE, Zoe",
    "party": "Victorian Socialists",
-   "votes": 541,
-   "pct": 1.93
+   "votes": 667,
+   "pct": 1.8
   }
  ],
  "tcp": [
   {
    "candidate": "CLEELAND, Annabelle",
    "party": "The Nationals",
-   "votes": 13798,
-   "pct": 62.16
+   "votes": 21568,
+   "pct": 64.32
   },
   {
    "candidate": "CAMPBELL, Steve",
    "party": "One Nation Victoria",
-   "votes": 8400,
-   "pct": 37.84
+   "votes": 11965,
+   "pct": 35.68
   }
  ],
  "links": {

@@ -3,44 +3,46 @@
  "name": "Bulleen",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/bulleen-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T17:16:05+00:00",
+ "fetched_at": "2026-11-30T12:17:34+00:00",
  "title": "Bulleen election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:17",
+ "last_updated": "Monday, 30 November 2026 21:25:23",
  "enrolment": 51233,
- "formal": 35871,
- "informal": 2053,
- "total_votes": 37924,
- "counted_pct": 74.02,
- "notes": [],
+ "formal": 35894,
+ "informal": 2066,
+ "total_votes": 37960,
+ "counted_pct": 74.09,
+ "notes": [
+  "We have started rechecking the votes for this district election."
+ ],
  "primary": [
   {
    "candidate": "RUBLEE, Greg",
    "party": "",
-   "votes": 727,
-   "pct": 2.03
+   "votes": 726,
+   "pct": 2.02
   },
   {
    "candidate": "LIGHTBODY, Tomas",
    "party": "The Greens",
-   "votes": 4207,
+   "votes": 4210,
    "pct": 11.73
   },
   {
    "candidate": "HARVEY, Bradley",
    "party": "Family First",
-   "votes": 480,
+   "votes": 481,
    "pct": 1.34
   },
   {
    "candidate": "GUY, Matthew",
    "party": "Liberal",
-   "votes": 19633,
-   "pct": 54.73
+   "votes": 19639,
+   "pct": 54.71
   },
   {
    "candidate": "PALIOURAS, Amanda",
    "party": "",
-   "votes": 283,
+   "votes": 284,
    "pct": 0.79
   },
   {
@@ -52,28 +54,28 @@
   {
    "candidate": "DALE, Tim",
    "party": "Australian Labor Party",
-   "votes": 5254,
-   "pct": 14.65
+   "votes": 5263,
+   "pct": 14.66
   },
   {
    "candidate": "ATHARI, Mahdi",
    "party": "One Nation Victoria",
-   "votes": 4507,
-   "pct": 12.56
+   "votes": 4511,
+   "pct": 12.57
   }
  ],
  "tcp": [
   {
    "candidate": "GUY, Matthew",
    "party": "Liberal",
-   "votes": 24552,
-   "pct": 68.47
+   "votes": 24579,
+   "pct": 68.49
   },
   {
    "candidate": "DALE, Tim",
    "party": "Australian Labor Party",
-   "votes": 11305,
-   "pct": 31.53
+   "votes": 11306,
+   "pct": 31.51
   }
  ],
  "links": {

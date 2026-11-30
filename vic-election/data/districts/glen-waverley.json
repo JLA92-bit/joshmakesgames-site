@@ -3,26 +3,28 @@
  "name": "Glen Waverley",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/glen-waverley-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T17:16:14+00:00",
+ "fetched_at": "2026-11-30T12:17:43+00:00",
  "title": "Glen Waverley election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:20",
+ "last_updated": "Monday, 30 November 2026 21:25:27",
  "enrolment": 50821,
- "formal": 36918,
+ "formal": 36945,
  "informal": 1402,
- "total_votes": 38320,
- "counted_pct": 75.4,
- "notes": [],
+ "total_votes": 38347,
+ "counted_pct": 75.46,
+ "notes": [
+  "We have started rechecking the votes for this district election."
+ ],
  "primary": [
   {
    "candidate": "SUN, Jacky",
    "party": "Liberal",
-   "votes": 18318,
-   "pct": 49.62
+   "votes": 18336,
+   "pct": 49.63
   },
   {
    "candidate": "WHITE, Toyo",
    "party": "The Greens",
-   "votes": 4500,
+   "votes": 4503,
    "pct": 12.19
   },
   {
@@ -34,40 +36,40 @@
   {
    "candidate": "COX, Brad",
    "party": "One Nation Victoria",
-   "votes": 3621,
+   "votes": 3624,
    "pct": 9.81
   },
   {
    "candidate": "DOBIE, Anna",
    "party": "Family First",
-   "votes": 668,
+   "votes": 669,
    "pct": 1.81
   },
   {
    "candidate": "SIOW, Nicholas",
    "party": "Victorian Socialists",
-   "votes": 860,
+   "votes": 862,
    "pct": 2.33
   },
   {
    "candidate": "MULLAHY, John",
    "party": "Australian Labor Party",
    "votes": 8567,
-   "pct": 23.21
+   "pct": 23.19
   }
  ],
  "tcp": [
   {
    "candidate": "SUN, Jacky",
    "party": "Liberal",
-   "votes": 23549,
-   "pct": 63.8
+   "votes": 23617,
+   "pct": 63.94
   },
   {
    "candidate": "MULLAHY, John",
    "party": "Australian Labor Party",
-   "votes": 13362,
-   "pct": 36.2
+   "votes": 13321,
+   "pct": 36.06
   }
  ],
  "links": {

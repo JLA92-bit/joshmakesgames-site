@@ -3,74 +3,76 @@
  "name": "Northcote",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/northcote-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T17:16:24+00:00",
+ "fetched_at": "2026-11-30T12:17:54+00:00",
  "title": "Northcote election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:24",
+ "last_updated": "Monday, 30 November 2026 21:25:30",
  "enrolment": 53893,
- "formal": 39377,
- "informal": 1786,
- "total_votes": 41163,
- "counted_pct": 76.38,
- "notes": [],
+ "formal": 39378,
+ "informal": 1851,
+ "total_votes": 41229,
+ "counted_pct": 76.5,
+ "notes": [
+  "We have started rechecking the votes for this district election."
+ ],
  "primary": [
   {
    "candidate": "CIMBARO, Richard",
    "party": "Family First",
-   "votes": 343,
+   "votes": 342,
    "pct": 0.87
   },
   {
    "candidate": "PENMAN, Jim",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 314,
-   "pct": 0.8
+   "votes": 313,
+   "pct": 0.79
   },
   {
    "candidate": "LARKIN, Kath",
    "party": "Victorian Socialists",
-   "votes": 5695,
+   "votes": 5696,
    "pct": 14.46
   },
   {
    "candidate": "PILLEY, Clive",
    "party": "I'm Voting to Avoid the Fine",
-   "votes": 123,
+   "votes": 124,
    "pct": 0.31
   },
   {
    "candidate": "HILLMAN, Ian",
    "party": "",
-   "votes": 326,
-   "pct": 0.83
+   "votes": 324,
+   "pct": 0.82
   },
   {
    "candidate": "BRADBURY, Christopher",
    "party": "One Nation Victoria",
-   "votes": 2414,
-   "pct": 6.13
+   "votes": 2421,
+   "pct": 6.15
   },
   {
    "candidate": "AWAD, Lynda",
    "party": "Liberal",
-   "votes": 6232,
-   "pct": 15.83
+   "votes": 6226,
+   "pct": 15.81
   },
   {
    "candidate": "THEOPHANOUS, Kat",
    "party": "Australian Labor Party",
-   "votes": 9451,
+   "votes": 9450,
    "pct": 24.0
   },
   {
    "candidate": "KAFEL, Hannah",
    "party": "Free Palestine",
-   "votes": 134,
-   "pct": 0.34
+   "votes": 136,
+   "pct": 0.35
   },
   {
    "candidate": "GOME, Campbell",
    "party": "The Greens",
-   "votes": 14345,
+   "votes": 14346,
    "pct": 36.43
   }
  ],
@@ -78,14 +80,14 @@
   {
    "candidate": "THEOPHANOUS, Kat",
    "party": "Australian Labor Party",
-   "votes": 15761,
-   "pct": 40.07
+   "votes": 15723,
+   "pct": 39.99
   },
   {
    "candidate": "GOME, Campbell",
    "party": "The Greens",
-   "votes": 23574,
-   "pct": 59.93
+   "votes": 23597,
+   "pct": 60.01
   }
  ],
  "links": {
