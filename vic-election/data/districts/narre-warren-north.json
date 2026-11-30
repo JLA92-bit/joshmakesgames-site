@@ -3,29 +3,29 @@
  "name": "Narre Warren North",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/narre-warren-north-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T17:08:59+00:00",
+ "fetched_at": "2026-11-30T02:40:02+00:00",
  "title": "Narre Warren North election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:02:47",
+ "last_updated": "Monday, 30 November 2026 13:30:08",
  "enrolment": 53493,
- "formal": 35660,
- "informal": 2416,
- "total_votes": 38076,
+ "formal": 35656,
+ "informal": 2422,
+ "total_votes": 38078,
  "counted_pct": 71.18,
  "notes": [
-  "We will update this pairing once recheck begins for this district, from Monday 30 November."
+  "We have started rechecking the votes for this district election."
  ],
  "primary": [
   {
    "candidate": "NATHANIELSZ, Shemane",
    "party": "Liberal",
-   "votes": 10552,
+   "votes": 10550,
    "pct": 29.59
   },
   {
    "candidate": "CRUTCHFIELD, Sebastian",
    "party": "One Nation Victoria",
-   "votes": 8438,
-   "pct": 23.66
+   "votes": 8441,
+   "pct": 23.67
   },
   {
    "candidate": "UTOYO, Joshua",
@@ -36,7 +36,7 @@
   {
    "candidate": "EMMANUEL, Cristina",
    "party": "Family First",
-   "votes": 847,
+   "votes": 849,
    "pct": 2.38
   },
   {
@@ -48,34 +48,34 @@
   {
    "candidate": "WILSON, Belinda",
    "party": "Australian Labor Party",
-   "votes": 9492,
-   "pct": 26.62
+   "votes": 9486,
+   "pct": 26.6
   },
   {
    "candidate": "PERRY, Hayley",
    "party": "The Greens",
-   "votes": 4514,
+   "votes": 4515,
    "pct": 12.66
   },
   {
    "candidate": "McCRACKEN, Lachlan",
    "party": "Victorian Socialists",
-   "votes": 690,
+   "votes": 688,
    "pct": 1.93
   }
  ],
  "tcp": [
   {
-   "candidate": "CRUTCHFIELD, Sebastian",
-   "party": "One Nation Victoria",
-   "votes": 17424,
-   "pct": 50.46
+   "candidate": "NATHANIELSZ, Shemane",
+   "party": "Liberal",
+   "votes": 987,
+   "pct": 55.57
   },
   {
    "candidate": "WILSON, Belinda",
    "party": "Australian Labor Party",
-   "votes": 17106,
-   "pct": 49.54
+   "votes": 789,
+   "pct": 44.43
   }
  ],
  "links": {

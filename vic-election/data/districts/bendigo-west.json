@@ -3,44 +3,46 @@
  "name": "Bendigo West",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/bendigo-west-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T17:08:42+00:00",
+ "fetched_at": "2026-11-30T02:39:35+00:00",
  "title": "Bendigo West election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:16",
+ "last_updated": "Monday, 30 November 2026 13:30:01",
  "enrolment": 49735,
- "formal": 39059,
- "informal": 1958,
- "total_votes": 41017,
- "counted_pct": 82.47,
- "notes": [],
+ "formal": 39094,
+ "informal": 1966,
+ "total_votes": 41060,
+ "counted_pct": 82.56,
+ "notes": [
+  "We have started rechecking the votes for this district election."
+ ],
  "primary": [
   {
    "candidate": "SHALEVSKI, Tayne",
    "party": "Victorian Socialists",
-   "votes": 1965,
-   "pct": 5.03
+   "votes": 1964,
+   "pct": 5.02
   },
   {
    "candidate": "HUTCHINGS, David",
    "party": "The Nationals",
-   "votes": 11054,
-   "pct": 28.3
+   "votes": 11058,
+   "pct": 28.29
   },
   {
    "candidate": "TRANTER, Debra",
    "party": "Animal Justice Party",
-   "votes": 1755,
+   "votes": 1757,
    "pct": 4.49
   },
   {
    "candidate": "BALDWIN, Brenton",
    "party": "Australian Labor Party",
-   "votes": 7704,
-   "pct": 19.72
+   "votes": 7712,
+   "pct": 19.73
   },
   {
    "candidate": "SHAW, Liza",
    "party": "The Greens",
-   "votes": 6642,
+   "votes": 6649,
    "pct": 17.01
   },
   {
@@ -52,22 +54,22 @@
   {
    "candidate": "MORGAN, Ellen",
    "party": "One Nation Victoria",
-   "votes": 9125,
-   "pct": 23.36
+   "votes": 9140,
+   "pct": 23.38
   }
  ],
  "tcp": [
   {
    "candidate": "HUTCHINGS, David",
    "party": "The Nationals",
-   "votes": 17487,
-   "pct": 54.34
+   "votes": 17624,
+   "pct": 54.71
   },
   {
    "candidate": "BALDWIN, Brenton",
    "party": "Australian Labor Party",
-   "votes": 14694,
-   "pct": 45.66
+   "votes": 14592,
+   "pct": 45.29
   }
  ],
  "links": {

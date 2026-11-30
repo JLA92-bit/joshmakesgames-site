@@ -3,15 +3,17 @@
  "name": "Laverton",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/laverton-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T17:08:55+00:00",
+ "fetched_at": "2026-11-30T02:39:55+00:00",
  "title": "Laverton election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:21",
+ "last_updated": "Monday, 30 November 2026 13:30:06",
  "enrolment": 56046,
- "formal": 35385,
- "informal": 2909,
+ "formal": 35380,
+ "informal": 2914,
  "total_votes": 38294,
  "counted_pct": 68.33,
- "notes": [],
+ "notes": [
+  "We have started rechecking the votes for this district election."
+ ],
  "primary": [
   {
    "candidate": "NGUYEN, Lucy",
@@ -34,20 +36,20 @@
   {
    "candidate": "GARCIA, Jo",
    "party": "Family First",
-   "votes": 771,
-   "pct": 2.18
+   "votes": 769,
+   "pct": 2.17
   },
   {
    "candidate": "CONNOLLY, Sarah",
    "party": "Australian Labor Party",
-   "votes": 10029,
-   "pct": 28.34
+   "votes": 10024,
+   "pct": 28.33
   },
   {
    "candidate": "MANSOURI JAJAEE, Shohre",
    "party": "Animal Justice Party",
-   "votes": 381,
-   "pct": 1.08
+   "votes": 377,
+   "pct": 1.07
   },
   {
    "candidate": "CHITTEDI, Suchithra",
@@ -58,27 +60,27 @@
   {
    "candidate": "NOUNE, Ghada",
    "party": "Liberal",
-   "votes": 9381,
-   "pct": 26.51
+   "votes": 9382,
+   "pct": 26.52
   },
   {
    "candidate": "RUDD, Van Thanh",
    "party": "Victorian Socialists",
-   "votes": 2365,
-   "pct": 6.68
+   "votes": 2370,
+   "pct": 6.7
   }
  ],
  "tcp": [
   {
    "candidate": "CONNOLLY, Sarah",
    "party": "Australian Labor Party",
-   "votes": 18902,
+   "votes": 18905,
    "pct": 53.45
   },
   {
    "candidate": "NOUNE, Ghada",
    "party": "Liberal",
-   "votes": 16465,
+   "votes": 16463,
    "pct": 46.55
   }
  ],

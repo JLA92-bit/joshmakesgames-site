@@ -3,73 +3,73 @@
  "name": "Albert Park",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/albert-park-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T17:08:40+00:00",
+ "fetched_at": "2026-11-30T02:39:29+00:00",
  "title": "Albert Park election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:02:40",
+ "last_updated": "Monday, 30 November 2026 13:30:01",
  "enrolment": 51117,
- "formal": 34443,
- "informal": 1441,
- "total_votes": 35884,
- "counted_pct": 70.2,
+ "formal": 33856,
+ "informal": 1430,
+ "total_votes": 35286,
+ "counted_pct": 69.03,
  "notes": [
-  "We will update this pairing once recheck begins for this district, from Monday 30 November."
+  "We have started rechecking the votes for this district election."
  ],
  "primary": [
   {
    "candidate": "DRAGWIDGE, Georgie",
    "party": "",
-   "votes": 1972,
-   "pct": 5.73
+   "votes": 1949,
+   "pct": 5.76
   },
   {
    "candidate": "SEMMENS, Sonya",
    "party": "The Greens",
-   "votes": 7740,
-   "pct": 22.47
+   "votes": 7451,
+   "pct": 22.01
   },
   {
    "candidate": "COOK, Andrew",
    "party": "Liberal",
-   "votes": 13229,
-   "pct": 38.41
+   "votes": 13274,
+   "pct": 39.21
   },
   {
    "candidate": "TAYLOR, Nina",
    "party": "Australian Labor Party",
-   "votes": 6109,
-   "pct": 17.74
+   "votes": 5924,
+   "pct": 17.5
   },
   {
    "candidate": "KING, Adrian William",
    "party": "",
-   "votes": 677,
+   "votes": 668,
    "pct": 1.97
   },
   {
    "candidate": "LINDRUM, Tam",
    "party": "One Nation Victoria",
-   "votes": 3326,
-   "pct": 9.66
+   "votes": 3315,
+   "pct": 9.79
   },
   {
    "candidate": "BOLGER, Colleen",
    "party": "Victorian Socialists",
-   "votes": 1390,
-   "pct": 4.04
+   "votes": 1275,
+   "pct": 3.77
   }
  ],
  "tcp": [
   {
-   "candidate": "COOK, Andrew",
-   "party": "Liberal",
-   "votes": 18864,
-   "pct": 54.8
+   "candidate": "SEMMENS, Sonya",
+   "party": "The Greens",
+   "votes": 374,
+   "pct": 48.07
   },
   {
-   "candidate": "TAYLOR, Nina",
-   "party": "Australian Labor Party",
-   "votes": 15557,
-   "pct": 45.2
+   "candidate": "COOK, Andrew",
+   "party": "Liberal",
+   "votes": 404,
+   "pct": 51.93
   }
  ],
  "links": {

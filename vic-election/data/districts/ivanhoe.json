@@ -3,16 +3,16 @@
  "name": "Ivanhoe",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ivanhoe-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T17:08:53+00:00",
+ "fetched_at": "2026-11-30T02:39:52+00:00",
  "title": "Ivanhoe election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:02:45",
+ "last_updated": "Monday, 30 November 2026 13:30:06",
  "enrolment": 50245,
- "formal": 34962,
- "informal": 1934,
- "total_votes": 36896,
+ "formal": 34960,
+ "informal": 1937,
+ "total_votes": 36897,
  "counted_pct": 73.43,
  "notes": [
-  "We will update this pairing with a 3-candidate-preferred count once recheck begins for this district, from Monday 30 November."
+  "We have started rechecking the votes for this district election."
  ],
  "primary": [
   {
@@ -30,13 +30,13 @@
   {
    "candidate": "CARBINES, Anthony",
    "party": "Australian Labor Party",
-   "votes": 7645,
+   "votes": 7646,
    "pct": 21.87
   },
   {
    "candidate": "LOPEZ RIOS, Oscar",
    "party": "Liberal",
-   "votes": 12629,
+   "votes": 12626,
    "pct": 36.12
   },
   {
@@ -64,22 +64,7 @@
    "pct": 0.51
   }
  ],
- "tcp": [
-  {
-   "candidate": "CARBINES, Anthony",
-   "party": "Australian Labor Party",
-   "votes": 17160,
-   "pct": 49.09
-  },
-  {
-   "candidate": "LOPEZ RIOS, Oscar",
-   "party": "Liberal",
-   "votes": 17797,
-   "pct": 50.91
-  }
- ],
  "links": {
-  "booths_primary": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ivanhoe-district-results/Ivanhoe-District-results-by-voting-centre",
-  "booths_tcp": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ivanhoe-district-results/Ivanhoe-2CP-results-by-voting-centre"
+  "booths_primary": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ivanhoe-district-results/Ivanhoe-District-results-by-voting-centre"
  }
 }

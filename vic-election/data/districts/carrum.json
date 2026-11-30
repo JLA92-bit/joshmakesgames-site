@@ -3,15 +3,17 @@
  "name": "Carrum",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/carrum-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T17:08:46+00:00",
+ "fetched_at": "2026-11-30T02:39:40+00:00",
  "title": "Carrum election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:18",
+ "last_updated": "Monday, 30 November 2026 13:30:03",
  "enrolment": 54535,
- "formal": 38259,
- "informal": 1952,
+ "formal": 38257,
+ "informal": 1954,
  "total_votes": 40211,
  "counted_pct": 73.73,
- "notes": [],
+ "notes": [
+  "We have started rechecking the votes for this district election."
+ ],
  "primary": [
   {
    "candidate": "MATHEWS, Joshua",
@@ -28,7 +30,7 @@
   {
    "candidate": "MOORE, Carolyn",
    "party": "Animal Justice Party",
-   "votes": 671,
+   "votes": 670,
    "pct": 1.75
   },
   {
@@ -58,21 +60,21 @@
   {
    "candidate": "SHELLEY, Jeff",
    "party": "Liberal",
-   "votes": 12945,
-   "pct": 33.84
+   "votes": 12944,
+   "pct": 33.83
   }
  ],
  "tcp": [
   {
    "candidate": "KILKENNY, Sonya",
    "party": "Australian Labor Party",
-   "votes": 14992,
+   "votes": 14993,
    "pct": 39.23
   },
   {
    "candidate": "SHELLEY, Jeff",
    "party": "Liberal",
-   "votes": 23226,
+   "votes": 23224,
    "pct": 60.77
   }
  ],

@@ -3,15 +3,17 @@
  "name": "Werribee",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/werribee-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T17:09:07+00:00",
+ "fetched_at": "2026-11-30T02:40:14+00:00",
  "title": "Werribee election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:28",
+ "last_updated": "Monday, 30 November 2026 13:30:14",
  "enrolment": 62801,
- "formal": 45276,
- "informal": 3089,
- "total_votes": 48365,
- "counted_pct": 77.01,
- "notes": [],
+ "formal": 45271,
+ "informal": 3096,
+ "total_votes": 48367,
+ "counted_pct": 77.02,
+ "notes": [
+  "We have started rechecking the votes for this district election."
+ ],
  "primary": [
   {
    "candidate": "HOPPER, Paul",
@@ -22,20 +24,20 @@
   {
    "candidate": "KUMAR, Tushar",
    "party": "The Greens",
-   "votes": 4482,
+   "votes": 4480,
    "pct": 9.9
   },
   {
    "candidate": "PATERAS, Paul",
    "party": "One Nation Victoria",
-   "votes": 10443,
-   "pct": 23.07
+   "votes": 10438,
+   "pct": 23.06
   },
   {
    "candidate": "CLARK, Reece",
    "party": "Liberal",
-   "votes": 11894,
-   "pct": 26.27
+   "votes": 11896,
+   "pct": 26.28
   },
   {
    "candidate": "EMERSON, Matt",
@@ -78,14 +80,14 @@
   {
    "candidate": "CLARK, Reece",
    "party": "Liberal",
-   "votes": 17826,
-   "pct": 55.79
+   "votes": 17820,
+   "pct": 55.78
   },
   {
    "candidate": "LISTER, John",
    "party": "Australian Labor Party",
-   "votes": 14125,
-   "pct": 44.21
+   "votes": 14126,
+   "pct": 44.22
   }
  ],
  "links": {
@@ -112,17 +114,17 @@
     "booth": "Total first preference votes",
     "values": {
      "HOPPER, Paul The West Party": 3780.0,
-     "KUMAR, Tushar The Greens": 4482.0,
-     "PATERAS, Paul One Nation Victoria": 10443.0,
-     "CLARK, Reece Liberal": 11894.0,
+     "KUMAR, Tushar The Greens": 4480.0,
+     "PATERAS, Paul One Nation Victoria": 10438.0,
+     "CLARK, Reece Liberal": 11896.0,
      "EMERSON, Matt Family First": 1287.0,
      "LISTER, John Australian Labor Party": 10204.0,
      "ORCHARD, Jeremy Labour DLP": 307.0,
      "MUNRO, Sue Victorian Socialists": 2448.0,
      "RAIZADA, Monica Sharma": 284.0,
      "KAYAGURLA, Sandhya The Republican": 147.0,
-     "Informal votes": 3089.0,
-     "Total votes polled": 48365.0
+     "Informal votes": 3096.0,
+     "Total votes polled": 48367.0
     }
    },
    {
@@ -130,8 +132,8 @@
     "values": {
      "HOPPER, Paul The West Party": 8.35,
      "KUMAR, Tushar The Greens": 9.9,
-     "PATERAS, Paul One Nation Victoria": 23.07,
-     "CLARK, Reece Liberal": 26.27,
+     "PATERAS, Paul One Nation Victoria": 23.06,
+     "CLARK, Reece Liberal": 26.28,
      "EMERSON, Matt Family First": 2.84,
      "LISTER, John Australian Labor Party": 22.54,
      "ORCHARD, Jeremy Labour DLP": 0.68,
@@ -598,17 +600,17 @@
     "booth": "Postal votes",
     "values": {
      "HOPPER, Paul The West Party": 240.0,
-     "KUMAR, Tushar The Greens": 239.0,
-     "PATERAS, Paul One Nation Victoria": 847.0,
-     "CLARK, Reece Liberal": 784.0,
+     "KUMAR, Tushar The Greens": 237.0,
+     "PATERAS, Paul One Nation Victoria": 842.0,
+     "CLARK, Reece Liberal": 786.0,
      "EMERSON, Matt Family First": 78.0,
      "LISTER, John Australian Labor Party": 662.0,
      "ORCHARD, Jeremy Labour DLP": 24.0,
      "MUNRO, Sue Victorian Socialists": 90.0,
      "RAIZADA, Monica Sharma": 9.0,
      "KAYAGURLA, Sandhya The Republican": 12.0,
-     "Informal votes": 116.0,
-     "Total votes polled": 3101.0
+     "Informal votes": 123.0,
+     "Total votes polled": 3103.0
     }
    },
    {
@@ -632,17 +634,17 @@
     "booth": "Declaration votes total",
     "values": {
      "HOPPER, Paul The West Party": 240.0,
-     "KUMAR, Tushar The Greens": 239.0,
-     "PATERAS, Paul One Nation Victoria": 847.0,
-     "CLARK, Reece Liberal": 784.0,
+     "KUMAR, Tushar The Greens": 237.0,
+     "PATERAS, Paul One Nation Victoria": 842.0,
+     "CLARK, Reece Liberal": 786.0,
      "EMERSON, Matt Family First": 78.0,
      "LISTER, John Australian Labor Party": 662.0,
      "ORCHARD, Jeremy Labour DLP": 24.0,
      "MUNRO, Sue Victorian Socialists": 90.0,
      "RAIZADA, Monica Sharma": 9.0,
      "KAYAGURLA, Sandhya The Republican": 12.0,
-     "Informal votes": 116.0,
-     "Total votes polled": 3101.0
+     "Informal votes": 123.0,
+     "Total votes polled": 3103.0
     }
    }
   ]
@@ -659,18 +661,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "CLARK, Reece Liberal": 17826.0,
-     "LISTER, John Australian Labor Party": 14125.0,
+     "CLARK, Reece Liberal": 17820.0,
+     "LISTER, John Australian Labor Party": 14126.0,
      "Miss-sorts": 41.0,
-     "Informal votes": 2235.0,
-     "Total votes polled": 34227.0
+     "Informal votes": 2242.0,
+     "Total votes polled": 34229.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "CLARK, Reece Liberal": 55.79,
-     "LISTER, John Australian Labor Party": 44.21
+     "CLARK, Reece Liberal": 55.78,
+     "LISTER, John Australian Labor Party": 44.22
     }
    },
    {
@@ -948,11 +950,11 @@
    {
     "booth": "Postal votes",
     "values": {
-     "CLARK, Reece Liberal": 1124.0,
-     "LISTER, John Australian Labor Party": 727.0,
+     "CLARK, Reece Liberal": 1118.0,
+     "LISTER, John Australian Labor Party": 728.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 76.0,
-     "Total votes polled": 1927.0
+     "Informal votes": 83.0,
+     "Total votes polled": 1929.0
     }
    },
    {
@@ -968,11 +970,11 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "CLARK, Reece Liberal": 1124.0,
-     "LISTER, John Australian Labor Party": 727.0,
+     "CLARK, Reece Liberal": 1118.0,
+     "LISTER, John Australian Labor Party": 728.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 76.0,
-     "Total votes polled": 1927.0
+     "Informal votes": 83.0,
+     "Total votes polled": 1929.0
     }
    }
   ]

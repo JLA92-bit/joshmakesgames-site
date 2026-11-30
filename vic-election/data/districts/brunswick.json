@@ -3,33 +3,35 @@
  "name": "Brunswick",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/brunswick-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T17:08:44+00:00",
+ "fetched_at": "2026-11-30T02:39:38+00:00",
  "title": "Brunswick election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:17",
+ "last_updated": "Monday, 30 November 2026 13:30:02",
  "enrolment": 56194,
- "formal": 37560,
- "informal": 1719,
- "total_votes": 39279,
+ "formal": 37551,
+ "informal": 1731,
+ "total_votes": 39282,
  "counted_pct": 69.9,
- "notes": [],
+ "notes": [
+  "We have started rechecking the votes for this district election."
+ ],
  "primary": [
   {
    "candidate": "FARMER, Naomi",
    "party": "Victorian Socialists",
-   "votes": 6910,
-   "pct": 18.4
+   "votes": 6907,
+   "pct": 18.39
   },
   {
    "candidate": "MARGELIS, John",
    "party": "Liberal",
-   "votes": 4761,
-   "pct": 12.68
+   "votes": 4752,
+   "pct": 12.65
   },
   {
    "candidate": "PULFORD, Adam",
    "party": "The Greens",
    "votes": 16642,
-   "pct": 44.31
+   "pct": 44.32
   },
   {
    "candidate": "HELMAN, Adam",
@@ -40,14 +42,14 @@
   {
    "candidate": "ROSE, India",
    "party": "Animal Justice Party",
-   "votes": 637,
+   "votes": 638,
    "pct": 1.7
   },
   {
    "candidate": "STEGER, Gabe",
    "party": "Australian Labor Party",
-   "votes": 6043,
-   "pct": 16.09
+   "votes": 6045,
+   "pct": 16.1
   },
   {
    "candidate": "AMANATIDIS, Jack",
@@ -66,14 +68,14 @@
   {
    "candidate": "PULFORD, Adam",
    "party": "The Greens",
-   "votes": 27726,
-   "pct": 73.87
+   "votes": 27693,
+   "pct": 73.79
   },
   {
    "candidate": "STEGER, Gabe",
    "party": "Australian Labor Party",
-   "votes": 9807,
-   "pct": 26.13
+   "votes": 9835,
+   "pct": 26.21
   }
  ],
  "links": {

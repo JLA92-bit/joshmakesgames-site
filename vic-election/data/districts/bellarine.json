@@ -3,27 +3,29 @@
  "name": "Bellarine",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/bellarine-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T17:08:42+00:00",
+ "fetched_at": "2026-11-30T02:39:32+00:00",
  "title": "Bellarine election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:16",
+ "last_updated": "Monday, 30 November 2026 13:30:01",
  "enrolment": 59824,
  "formal": 44860,
- "informal": 2198,
- "total_votes": 47058,
+ "informal": 2199,
+ "total_votes": 47059,
  "counted_pct": 78.66,
- "notes": [],
+ "notes": [
+  "We have started rechecking the votes for this district election."
+ ],
  "primary": [
   {
    "candidate": "WHITEHEAD, Callum",
    "party": "Liberal",
-   "votes": 16403,
-   "pct": 36.56
+   "votes": 16407,
+   "pct": 36.57
   },
   {
    "candidate": "MARCHANT, Alison",
    "party": "Australian Labor Party",
-   "votes": 10208,
-   "pct": 22.76
+   "votes": 10206,
+   "pct": 22.75
   },
   {
    "candidate": "MCRAE, Ross",
@@ -46,7 +48,7 @@
   {
    "candidate": "MANUELL, Guy",
    "party": "Family First",
-   "votes": 601,
+   "votes": 600,
    "pct": 1.34
   },
   {
@@ -58,8 +60,8 @@
   {
    "candidate": "POPE, Mitch",
    "party": "The Greens",
-   "votes": 7593,
-   "pct": 16.93
+   "votes": 7592,
+   "pct": 16.92
   }
  ],
  "tcp": [

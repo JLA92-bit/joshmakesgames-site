@@ -3,16 +3,16 @@
  "name": "Polwarth",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/polwarth-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T17:09:02+00:00",
+ "fetched_at": "2026-11-30T02:40:06+00:00",
  "title": "Polwarth election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:02:48",
+ "last_updated": "Monday, 30 November 2026 13:30:10",
  "enrolment": 55081,
- "formal": 39009,
- "informal": 1764,
+ "formal": 39008,
+ "informal": 1765,
  "total_votes": 40773,
  "counted_pct": 74.02,
  "notes": [
-  "We will update this pairing once recheck begins for this district, from Monday 30 November."
+  "We have started rechecking the votes for this district election."
  ],
  "primary": [
   {
@@ -24,7 +24,7 @@
   {
    "candidate": "RIORDAN, Richard",
    "party": "Liberal",
-   "votes": 16826,
+   "votes": 16824,
    "pct": 43.13
   },
   {
@@ -48,8 +48,8 @@
   {
    "candidate": "MALCOLM, Anna",
    "party": "One Nation Victoria",
-   "votes": 7881,
-   "pct": 20.2
+   "votes": 7882,
+   "pct": 20.21
   },
   {
    "candidate": "COLLA, Vince",
@@ -62,14 +62,14 @@
   {
    "candidate": "RIORDAN, Richard",
    "party": "Liberal",
-   "votes": 26434,
-   "pct": 67.78
+   "votes": 0,
+   "pct": 0.0
   },
   {
-   "candidate": "HUSSEIN, Hutch",
-   "party": "Australian Labor Party",
-   "votes": 12563,
-   "pct": 32.22
+   "candidate": "HOLDEN, Jesse",
+   "party": "The Greens",
+   "votes": 0,
+   "pct": 0.0
   }
  ],
  "links": {

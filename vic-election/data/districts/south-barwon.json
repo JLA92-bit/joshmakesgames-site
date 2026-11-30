@@ -3,20 +3,22 @@
  "name": "South Barwon",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/south-barwon-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T17:09:06+00:00",
+ "fetched_at": "2026-11-30T02:40:11+00:00",
  "title": "South Barwon election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:26",
+ "last_updated": "Monday, 30 November 2026 13:30:12",
  "enrolment": 61036,
- "formal": 44730,
- "informal": 2065,
- "total_votes": 46795,
+ "formal": 44724,
+ "informal": 2070,
+ "total_votes": 46794,
  "counted_pct": 76.67,
- "notes": [],
+ "notes": [
+  "We have started rechecking the votes for this district election."
+ ],
  "primary": [
   {
    "candidate": "THISTLETON, Rebecca",
    "party": "Australian Labor Party",
-   "votes": 7767,
+   "votes": 7764,
    "pct": 17.36
   },
   {
@@ -58,7 +60,7 @@
   {
    "candidate": "PETTIT, Libby",
    "party": "Liberal",
-   "votes": 15504,
+   "votes": 15501,
    "pct": 34.66
   }
  ],

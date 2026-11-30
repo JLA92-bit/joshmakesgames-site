@@ -3,26 +3,28 @@
  "name": "Ovens Valley",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ovens-valley-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T17:09:01+00:00",
+ "fetched_at": "2026-11-30T02:40:04+00:00",
  "title": "Ovens Valley election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:24",
+ "last_updated": "Monday, 30 November 2026 13:30:10",
  "enrolment": 49586,
- "formal": 35084,
- "informal": 2056,
+ "formal": 35069,
+ "informal": 2071,
  "total_votes": 37140,
  "counted_pct": 74.9,
- "notes": [],
+ "notes": [
+  "We have started rechecking the votes for this district election."
+ ],
  "primary": [
   {
    "candidate": "McCURDY, Tim",
    "party": "The Nationals",
-   "votes": 12281,
-   "pct": 35.0
+   "votes": 12272,
+   "pct": 34.99
   },
   {
    "candidate": "FIDGE, Julian",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 708,
+   "votes": 707,
    "pct": 2.02
   },
   {
@@ -34,14 +36,14 @@
   {
    "candidate": "ROUEL, James",
    "party": "One Nation Victoria",
-   "votes": 10115,
-   "pct": 28.83
+   "votes": 10113,
+   "pct": 28.84
   },
   {
    "candidate": "MANNING, Steve",
    "party": "",
    "votes": 7650,
-   "pct": 21.8
+   "pct": 21.81
   },
   {
    "candidate": "NORTON-SMITH, Carol",
@@ -52,7 +54,7 @@
   {
    "candidate": "SMITH, Jennifer",
    "party": "Australian Labor Party",
-   "votes": 1815,
+   "votes": 1813,
    "pct": 5.17
   },
   {
@@ -64,22 +66,22 @@
   {
    "candidate": "LITCHFIELD, Sue",
    "party": "Animal Justice Party",
-   "votes": 388,
-   "pct": 1.11
+   "votes": 387,
+   "pct": 1.1
   }
  ],
  "tcp": [
   {
    "candidate": "McCURDY, Tim",
    "party": "The Nationals",
-   "votes": 20213,
-   "pct": 63.48
+   "votes": 20200,
+   "pct": 63.47
   },
   {
    "candidate": "ROUEL, James",
    "party": "One Nation Victoria",
-   "votes": 11629,
-   "pct": 36.52
+   "votes": 11628,
+   "pct": 36.53
   }
  ],
  "links": {

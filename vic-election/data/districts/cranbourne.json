@@ -3,16 +3,16 @@
  "name": "Cranbourne",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/cranbourne-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T17:08:47+00:00",
+ "fetched_at": "2026-11-30T02:39:42+00:00",
  "title": "Cranbourne election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:02:42",
+ "last_updated": "Monday, 30 November 2026 13:30:04",
  "enrolment": 58761,
- "formal": 36958,
- "informal": 2456,
+ "formal": 36953,
+ "informal": 2461,
  "total_votes": 39414,
  "counted_pct": 67.08,
  "notes": [
-  "We will update this pairing once recheck begins for this district, from Monday 30 November."
+  "We have started rechecking the votes for this district election."
  ],
  "primary": [
   {
@@ -31,19 +31,19 @@
    "candidate": "MERCER, Annalise",
    "party": "The Greens",
    "votes": 4359,
-   "pct": 11.79
+   "pct": 11.8
   },
   {
    "candidate": "TRIPODI, Gino",
    "party": "Liberal",
-   "votes": 10953,
-   "pct": 29.64
+   "votes": 10951,
+   "pct": 29.63
   },
   {
    "candidate": "RICHARDS, Pauline",
    "party": "Australian Labor Party",
-   "votes": 9379,
-   "pct": 25.38
+   "votes": 9376,
+   "pct": 25.37
   },
   {
    "candidate": "YUNIS, Reem",
@@ -66,16 +66,16 @@
  ],
  "tcp": [
   {
-   "candidate": "RICHARDS, Pauline",
-   "party": "Australian Labor Party",
-   "votes": 18579,
-   "pct": 50.31
+   "candidate": "TRIPODI, Gino",
+   "party": "Liberal",
+   "votes": 0,
+   "pct": 0.0
   },
   {
-   "candidate": "HIRST, Andrew",
-   "party": "One Nation Victoria",
-   "votes": 18351,
-   "pct": 49.69
+   "candidate": "RICHARDS, Pauline",
+   "party": "Australian Labor Party",
+   "votes": 0,
+   "pct": 0.0
   }
  ],
  "links": {

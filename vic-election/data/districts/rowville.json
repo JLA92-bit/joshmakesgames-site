@@ -3,15 +3,17 @@
  "name": "Rowville",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/rowville-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T17:09:05+00:00",
+ "fetched_at": "2026-11-30T02:40:10+00:00",
  "title": "Rowville election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:26",
+ "last_updated": "Monday, 30 November 2026 13:30:11",
  "enrolment": 50564,
  "formal": 38963,
  "informal": 1700,
  "total_votes": 40663,
  "counted_pct": 80.42,
- "notes": [],
+ "notes": [
+  "We have started rechecking the votes for this district election."
+ ],
  "primary": [
   {
    "candidate": "MASSEY, David",
@@ -22,8 +24,8 @@
   {
    "candidate": "WILLIAMS, Max",
    "party": "Liberal",
-   "votes": 19402,
-   "pct": 49.8
+   "votes": 19400,
+   "pct": 49.79
   },
   {
    "candidate": "DOBRZYNSKI, Fiona",
@@ -34,8 +36,8 @@
   {
    "candidate": "SHAHBAZ, Muhammad",
    "party": "Australian Labor Party",
-   "votes": 5943,
-   "pct": 15.25
+   "votes": 5945,
+   "pct": 15.26
   },
   {
    "candidate": "WATT, Bradley",
@@ -61,13 +63,13 @@
    "candidate": "WILLIAMS, Max",
    "party": "Liberal",
    "votes": 28391,
-   "pct": 72.88
+   "pct": 72.87
   },
   {
    "candidate": "SHAHBAZ, Muhammad",
    "party": "Australian Labor Party",
-   "votes": 10566,
-   "pct": 27.12
+   "votes": 10568,
+   "pct": 27.13
   }
  ],
  "links": {

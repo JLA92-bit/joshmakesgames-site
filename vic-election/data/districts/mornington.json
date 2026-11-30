@@ -3,15 +3,17 @@
  "name": "Mornington",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/mornington-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T17:08:58+00:00",
+ "fetched_at": "2026-11-30T02:40:00+00:00",
  "title": "Mornington election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:22",
+ "last_updated": "Monday, 30 November 2026 13:30:08",
  "enrolment": 50151,
- "formal": 37601,
- "informal": 1979,
- "total_votes": 39580,
+ "formal": 37580,
+ "informal": 2001,
+ "total_votes": 39581,
  "counted_pct": 78.92,
- "notes": [],
+ "notes": [
+  "We have started rechecking the votes for this district election."
+ ],
  "primary": [
   {
    "candidate": "BROWNLIE, Gene",
@@ -22,37 +24,37 @@
   {
    "candidate": "MACDONALD, Kerry",
    "party": "Australian Labor Party",
-   "votes": 3933,
+   "votes": 3932,
    "pct": 10.46
   },
   {
    "candidate": "CREWTHER, Chris",
    "party": "Liberal",
-   "votes": 19804,
-   "pct": 52.67
+   "votes": 19788,
+   "pct": 52.66
   },
   {
    "candidate": "BEARDS, Ashli",
    "party": "One Nation Victoria",
-   "votes": 5962,
+   "votes": 5960,
    "pct": 15.86
   },
   {
    "candidate": "TITCHER, Kai",
    "party": "The Greens",
-   "votes": 3547,
+   "votes": 3545,
    "pct": 9.43
   },
   {
    "candidate": "GOFFIN, Melissa",
    "party": "",
-   "votes": 2842,
-   "pct": 7.56
+   "votes": 2843,
+   "pct": 7.57
   },
   {
    "candidate": "MAHER, Adrian",
    "party": "",
-   "votes": 920,
+   "votes": 919,
    "pct": 2.45
   }
  ],
@@ -60,14 +62,14 @@
   {
    "candidate": "CREWTHER, Chris",
    "party": "Liberal",
-   "votes": 26924,
-   "pct": 71.87
+   "votes": 26897,
+   "pct": 71.84
   },
   {
    "candidate": "GOFFIN, Melissa",
    "party": "",
-   "votes": 10536,
-   "pct": 28.13
+   "votes": 10544,
+   "pct": 28.16
   }
  ],
  "links": {

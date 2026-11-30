@@ -3,77 +3,79 @@
  "name": "Eildon",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/eildon-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T17:08:49+00:00",
+ "fetched_at": "2026-11-30T02:39:43+00:00",
  "title": "Eildon election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:18",
+ "last_updated": "Monday, 30 November 2026 13:30:04",
  "enrolment": 51711,
- "formal": 33434,
- "informal": 1671,
- "total_votes": 35105,
- "counted_pct": 67.89,
- "notes": [],
+ "formal": 33401,
+ "informal": 1687,
+ "total_votes": 35088,
+ "counted_pct": 67.85,
+ "notes": [
+  "We have started rechecking the votes for this district election."
+ ],
  "primary": [
   {
    "candidate": "WARD, Tom",
    "party": "",
    "votes": 2173,
-   "pct": 6.5
+   "pct": 6.51
   },
   {
    "candidate": "MCLEISH, Cindy",
    "party": "Liberal",
-   "votes": 11548,
-   "pct": 34.54
+   "votes": 11551,
+   "pct": 34.58
   },
   {
    "candidate": "BARBER, Tim",
    "party": "One Nation Victoria",
-   "votes": 10268,
-   "pct": 30.71
+   "votes": 10267,
+   "pct": 30.74
   },
   {
    "candidate": "MOSELY, Joshua",
    "party": "Family First",
-   "votes": 404,
-   "pct": 1.21
+   "votes": 402,
+   "pct": 1.2
   },
   {
    "candidate": "GULPILIL, Talia",
    "party": "The Greens",
-   "votes": 4326,
-   "pct": 12.94
+   "votes": 4298,
+   "pct": 12.87
   },
   {
    "candidate": "LITTLE, Dylan",
    "party": "Victorian Socialists",
-   "votes": 575,
+   "votes": 574,
    "pct": 1.72
   },
   {
    "candidate": "GIBSON, Kevin",
    "party": "Australian Labor Party",
-   "votes": 3201,
-   "pct": 9.57
+   "votes": 3200,
+   "pct": 9.58
   },
   {
    "candidate": "BOND, Chloe",
    "party": "Animal Justice Party",
-   "votes": 939,
-   "pct": 2.81
+   "votes": 936,
+   "pct": 2.8
   }
  ],
  "tcp": [
   {
    "candidate": "MCLEISH, Cindy",
    "party": "Liberal",
-   "votes": 20326,
-   "pct": 63.41
+   "votes": 21324,
+   "pct": 63.84
   },
   {
    "candidate": "BARBER, Tim",
    "party": "One Nation Victoria",
-   "votes": 11728,
-   "pct": 36.59
+   "votes": 12078,
+   "pct": 36.16
   }
  ],
  "links": {

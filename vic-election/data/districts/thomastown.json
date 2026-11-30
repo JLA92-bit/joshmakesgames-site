@@ -3,16 +3,16 @@
  "name": "Thomastown",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/thomastown-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T17:09:06+00:00",
+ "fetched_at": "2026-11-30T02:40:13+00:00",
  "title": "Thomastown election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:02:50",
+ "last_updated": "Monday, 30 November 2026 13:30:12",
  "enrolment": 56190,
- "formal": 34180,
- "informal": 1811,
+ "formal": 34178,
+ "informal": 1813,
  "total_votes": 35991,
  "counted_pct": 64.05,
  "notes": [
-  "We will update this pairing once recheck begins for this district, from Monday 30 November."
+  "We have started rechecking the votes for this district election."
  ],
  "primary": [
   {
@@ -24,8 +24,8 @@
   {
    "candidate": "STOJCEVSKI, Belinda",
    "party": "Liberal",
-   "votes": 9437,
-   "pct": 27.61
+   "votes": 9434,
+   "pct": 27.6
   },
   {
    "candidate": "ANTHONY, Nadia",
@@ -42,28 +42,28 @@
   {
    "candidate": "HALFPENNY, Bronwyn",
    "party": "Australian Labor Party",
-   "votes": 9302,
+   "votes": 9301,
    "pct": 27.21
   },
   {
    "candidate": "TREWELLA, Gavin",
    "party": "The Greens",
-   "votes": 3438,
+   "votes": 3440,
    "pct": 10.06
   }
  ],
  "tcp": [
   {
-   "candidate": "ANTHONY, Nadia",
-   "party": "One Nation Victoria",
-   "votes": 8412,
-   "pct": 44.67
+   "candidate": "STOJCEVSKI, Belinda",
+   "party": "Liberal",
+   "votes": 1375,
+   "pct": 56.87
   },
   {
    "candidate": "HALFPENNY, Bronwyn",
    "party": "Australian Labor Party",
-   "votes": 10421,
-   "pct": 55.33
+   "votes": 1043,
+   "pct": 43.13
   }
  ],
  "links": {

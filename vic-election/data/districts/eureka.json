@@ -3,69 +3,69 @@
  "name": "Eureka",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/eureka-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T17:08:49+00:00",
+ "fetched_at": "2026-11-30T02:39:45+00:00",
  "title": "Eureka election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:19",
+ "last_updated": "Monday, 30 November 2026 13:30:04",
  "enrolment": 58117,
- "formal": 38719,
- "informal": 2520,
- "total_votes": 41239,
- "counted_pct": 70.96,
+ "formal": 41248,
+ "informal": 2723,
+ "total_votes": 43971,
+ "counted_pct": 75.66,
  "notes": [],
  "primary": [
   {
    "candidate": "ZIVKOVIC, Belinda",
    "party": "",
-   "votes": 928,
-   "pct": 2.4
+   "votes": 982,
+   "pct": 2.38
   },
   {
    "candidate": "McCOLL, Sam",
    "party": "The Greens",
-   "votes": 5588,
-   "pct": 14.43
+   "votes": 6003,
+   "pct": 14.55
   },
   {
    "candidate": "SETTLE, Michaela",
    "party": "Australian Labor Party",
-   "votes": 6521,
-   "pct": 16.84
+   "votes": 6996,
+   "pct": 16.96
   },
   {
    "candidate": "RAVEN, Andy",
    "party": "Victorian Socialists",
-   "votes": 882,
-   "pct": 2.28
+   "votes": 946,
+   "pct": 2.29
   },
   {
    "candidate": "HARKNESS, Ian Maxwell",
    "party": "Family First",
-   "votes": 745,
-   "pct": 1.92
+   "votes": 817,
+   "pct": 1.98
   },
   {
    "candidate": "MORRISON, Wendy",
    "party": "Animal Justice Party",
-   "votes": 628,
-   "pct": 1.62
+   "votes": 675,
+   "pct": 1.64
   },
   {
    "candidate": "BALLINGER, Paul",
    "party": "One Nation Victoria",
-   "votes": 11728,
-   "pct": 30.29
+   "votes": 12340,
+   "pct": 29.92
   },
   {
    "candidate": "MUIR, Emma",
    "party": "Liberal",
-   "votes": 10829,
-   "pct": 27.97
+   "votes": 11604,
+   "pct": 28.13
   },
   {
    "candidate": "VENDITTI-TAYLOR, Steven",
    "party": "",
-   "votes": 870,
-   "pct": 2.25
+   "votes": 885,
+   "pct": 2.15
   }
  ],
  "tcp": [
@@ -104,31 +104,31 @@
    {
     "booth": "Total first preference votes",
     "values": {
-     "ZIVKOVIC, Belinda": 928.0,
-     "McCOLL, Sam The Greens": 5588.0,
-     "SETTLE, Michaela Australian Labor Party": 6521.0,
-     "RAVEN, Andy Victorian Socialists": 882.0,
-     "HARKNESS, Ian Maxwell Family First": 745.0,
-     "MORRISON, Wendy Animal Justice Party": 628.0,
-     "BALLINGER, Paul One Nation Victoria": 11728.0,
-     "MUIR, Emma Liberal": 10829.0,
-     "VENDITTI TAYLOR, Steven": 870.0,
-     "Informal votes": 2520.0,
-     "Total votes polled": 41239.0
+     "ZIVKOVIC, Belinda": 982.0,
+     "McCOLL, Sam The Greens": 6003.0,
+     "SETTLE, Michaela Australian Labor Party": 6996.0,
+     "RAVEN, Andy Victorian Socialists": 946.0,
+     "HARKNESS, Ian Maxwell Family First": 817.0,
+     "MORRISON, Wendy Animal Justice Party": 675.0,
+     "BALLINGER, Paul One Nation Victoria": 12340.0,
+     "MUIR, Emma Liberal": 11604.0,
+     "VENDITTI TAYLOR, Steven": 885.0,
+     "Informal votes": 2723.0,
+     "Total votes polled": 43971.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "ZIVKOVIC, Belinda": 2.4,
-     "McCOLL, Sam The Greens": 14.43,
-     "SETTLE, Michaela Australian Labor Party": 16.84,
-     "RAVEN, Andy Victorian Socialists": 2.28,
-     "HARKNESS, Ian Maxwell Family First": 1.92,
-     "MORRISON, Wendy Animal Justice Party": 1.62,
-     "BALLINGER, Paul One Nation Victoria": 30.29,
-     "MUIR, Emma Liberal": 27.97,
-     "VENDITTI TAYLOR, Steven": 2.25
+     "ZIVKOVIC, Belinda": 2.38,
+     "McCOLL, Sam The Greens": 14.55,
+     "SETTLE, Michaela Australian Labor Party": 16.96,
+     "RAVEN, Andy Victorian Socialists": 2.29,
+     "HARKNESS, Ian Maxwell Family First": 1.98,
+     "MORRISON, Wendy Animal Justice Party": 1.64,
+     "BALLINGER, Paul One Nation Victoria": 29.92,
+     "MUIR, Emma Liberal": 28.13,
+     "VENDITTI TAYLOR, Steven": 2.15
     }
    },
    {
@@ -654,17 +654,17 @@
    {
     "booth": "Wendouree - EVC 3",
     "values": {
-     "ZIVKOVIC, Belinda": 0.0,
-     "McCOLL, Sam The Greens": 0.0,
-     "SETTLE, Michaela Australian Labor Party": 0.0,
-     "RAVEN, Andy Victorian Socialists": 0.0,
-     "HARKNESS, Ian Maxwell Family First": 0.0,
-     "MORRISON, Wendy Animal Justice Party": 0.0,
-     "BALLINGER, Paul One Nation Victoria": 0.0,
-     "MUIR, Emma Liberal": 0.0,
-     "VENDITTI TAYLOR, Steven": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "ZIVKOVIC, Belinda": 54.0,
+     "McCOLL, Sam The Greens": 415.0,
+     "SETTLE, Michaela Australian Labor Party": 475.0,
+     "RAVEN, Andy Victorian Socialists": 64.0,
+     "HARKNESS, Ian Maxwell Family First": 72.0,
+     "MORRISON, Wendy Animal Justice Party": 47.0,
+     "BALLINGER, Paul One Nation Victoria": 612.0,
+     "MUIR, Emma Liberal": 775.0,
+     "VENDITTI TAYLOR, Steven": 15.0,
+     "Informal votes": 203.0,
+     "Total votes polled": 2732.0
     }
    },
    {
@@ -702,17 +702,17 @@
    {
     "booth": "Early votes total",
     "values": {
-     "ZIVKOVIC, Belinda": 435.0,
-     "McCOLL, Sam The Greens": 2640.0,
-     "SETTLE, Michaela Australian Labor Party": 3261.0,
-     "RAVEN, Andy Victorian Socialists": 419.0,
-     "HARKNESS, Ian Maxwell Family First": 349.0,
-     "MORRISON, Wendy Animal Justice Party": 274.0,
-     "BALLINGER, Paul One Nation Victoria": 5819.0,
-     "MUIR, Emma Liberal": 5826.0,
-     "VENDITTI TAYLOR, Steven": 510.0,
-     "Informal votes": 1345.0,
-     "Total votes polled": 20878.0
+     "ZIVKOVIC, Belinda": 489.0,
+     "McCOLL, Sam The Greens": 3055.0,
+     "SETTLE, Michaela Australian Labor Party": 3736.0,
+     "RAVEN, Andy Victorian Socialists": 483.0,
+     "HARKNESS, Ian Maxwell Family First": 421.0,
+     "MORRISON, Wendy Animal Justice Party": 321.0,
+     "BALLINGER, Paul One Nation Victoria": 6431.0,
+     "MUIR, Emma Liberal": 6601.0,
+     "VENDITTI TAYLOR, Steven": 525.0,
+     "Informal votes": 1548.0,
+     "Total votes polled": 23610.0
     }
    },
    {

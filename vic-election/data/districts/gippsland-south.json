@@ -3,32 +3,34 @@
  "name": "Gippsland South",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/gippsland-south-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T17:08:52+00:00",
+ "fetched_at": "2026-11-30T02:39:49+00:00",
  "title": "Gippsland South election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:20",
+ "last_updated": "Monday, 30 November 2026 13:30:06",
  "enrolment": 50953,
- "formal": 37034,
- "informal": 2014,
- "total_votes": 39048,
+ "formal": 37005,
+ "informal": 2046,
+ "total_votes": 39051,
  "counted_pct": 76.64,
- "notes": [],
+ "notes": [
+  "We have started rechecking the votes for this district election."
+ ],
  "primary": [
   {
    "candidate": "BARRY-MACAULAY, Amy",
    "party": "Australian Labor Party",
-   "votes": 3886,
-   "pct": 10.49
+   "votes": 3885,
+   "pct": 10.5
   },
   {
    "candidate": "McAULIFFE, Jessica",
    "party": "Animal Justice Party",
    "votes": 735,
-   "pct": 1.98
+   "pct": 1.99
   },
   {
    "candidate": "O'BRIEN, Danny",
    "party": "The Nationals",
-   "votes": 15032,
+   "votes": 15022,
    "pct": 40.59
   },
   {
@@ -40,34 +42,34 @@
   {
    "candidate": "EVANS, Zave",
    "party": "The Greens",
-   "votes": 3690,
-   "pct": 9.96
+   "votes": 3688,
+   "pct": 9.97
   },
   {
    "candidate": "McGENNISKEN, Lachie",
    "party": "Victorian Socialists",
-   "votes": 568,
-   "pct": 1.53
+   "votes": 570,
+   "pct": 1.54
   },
   {
    "candidate": "WILKIE, Bianca",
    "party": "One Nation Victoria",
-   "votes": 12749,
-   "pct": 34.43
+   "votes": 12731,
+   "pct": 34.4
   }
  ],
  "tcp": [
   {
    "candidate": "O'BRIEN, Danny",
    "party": "The Nationals",
-   "votes": 23195,
-   "pct": 62.63
+   "votes": 23192,
+   "pct": 62.67
   },
   {
    "candidate": "WILKIE, Bianca",
    "party": "One Nation Victoria",
-   "votes": 13838,
-   "pct": 37.37
+   "votes": 13812,
+   "pct": 37.33
   }
  ],
  "links": {

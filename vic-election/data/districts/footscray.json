@@ -3,15 +3,17 @@
  "name": "Footscray",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/footscray-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T17:08:51+00:00",
+ "fetched_at": "2026-11-30T02:39:46+00:00",
  "title": "Footscray election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:19",
+ "last_updated": "Monday, 30 November 2026 13:30:04",
  "enrolment": 51960,
- "formal": 32972,
- "informal": 3201,
- "total_votes": 36173,
+ "formal": 32952,
+ "informal": 3220,
+ "total_votes": 36172,
  "counted_pct": 69.62,
- "notes": [],
+ "notes": [
+  "We have started rechecking the votes for this district election."
+ ],
  "primary": [
   {
    "candidate": "DINH, Hai",
@@ -22,8 +24,8 @@
   {
    "candidate": "PEREYRA, Elena",
    "party": "The Greens",
-   "votes": 8033,
-   "pct": 24.36
+   "votes": 8032,
+   "pct": 24.37
   },
   {
    "candidate": "NGUYEN, Minh Quan",
@@ -46,7 +48,7 @@
   {
    "candidate": "LOPEZ, Alexander",
    "party": "One Nation Victoria",
-   "votes": 2795,
+   "votes": 2793,
    "pct": 8.48
   },
   {
@@ -70,14 +72,14 @@
   {
    "candidate": "HALL, Katie",
    "party": "Australian Labor Party",
-   "votes": 7317,
-   "pct": 22.19
+   "votes": 7307,
+   "pct": 22.17
   },
   {
    "candidate": "MARSH, Jess",
    "party": "",
-   "votes": 1865,
-   "pct": 5.66
+   "votes": 1863,
+   "pct": 5.65
   },
   {
    "candidate": "CALDER, Daryle",
@@ -88,19 +90,19 @@
   {
    "candidate": "CUMMING, Catherine",
    "party": "",
-   "votes": 284,
+   "votes": 285,
    "pct": 0.86
   },
   {
    "candidate": "CHANG, Tim",
    "party": "Liberal",
-   "votes": 6113,
-   "pct": 18.54
+   "votes": 6111,
+   "pct": 18.55
   },
   {
    "candidate": "DUFF, Jasmine",
    "party": "Victorian Socialists",
-   "votes": 4794,
+   "votes": 4790,
    "pct": 14.54
   }
  ],
