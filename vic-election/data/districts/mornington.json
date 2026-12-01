@@ -3,14 +3,14 @@
  "name": "Mornington",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/mornington-district-results",
  "status": 200,
- "fetched_at": "2026-11-30T02:40:00+00:00",
+ "fetched_at": "2026-12-01T19:20:50+00:00",
  "title": "Mornington election results 2026 | Victorian Electoral Commission",
- "last_updated": "Monday, 30 November 2026 13:30:08",
+ "last_updated": "Tuesday, 1 December 2026 21:00:09",
  "enrolment": 50151,
- "formal": 37580,
- "informal": 2001,
- "total_votes": 39581,
- "counted_pct": 78.92,
+ "formal": 38972,
+ "informal": 2211,
+ "total_votes": 41183,
+ "counted_pct": 82.12,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,58 +18,58 @@
   {
    "candidate": "BROWNLIE, Gene",
    "party": "Victorian Socialists",
-   "votes": 593,
+   "votes": 614,
    "pct": 1.58
   },
   {
    "candidate": "MACDONALD, Kerry",
    "party": "Australian Labor Party",
-   "votes": 3932,
-   "pct": 10.46
+   "votes": 4070,
+   "pct": 10.44
   },
   {
    "candidate": "CREWTHER, Chris",
    "party": "Liberal",
-   "votes": 19788,
-   "pct": 52.66
+   "votes": 20519,
+   "pct": 52.65
   },
   {
    "candidate": "BEARDS, Ashli",
    "party": "One Nation Victoria",
-   "votes": 5960,
-   "pct": 15.86
+   "votes": 6054,
+   "pct": 15.53
   },
   {
    "candidate": "TITCHER, Kai",
    "party": "The Greens",
-   "votes": 3545,
-   "pct": 9.43
+   "votes": 3940,
+   "pct": 10.11
   },
   {
    "candidate": "GOFFIN, Melissa",
    "party": "",
-   "votes": 2843,
-   "pct": 7.57
+   "votes": 2940,
+   "pct": 7.54
   },
   {
    "candidate": "MAHER, Adrian",
    "party": "",
-   "votes": 919,
-   "pct": 2.45
+   "votes": 835,
+   "pct": 2.14
   }
  ],
  "tcp": [
   {
    "candidate": "CREWTHER, Chris",
    "party": "Liberal",
-   "votes": 26897,
-   "pct": 71.84
+   "votes": 27183,
+   "pct": 71.63
   },
   {
    "candidate": "GOFFIN, Melissa",
    "party": "",
-   "votes": 10544,
-   "pct": 28.16
+   "votes": 10765,
+   "pct": 28.37
   }
  ],
  "links": {

@@ -3,14 +3,14 @@
  "name": "Cranbourne",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/cranbourne-district-results",
  "status": 200,
- "fetched_at": "2026-11-30T02:39:42+00:00",
+ "fetched_at": "2026-12-01T19:20:36+00:00",
  "title": "Cranbourne election results 2026 | Victorian Electoral Commission",
- "last_updated": "Monday, 30 November 2026 13:30:04",
+ "last_updated": "Tuesday, 1 December 2026 21:00:05",
  "enrolment": 58761,
- "formal": 36953,
- "informal": 2461,
- "total_votes": 39414,
- "counted_pct": 67.08,
+ "formal": 38963,
+ "informal": 2706,
+ "total_votes": 41669,
+ "counted_pct": 70.91,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,64 +18,64 @@
   {
    "candidate": "URQUIOLA, Liam",
    "party": "Legalise Cannabis Victoria",
-   "votes": 1351,
-   "pct": 3.66
+   "votes": 1390,
+   "pct": 3.57
   },
   {
    "candidate": "BAIRD, Craig",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 427,
-   "pct": 1.16
+   "votes": 450,
+   "pct": 1.15
   },
   {
    "candidate": "MERCER, Annalise",
    "party": "The Greens",
-   "votes": 4359,
-   "pct": 11.8
+   "votes": 4658,
+   "pct": 11.95
   },
   {
    "candidate": "TRIPODI, Gino",
    "party": "Liberal",
-   "votes": 10951,
-   "pct": 29.63
+   "votes": 11611,
+   "pct": 29.8
   },
   {
    "candidate": "RICHARDS, Pauline",
    "party": "Australian Labor Party",
-   "votes": 9376,
-   "pct": 25.37
+   "votes": 9858,
+   "pct": 25.3
   },
   {
    "candidate": "YUNIS, Reem",
    "party": "Victorian Socialists",
-   "votes": 784,
-   "pct": 2.12
+   "votes": 804,
+   "pct": 2.06
   },
   {
    "candidate": "HIRST, Andrew",
    "party": "One Nation Victoria",
-   "votes": 8826,
-   "pct": 23.88
+   "votes": 9233,
+   "pct": 23.7
   },
   {
    "candidate": "FOREMAN, Shane",
    "party": "Family First",
-   "votes": 879,
-   "pct": 2.38
+   "votes": 959,
+   "pct": 2.46
   }
  ],
  "tcp": [
   {
    "candidate": "TRIPODI, Gino",
    "party": "Liberal",
-   "votes": 0,
-   "pct": 0.0
+   "votes": 6705,
+   "pct": 57.15
   },
   {
    "candidate": "RICHARDS, Pauline",
    "party": "Australian Labor Party",
-   "votes": 0,
-   "pct": 0.0
+   "votes": 5028,
+   "pct": 42.85
   }
  ],
  "links": {

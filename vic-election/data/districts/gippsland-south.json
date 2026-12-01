@@ -3,14 +3,14 @@
  "name": "Gippsland South",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/gippsland-south-district-results",
  "status": 200,
- "fetched_at": "2026-11-30T02:39:49+00:00",
+ "fetched_at": "2026-12-01T19:20:43+00:00",
  "title": "Gippsland South election results 2026 | Victorian Electoral Commission",
- "last_updated": "Monday, 30 November 2026 13:30:06",
+ "last_updated": "Tuesday, 1 December 2026 21:00:07",
  "enrolment": 50953,
- "formal": 37005,
- "informal": 2046,
- "total_votes": 39051,
- "counted_pct": 76.64,
+ "formal": 37764,
+ "informal": 2133,
+ "total_votes": 39897,
+ "counted_pct": 78.3,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,58 +18,58 @@
   {
    "candidate": "BARRY-MACAULAY, Amy",
    "party": "Australian Labor Party",
-   "votes": 3885,
-   "pct": 10.5
+   "votes": 3985,
+   "pct": 10.55
   },
   {
    "candidate": "McAULIFFE, Jessica",
    "party": "Animal Justice Party",
-   "votes": 735,
-   "pct": 1.99
+   "votes": 757,
+   "pct": 2.0
   },
   {
    "candidate": "O'BRIEN, Danny",
    "party": "The Nationals",
-   "votes": 15022,
-   "pct": 40.59
+   "votes": 15298,
+   "pct": 40.51
   },
   {
    "candidate": "SCHUHMANN, Phillip",
    "party": "",
-   "votes": 374,
-   "pct": 1.01
+   "votes": 384,
+   "pct": 1.02
   },
   {
    "candidate": "EVANS, Zave",
    "party": "The Greens",
-   "votes": 3688,
-   "pct": 9.97
+   "votes": 3785,
+   "pct": 10.02
   },
   {
    "candidate": "McGENNISKEN, Lachie",
    "party": "Victorian Socialists",
-   "votes": 570,
-   "pct": 1.54
+   "votes": 585,
+   "pct": 1.55
   },
   {
    "candidate": "WILKIE, Bianca",
    "party": "One Nation Victoria",
-   "votes": 12731,
-   "pct": 34.4
+   "votes": 12970,
+   "pct": 34.34
   }
  ],
  "tcp": [
   {
    "candidate": "O'BRIEN, Danny",
    "party": "The Nationals",
-   "votes": 23192,
-   "pct": 62.67
+   "votes": 23677,
+   "pct": 62.7
   },
   {
    "candidate": "WILKIE, Bianca",
    "party": "One Nation Victoria",
-   "votes": 13812,
-   "pct": 37.33
+   "votes": 14087,
+   "pct": 37.3
   }
  ],
  "links": {
