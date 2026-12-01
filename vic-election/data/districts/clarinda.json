@@ -3,71 +3,73 @@
  "name": "Clarinda",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/clarinda-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T21:01:40+00:00",
+ "fetched_at": "2026-12-01T02:15:52+00:00",
  "title": "Clarinda election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:18",
+ "last_updated": "Tuesday, 1 December 2026 13:15:05",
  "enrolment": 49578,
- "formal": 33813,
- "informal": 1778,
- "total_votes": 35591,
- "counted_pct": 71.79,
- "notes": [],
+ "formal": 33147,
+ "informal": 2043,
+ "total_votes": 35190,
+ "counted_pct": 70.98,
+ "notes": [
+  "We have started rechecking the votes for this district election."
+ ],
  "primary": [
   {
    "candidate": "ROCHE, Liam",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 587,
-   "pct": 1.74
+   "votes": 569,
+   "pct": 1.72
   },
   {
    "candidate": "BOYD-EEDLE, Conor",
    "party": "The Greens",
-   "votes": 3636,
-   "pct": 10.75
+   "votes": 3629,
+   "pct": 10.95
   },
   {
    "candidate": "TAK, Meng Heang",
    "party": "Australian Labor Party",
-   "votes": 10088,
-   "pct": 29.83
+   "votes": 9880,
+   "pct": 29.81
   },
   {
    "candidate": "MESSAGE, Kit",
    "party": "Victorian Socialists",
-   "votes": 754,
-   "pct": 2.23
+   "votes": 753,
+   "pct": 2.27
   },
   {
    "candidate": "WHITE, Caroline",
    "party": "",
-   "votes": 2778,
-   "pct": 8.22
+   "votes": 2775,
+   "pct": 8.37
   },
   {
    "candidate": "BAIN, Gavin",
    "party": "One Nation Victoria",
-   "votes": 4951,
-   "pct": 14.64
+   "votes": 4554,
+   "pct": 13.74
   },
   {
    "candidate": "PAGANIS, John",
    "party": "Liberal",
-   "votes": 11019,
-   "pct": 32.59
+   "votes": 10987,
+   "pct": 33.15
   }
  ],
  "tcp": [
   {
    "candidate": "TAK, Meng Heang",
    "party": "Australian Labor Party",
-   "votes": 15650,
-   "pct": 46.31
+   "votes": 15035,
+   "pct": 45.38
   },
   {
    "candidate": "PAGANIS, John",
    "party": "Liberal",
-   "votes": 18147,
-   "pct": 53.69
+   "votes": 18095,
+   "pct": 54.62
   }
  ],
  "links": {

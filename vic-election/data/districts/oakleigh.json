@@ -3,65 +3,67 @@
  "name": "Oakleigh",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/oakleigh-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T21:01:58+00:00",
+ "fetched_at": "2026-12-01T02:16:11+00:00",
  "title": "Oakleigh election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:24",
+ "last_updated": "Tuesday, 1 December 2026 13:15:11",
  "enrolment": 54228,
- "formal": 37285,
- "informal": 946,
- "total_votes": 38231,
- "counted_pct": 70.5,
- "notes": [],
+ "formal": 37623,
+ "informal": 1001,
+ "total_votes": 38624,
+ "counted_pct": 71.23,
+ "notes": [
+  "We have started rechecking the votes for this district election."
+ ],
  "primary": [
   {
    "candidate": "HSIEH, Hsiang-Han",
    "party": "The Greens",
-   "votes": 7493,
-   "pct": 20.1
+   "votes": 7572,
+   "pct": 20.13
   },
   {
    "candidate": "DIMOPOULOS, Steve",
    "party": "Australian Labor Party",
-   "votes": 9727,
-   "pct": 26.09
+   "votes": 9781,
+   "pct": 26.0
   },
   {
    "candidate": "JUNG, Martin",
    "party": "Liberal",
-   "votes": 13233,
-   "pct": 35.49
+   "votes": 13367,
+   "pct": 35.53
   },
   {
    "candidate": "CARTER, Brooke",
    "party": "One Nation Victoria",
-   "votes": 4721,
-   "pct": 12.66
+   "votes": 4768,
+   "pct": 12.67
   },
   {
    "candidate": "GRINTER, Matthew",
    "party": "Family First",
-   "votes": 621,
+   "votes": 627,
    "pct": 1.67
   },
   {
    "candidate": "BUGTER, Rowdy",
    "party": "Victorian Socialists",
-   "votes": 1490,
-   "pct": 4.0
+   "votes": 1508,
+   "pct": 4.01
   }
  ],
  "tcp": [
   {
    "candidate": "DIMOPOULOS, Steve",
    "party": "Australian Labor Party",
-   "votes": 17907,
-   "pct": 48.06
+   "votes": 18131,
+   "pct": 48.2
   },
   {
    "candidate": "JUNG, Martin",
    "party": "Liberal",
-   "votes": 19352,
-   "pct": 51.94
+   "votes": 19488,
+   "pct": 51.8
   }
  ],
  "links": {

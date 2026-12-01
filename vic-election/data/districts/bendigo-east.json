@@ -3,83 +3,85 @@
  "name": "Bendigo East",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/bendigo-east-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T21:01:34+00:00",
+ "fetched_at": "2026-12-01T02:15:46+00:00",
  "title": "Bendigo East election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:16",
+ "last_updated": "Tuesday, 1 December 2026 13:15:03",
  "enrolment": 56152,
- "formal": 44042,
- "informal": 2534,
- "total_votes": 46576,
- "counted_pct": 82.95,
- "notes": [],
+ "formal": 44284,
+ "informal": 2564,
+ "total_votes": 46848,
+ "counted_pct": 83.43,
+ "notes": [
+  "We have started rechecking the votes for this district election."
+ ],
  "primary": [
   {
    "candidate": "JOHN, Des",
    "party": "Family First",
-   "votes": 1241,
-   "pct": 2.82
+   "votes": 1252,
+   "pct": 2.83
   },
   {
    "candidate": "DUNN, Bonnie",
    "party": "Animal Justice Party",
-   "votes": 1163,
-   "pct": 2.64
+   "votes": 1173,
+   "pct": 2.65
   },
   {
    "candidate": "NORSEN, Denali",
    "party": "Victorian Socialists",
-   "votes": 1068,
-   "pct": 2.42
+   "votes": 1075,
+   "pct": 2.43
   },
   {
    "candidate": "HAWKEN, Cheryl",
    "party": "One Nation Victoria",
-   "votes": 9648,
-   "pct": 21.91
+   "votes": 9722,
+   "pct": 21.95
   },
   {
    "candidate": "LETHLEAN, Andrew",
    "party": "The Nationals",
-   "votes": 17258,
-   "pct": 39.19
+   "votes": 17330,
+   "pct": 39.13
   },
   {
    "candidate": "WRIGHT, Liz",
    "party": "",
-   "votes": 790,
+   "votes": 792,
    "pct": 1.79
   },
   {
    "candidate": "HOSKINS, Kristie",
    "party": "",
    "votes": 210,
-   "pct": 0.48
+   "pct": 0.47
   },
   {
    "candidate": "RICKWOOD, Tim",
    "party": "Australian Labor Party",
-   "votes": 7473,
+   "votes": 7517,
    "pct": 16.97
   },
   {
    "candidate": "TOLHURST, Michael",
    "party": "The Greens",
-   "votes": 5191,
-   "pct": 11.79
+   "votes": 5213,
+   "pct": 11.77
   }
  ],
  "tcp": [
   {
    "candidate": "LETHLEAN, Andrew",
    "party": "The Nationals",
-   "votes": 25324,
-   "pct": 66.98
+   "votes": 28804,
+   "pct": 66.85
   },
   {
    "candidate": "RICKWOOD, Tim",
    "party": "Australian Labor Party",
-   "votes": 12483,
-   "pct": 33.02
+   "votes": 14282,
+   "pct": 33.15
   }
  ],
  "links": {

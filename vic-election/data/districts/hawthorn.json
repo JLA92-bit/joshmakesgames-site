@@ -3,71 +3,73 @@
  "name": "Hawthorn",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/hawthorn-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T21:01:47+00:00",
+ "fetched_at": "2026-12-01T02:16:00+00:00",
  "title": "Hawthorn District results | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:20",
+ "last_updated": "Tuesday, 1 December 2026 13:15:07",
  "enrolment": 51920,
- "formal": 36230,
- "informal": 873,
- "total_votes": 37103,
- "counted_pct": 71.46,
- "notes": [],
+ "formal": 37238,
+ "informal": 944,
+ "total_votes": 38182,
+ "counted_pct": 73.54,
+ "notes": [
+  "We have started rechecking the votes for this district election."
+ ],
  "primary": [
   {
    "candidate": "CROSBY, Clive",
    "party": "Australian Labor Party",
-   "votes": 2557,
-   "pct": 7.06
+   "votes": 2638,
+   "pct": 7.08
   },
   {
    "candidate": "ROCHA, Kylie",
    "party": "The Greens",
-   "votes": 3525,
-   "pct": 9.73
+   "votes": 3646,
+   "pct": 9.79
   },
   {
    "candidate": "IBUKI, Shima",
    "party": "",
-   "votes": 9192,
-   "pct": 25.37
+   "votes": 9376,
+   "pct": 25.18
   },
   {
    "candidate": "PRIBILOVICS, Paul",
    "party": "One Nation Victoria",
-   "votes": 1913,
-   "pct": 5.28
+   "votes": 1987,
+   "pct": 5.34
   },
   {
    "candidate": "NICOLL, Adam",
    "party": "Family First",
-   "votes": 260,
-   "pct": 0.72
+   "votes": 266,
+   "pct": 0.71
   },
   {
    "candidate": "McENEARNEY, Tess",
    "party": "Victorian Socialists",
-   "votes": 1095,
-   "pct": 3.02
+   "votes": 1115,
+   "pct": 2.99
   },
   {
    "candidate": "PESUTTO, John",
    "party": "Liberal",
-   "votes": 17688,
-   "pct": 48.82
+   "votes": 18210,
+   "pct": 48.9
   }
  ],
  "tcp": [
   {
    "candidate": "IBUKI, Shima",
    "party": "",
-   "votes": 15202,
-   "pct": 43.66
+   "votes": 16032,
+   "pct": 43.08
   },
   {
    "candidate": "PESUTTO, John",
    "party": "Liberal",
-   "votes": 19615,
-   "pct": 56.34
+   "votes": 21179,
+   "pct": 56.92
   }
  ],
  "links": {

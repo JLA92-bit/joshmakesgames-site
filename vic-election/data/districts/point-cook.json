@@ -3,21 +3,23 @@
  "name": "Point Cook",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/point-cook-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T21:01:58+00:00",
+ "fetched_at": "2026-12-01T02:16:14+00:00",
  "title": "Point Cook election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:25",
+ "last_updated": "Tuesday, 1 December 2026 13:15:11",
  "enrolment": 55756,
- "formal": 40733,
- "informal": 2409,
- "total_votes": 43142,
- "counted_pct": 77.38,
- "notes": [],
+ "formal": 40770,
+ "informal": 2480,
+ "total_votes": 43250,
+ "counted_pct": 77.57,
+ "notes": [
+  "We have started rechecking the votes for this district election."
+ ],
  "primary": [
   {
    "candidate": "LAINE, Taylor",
    "party": "Victorian Socialists",
-   "votes": 1912,
-   "pct": 4.69
+   "votes": 1920,
+   "pct": 4.71
   },
   {
    "candidate": "GRECH, Mark",
@@ -28,58 +30,58 @@
   {
    "candidate": "KELLY, Paul",
    "party": "Labour DLP",
-   "votes": 480,
-   "pct": 1.18
+   "votes": 473,
+   "pct": 1.16
   },
   {
    "candidate": "HILAKARI, Mathew",
    "party": "Australian Labor Party",
-   "votes": 10703,
-   "pct": 26.28
+   "votes": 10745,
+   "pct": 26.36
   },
   {
    "candidate": "ALLE, Kirti",
    "party": "The Republican",
-   "votes": 106,
-   "pct": 0.26
+   "votes": 103,
+   "pct": 0.25
   },
   {
    "candidate": "KRISHNA PANDI, Ponraj",
    "party": "The Greens",
-   "votes": 4253,
-   "pct": 10.44
+   "votes": 4247,
+   "pct": 10.42
   },
   {
    "candidate": "MEURE, Keith",
    "party": "Family First",
-   "votes": 708,
-   "pct": 1.74
+   "votes": 701,
+   "pct": 1.72
   },
   {
    "candidate": "REDDY, Raja",
    "party": "Liberal",
-   "votes": 13008,
-   "pct": 31.93
+   "votes": 13056,
+   "pct": 32.02
   },
   {
    "candidate": "REID, Cameron",
    "party": "One Nation Victoria",
-   "votes": 8417,
-   "pct": 20.66
+   "votes": 8379,
+   "pct": 20.55
   }
  ],
  "tcp": [
   {
    "candidate": "HILAKARI, Mathew",
    "party": "Australian Labor Party",
-   "votes": 17427,
-   "pct": 43.54
+   "votes": 17645,
+   "pct": 43.3
   },
   {
    "candidate": "REDDY, Raja",
    "party": "Liberal",
-   "votes": 22600,
-   "pct": 56.46
+   "votes": 23105,
+   "pct": 56.7
   }
  ],
  "links": {

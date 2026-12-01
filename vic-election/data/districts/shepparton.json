@@ -3,20 +3,22 @@
  "name": "Shepparton",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/shepparton-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T21:02:04+00:00",
+ "fetched_at": "2026-12-01T02:16:19+00:00",
  "title": "Shepparton election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:26",
+ "last_updated": "Tuesday, 1 December 2026 13:15:13",
  "enrolment": 52626,
- "formal": 40026,
- "informal": 2830,
+ "formal": 40015,
+ "informal": 2841,
  "total_votes": 42856,
  "counted_pct": 81.44,
- "notes": [],
+ "notes": [
+  "We have started rechecking the votes for this district election."
+ ],
  "primary": [
   {
    "candidate": "SALI, Shane",
    "party": "The Nationals",
-   "votes": 17725,
+   "votes": 17718,
    "pct": 44.28
   },
   {
@@ -28,8 +30,8 @@
   {
    "candidate": "VERNEY, Grace",
    "party": "The Greens",
-   "votes": 1558,
-   "pct": 3.89
+   "votes": 1559,
+   "pct": 3.9
   },
   {
    "candidate": "HOCKING, Karen",
@@ -41,18 +43,18 @@
    "candidate": "COSTA, Lou",
    "party": "",
    "votes": 4520,
-   "pct": 11.29
+   "pct": 11.3
   },
   {
    "candidate": "FIN, Cayla",
    "party": "Australian Labor Party",
    "votes": 2255,
-   "pct": 5.63
+   "pct": 5.64
   },
   {
    "candidate": "BRYANT, Phillip",
    "party": "One Nation Victoria",
-   "votes": 12365,
+   "votes": 12360,
    "pct": 30.89
   },
   {

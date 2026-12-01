@@ -3,73 +3,73 @@
  "name": "Evelyn",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/evelyn-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T21:01:44+00:00",
+ "fetched_at": "2026-12-01T02:15:56+00:00",
  "title": "Evelyn election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:02:42",
+ "last_updated": "Tuesday, 1 December 2026 13:15:05",
  "enrolment": 53163,
- "formal": 37862,
- "informal": 1386,
- "total_votes": 39248,
- "counted_pct": 73.83,
+ "formal": 40792,
+ "informal": 1573,
+ "total_votes": 42365,
+ "counted_pct": 79.69,
  "notes": [
-  "We will update this pairing once recheck begins for this district, from Monday 30 November."
+  "We have started rechecking the votes for this district election."
  ],
  "primary": [
   {
    "candidate": "SHERLOCK, Analise",
    "party": "Australian Labor Party",
-   "votes": 4781,
-   "pct": 12.63
+   "votes": 5196,
+   "pct": 12.74
   },
   {
    "candidate": "O'BRIEN, Michelle",
    "party": "Family First",
-   "votes": 993,
-   "pct": 2.62
+   "votes": 1096,
+   "pct": 2.69
   },
   {
    "candidate": "HENLEY, Andrew",
    "party": "The Greens",
-   "votes": 4793,
-   "pct": 12.66
+   "votes": 5107,
+   "pct": 12.52
   },
   {
    "candidate": "VALLENCE, Bridget",
    "party": "Liberal",
-   "votes": 16163,
-   "pct": 42.69
+   "votes": 17433,
+   "pct": 42.74
   },
   {
    "candidate": "HEALD, Jan",
    "party": "Animal Justice Party",
-   "votes": 657,
+   "votes": 711,
    "pct": 1.74
   },
   {
    "candidate": "KILLEY, Daniel",
    "party": "One Nation Victoria",
-   "votes": 9431,
-   "pct": 24.91
+   "votes": 10126,
+   "pct": 24.82
   },
   {
    "candidate": "SCANLON, James",
    "party": "Victorian Socialists",
-   "votes": 1044,
-   "pct": 2.76
+   "votes": 1123,
+   "pct": 2.75
   }
  ],
  "tcp": [
   {
-   "candidate": "SHERLOCK, Analise",
-   "party": "Australian Labor Party",
-   "votes": 10423,
-   "pct": 27.67
+   "candidate": "HENLEY, Andrew",
+   "party": "The Greens",
+   "votes": 2547,
+   "pct": 29.31
   },
   {
    "candidate": "VALLENCE, Bridget",
    "party": "Liberal",
-   "votes": 27243,
-   "pct": 72.33
+   "votes": 6143,
+   "pct": 70.69
   }
  ],
  "links": {

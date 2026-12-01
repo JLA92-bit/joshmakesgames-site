@@ -3,27 +3,29 @@
  "name": "Mordialloc",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/mordialloc-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T21:01:53+00:00",
+ "fetched_at": "2026-12-01T02:16:05+00:00",
  "title": "Mordialloc election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:22",
+ "last_updated": "Tuesday, 1 December 2026 13:15:09",
  "enrolment": 54102,
- "formal": 40937,
- "informal": 1563,
- "total_votes": 42500,
- "counted_pct": 78.56,
- "notes": [],
+ "formal": 40841,
+ "informal": 1580,
+ "total_votes": 42421,
+ "counted_pct": 78.41,
+ "notes": [
+  "We have started rechecking the votes for this district election."
+ ],
  "primary": [
   {
    "candidate": "O'HALLORAN, Paul",
    "party": "Liberal",
-   "votes": 17912,
-   "pct": 43.76
+   "votes": 17905,
+   "pct": 43.84
   },
   {
    "candidate": "HOSSAIN, Mahee",
    "party": "Victorian Socialists",
-   "votes": 1289,
-   "pct": 3.15
+   "votes": 1290,
+   "pct": 3.16
   },
   {
    "candidate": "POTUCEK, Lily",
@@ -34,26 +36,26 @@
   {
    "candidate": "VERSTEEGEN, Rachel",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 291,
+   "votes": 292,
    "pct": 0.71
   },
   {
    "candidate": "TICEHURST, Nadia",
    "party": "One Nation Victoria",
-   "votes": 5585,
-   "pct": 13.64
+   "votes": 5581,
+   "pct": 13.67
   },
   {
    "candidate": "BRESKIN, Alex",
    "party": "The Greens",
-   "votes": 5755,
-   "pct": 14.06
+   "votes": 5762,
+   "pct": 14.11
   },
   {
    "candidate": "RICHARDSON, Tim",
    "party": "Australian Labor Party",
-   "votes": 8744,
-   "pct": 21.36
+   "votes": 8650,
+   "pct": 21.18
   },
   {
    "candidate": "THOMPSON, Renee",
@@ -66,14 +68,14 @@
   {
    "candidate": "O'HALLORAN, Paul",
    "party": "Liberal",
-   "votes": 24281,
-   "pct": 62.09
+   "votes": 24161,
+   "pct": 61.97
   },
   {
    "candidate": "RICHARDSON, Tim",
    "party": "Australian Labor Party",
-   "votes": 14826,
-   "pct": 37.91
+   "votes": 14825,
+   "pct": 38.03
   }
  ],
  "links": {

@@ -3,9 +3,9 @@
  "name": "St Albans",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/st-albans-district-results",
  "status": 200,
- "fetched_at": "2026-11-30T12:17:12+00:00",
+ "fetched_at": "2026-12-01T02:15:33+00:00",
  "title": "St Albans election results 2026 | Victorian Electoral Commission",
- "last_updated": "Monday, 30 November 2026 21:25:33",
+ "last_updated": "Tuesday, 1 December 2026 13:15:13",
  "enrolment": 47825,
  "formal": 27888,
  "informal": 2853,
@@ -74,14 +74,14 @@
   {
    "candidate": "SULEYMAN, Natalie",
    "party": "Australian Labor Party",
-   "votes": 14437,
-   "pct": 54.95
+   "votes": 15118,
+   "pct": 54.25
   },
   {
    "candidate": "DUNSTAN, Rob",
    "party": "Liberal",
-   "votes": 11836,
-   "pct": 45.05
+   "votes": 12751,
+   "pct": 45.75
   }
  ],
  "links": {
@@ -559,18 +559,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "SULEYMAN, Natalie Australian Labor Party": 14437.0,
-     "DUNSTAN, Rob Liberal": 11836.0,
+     "SULEYMAN, Natalie Australian Labor Party": 15118.0,
+     "DUNSTAN, Rob Liberal": 12751.0,
      "Miss-sorts": 19.0,
-     "Informal votes": 2789.0,
-     "Total votes polled": 29081.0
+     "Informal votes": 2853.0,
+     "Total votes polled": 30741.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "SULEYMAN, Natalie Australian Labor Party": 54.95,
-     "DUNSTAN, Rob Liberal": 45.05
+     "SULEYMAN, Natalie Australian Labor Party": 54.25,
+     "DUNSTAN, Rob Liberal": 45.75
     }
    },
    {
@@ -808,11 +808,11 @@
    {
     "booth": "Postal votes",
     "values": {
-     "SULEYMAN, Natalie Australian Labor Party": 859.0,
-     "DUNSTAN, Rob Liberal": 574.0,
+     "SULEYMAN, Natalie Australian Labor Party": 1540.0,
+     "DUNSTAN, Rob Liberal": 1489.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 54.0,
-     "Total votes polled": 1487.0
+     "Informal votes": 118.0,
+     "Total votes polled": 3147.0
     }
    },
    {
@@ -828,11 +828,11 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "SULEYMAN, Natalie Australian Labor Party": 862.0,
-     "DUNSTAN, Rob Liberal": 578.0,
+     "SULEYMAN, Natalie Australian Labor Party": 1543.0,
+     "DUNSTAN, Rob Liberal": 1493.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 54.0,
-     "Total votes polled": 1494.0
+     "Informal votes": 118.0,
+     "Total votes polled": 3154.0
     }
    }
   ]

@@ -3,68 +3,70 @@
  "name": "Kew",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/kew-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T21:01:49+00:00",
+ "fetched_at": "2026-12-01T02:16:01+00:00",
  "title": "Kew election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:21",
+ "last_updated": "Tuesday, 1 December 2026 13:15:07",
  "enrolment": 51115,
- "formal": 35217,
- "informal": 1490,
- "total_votes": 36707,
- "counted_pct": 71.81,
- "notes": [],
+ "formal": 35182,
+ "informal": 1584,
+ "total_votes": 36766,
+ "counted_pct": 71.93,
+ "notes": [
+  "We have started rechecking the votes for this district election."
+ ],
  "primary": [
   {
    "candidate": "LIANG, Man",
    "party": "",
-   "votes": 183,
-   "pct": 0.52
+   "votes": 181,
+   "pct": 0.51
   },
   {
    "candidate": "TORNEY, Sophie",
    "party": "",
-   "votes": 8010,
-   "pct": 22.74
+   "votes": 8006,
+   "pct": 22.76
   },
   {
    "candidate": "CARTER, Jackie",
    "party": "The Greens",
-   "votes": 2437,
+   "votes": 2436,
    "pct": 6.92
   },
   {
    "candidate": "SUN, David",
    "party": "Australian Labor Party",
-   "votes": 2069,
-   "pct": 5.88
+   "votes": 2062,
+   "pct": 5.86
   },
   {
    "candidate": "LAIRD, David",
    "party": "One Nation Victoria",
-   "votes": 1921,
-   "pct": 5.45
+   "votes": 1912,
+   "pct": 5.43
   },
   {
    "candidate": "LINCOLNE, Samantha",
    "party": "Victorian Socialists",
-   "votes": 693,
-   "pct": 1.97
+   "votes": 695,
+   "pct": 1.98
   },
   {
    "candidate": "WILSON, Jess",
    "party": "Liberal",
-   "votes": 19390,
-   "pct": 55.06
+   "votes": 19378,
+   "pct": 55.08
   },
   {
    "candidate": "SEELEY, Ann",
    "party": "Family First",
-   "votes": 242,
+   "votes": 241,
    "pct": 0.69
   },
   {
    "candidate": "HALES, Juliet",
    "party": "Animal Justice Party",
-   "votes": 220,
+   "votes": 219,
    "pct": 0.62
   },
   {
@@ -78,14 +80,14 @@
   {
    "candidate": "TORNEY, Sophie",
    "party": "",
-   "votes": 12315,
-   "pct": 36.96
+   "votes": 12797,
+   "pct": 36.38
   },
   {
    "candidate": "WILSON, Jess",
    "party": "Liberal",
-   "votes": 21007,
-   "pct": 63.04
+   "votes": 22376,
+   "pct": 63.62
   }
  ],
  "links": {

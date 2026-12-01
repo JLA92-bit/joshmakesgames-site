@@ -3,77 +3,79 @@
  "name": "Geelong",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/geelong-district-results",
  "status": 200,
- "fetched_at": "2026-11-29T21:01:46+00:00",
+ "fetched_at": "2026-12-01T02:15:57+00:00",
  "title": "Geelong election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 29 November 2026 22:37:19",
+ "last_updated": "Tuesday, 1 December 2026 13:15:05",
  "enrolment": 53903,
- "formal": 38884,
- "informal": 1809,
- "total_votes": 40693,
- "counted_pct": 75.49,
- "notes": [],
+ "formal": 38882,
+ "informal": 1846,
+ "total_votes": 40728,
+ "counted_pct": 75.56,
+ "notes": [
+  "We have started rechecking the votes for this district election."
+ ],
  "primary": [
   {
    "candidate": "FLYNN, Emilie",
    "party": "The Greens",
-   "votes": 8061,
+   "votes": 8062,
    "pct": 20.73
   },
   {
    "candidate": "POBJOY, Andy",
    "party": "Liberal",
-   "votes": 13150,
-   "pct": 33.82
+   "votes": 13143,
+   "pct": 33.8
   },
   {
    "candidate": "BENGTSSON, Maria",
    "party": "Family First",
-   "votes": 643,
-   "pct": 1.65
+   "votes": 655,
+   "pct": 1.68
   },
   {
    "candidate": "MACPHERSON, Pippa",
    "party": "Animal Justice Party",
-   "votes": 612,
+   "votes": 610,
    "pct": 1.57
   },
   {
    "candidate": "DE LORENZO, John",
    "party": "One Nation Victoria",
-   "votes": 7207,
-   "pct": 18.53
+   "votes": 7198,
+   "pct": 18.51
   },
   {
    "candidate": "GRULL, Brenden",
    "party": "Socialist Alliance",
-   "votes": 401,
-   "pct": 1.03
+   "votes": 398,
+   "pct": 1.02
   },
   {
    "candidate": "COUZENS, Christine",
    "party": "Australian Labor Party",
-   "votes": 7957,
-   "pct": 20.46
+   "votes": 7960,
+   "pct": 20.47
   },
   {
    "candidate": "VANDERPOL, Bree",
    "party": "Victorian Socialists",
-   "votes": 853,
-   "pct": 2.19
+   "votes": 856,
+   "pct": 2.2
   }
  ],
  "tcp": [
   {
    "candidate": "POBJOY, Andy",
    "party": "Liberal",
-   "votes": 16962,
-   "pct": 56.71
+   "votes": 17327,
+   "pct": 56.35
   },
   {
    "candidate": "COUZENS, Christine",
    "party": "Australian Labor Party",
-   "votes": 12946,
-   "pct": 43.29
+   "votes": 13423,
+   "pct": 43.65
   }
  ],
  "links": {
