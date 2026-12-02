@@ -3,14 +3,14 @@
  "name": "Melton",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/melton-district-results",
  "status": 200,
- "fetched_at": "2026-12-01T19:20:00+00:00",
+ "fetched_at": "2026-12-02T15:41:42+00:00",
  "title": "Melton election results 2026 | Victorian Electoral Commission",
- "last_updated": "Tuesday, 1 December 2026 21:00:09",
+ "last_updated": "Wednesday, 2 December 2026 21:00:09",
  "enrolment": 60210,
- "formal": 35071,
- "informal": 3626,
- "total_votes": 38697,
- "counted_pct": 64.27,
+ "formal": 38463,
+ "informal": 3855,
+ "total_votes": 42318,
+ "counted_pct": 70.28,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,82 +18,82 @@
   {
    "candidate": "LEGRO, Hayden",
    "party": "The West Party",
-   "votes": 1133,
-   "pct": 3.23
+   "votes": 1217,
+   "pct": 3.16
   },
   {
    "candidate": "KELLY, Daire",
    "party": "Victorian Socialists",
-   "votes": 716,
-   "pct": 2.04
+   "votes": 800,
+   "pct": 2.08
   },
   {
    "candidate": "FARUQ, M.D. Omor",
    "party": "",
-   "votes": 440,
-   "pct": 1.25
+   "votes": 468,
+   "pct": 1.22
   },
   {
    "candidate": "LEVCHENKOVA, Veronika",
    "party": "The Greens",
-   "votes": 3858,
-   "pct": 11.0
+   "votes": 4238,
+   "pct": 11.02
   },
   {
    "candidate": "ADIN-JAMES, Fiona",
    "party": "Animal Justice Party",
-   "votes": 418,
-   "pct": 1.19
+   "votes": 504,
+   "pct": 1.31
   },
   {
    "candidate": "BINGHAM, Jarrod",
    "party": "Liberal",
-   "votes": 9580,
-   "pct": 27.32
+   "votes": 10498,
+   "pct": 27.29
   },
   {
    "candidate": "WEST, Marlene",
    "party": "Family First",
-   "votes": 693,
-   "pct": 1.98
+   "votes": 790,
+   "pct": 2.05
   },
   {
    "candidate": "BORG, Broden",
    "party": "Australian Labor Party",
-   "votes": 7351,
-   "pct": 20.96
+   "votes": 7909,
+   "pct": 20.56
   },
   {
    "candidate": "PERERA, Jason Spencer",
    "party": "",
-   "votes": 111,
-   "pct": 0.32
+   "votes": 120,
+   "pct": 0.31
   },
   {
    "candidate": "FRASER, Jason",
    "party": "",
-   "votes": 437,
-   "pct": 1.25
+   "votes": 486,
+   "pct": 1.26
   },
   {
    "candidate": "KATSELIS, Matthew",
    "party": "One Nation Victoria",
-   "votes": 10334,
-   "pct": 29.47
+   "votes": 11433,
+   "pct": 29.72
   }
  ],
  "tcp": [
   {
    "candidate": "BORG, Broden",
    "party": "Australian Labor Party",
-   "votes": 3399,
-   "pct": 43.21
+   "votes": 6465,
+   "pct": 43.86
   },
   {
    "candidate": "KATSELIS, Matthew",
    "party": "One Nation Victoria",
-   "votes": 4467,
-   "pct": 56.79
+   "votes": 8275,
+   "pct": 56.14
   }
  ],
  "links": {
@@ -120,35 +120,35 @@
    {
     "booth": "Total first preference votes",
     "values": {
-     "LEGRO, Hayden The West Party": 1133.0,
-     "KELLY, Daire Victorian Socialists": 716.0,
-     "FARUQ, M.D. Omor": 440.0,
-     "LEVCHENKOVA, Veronika The Greens": 3858.0,
-     "ADIN JAMES, Fiona": 418.0,
-     "BINGHAM, Jarrod Liberal": 9580.0,
-     "WEST, Marlene Family First": 693.0,
-     "BORG, Broden Australian Labor Party": 7351.0,
-     "PERERA, Jason Spencer": 111.0,
-     "FRASER, Jason": 437.0,
-     "KATSELIS, Matthew One Nation Victoria": 10334.0,
-     "Informal votes": 3626.0,
-     "Total votes polled": 38697.0
+     "LEGRO, Hayden The West Party": 1217.0,
+     "KELLY, Daire Victorian Socialists": 800.0,
+     "FARUQ, M.D. Omor": 468.0,
+     "LEVCHENKOVA, Veronika The Greens": 4238.0,
+     "ADIN JAMES, Fiona": 504.0,
+     "BINGHAM, Jarrod Liberal": 10498.0,
+     "WEST, Marlene Family First": 790.0,
+     "BORG, Broden Australian Labor Party": 7909.0,
+     "PERERA, Jason Spencer": 120.0,
+     "FRASER, Jason": 486.0,
+     "KATSELIS, Matthew One Nation Victoria": 11433.0,
+     "Informal votes": 3855.0,
+     "Total votes polled": 42318.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "LEGRO, Hayden The West Party": 3.23,
-     "KELLY, Daire Victorian Socialists": 2.04,
-     "FARUQ, M.D. Omor": 1.25,
-     "LEVCHENKOVA, Veronika The Greens": 11.0,
-     "ADIN JAMES, Fiona": 1.19,
-     "BINGHAM, Jarrod Liberal": 27.32,
-     "WEST, Marlene Family First": 1.98,
-     "BORG, Broden Australian Labor Party": 20.96,
-     "PERERA, Jason Spencer": 0.32,
-     "FRASER, Jason": 1.25,
-     "KATSELIS, Matthew One Nation Victoria": 29.47
+     "LEGRO, Hayden The West Party": 3.16,
+     "KELLY, Daire Victorian Socialists": 2.08,
+     "FARUQ, M.D. Omor": 1.22,
+     "LEVCHENKOVA, Veronika The Greens": 11.02,
+     "ADIN JAMES, Fiona": 1.31,
+     "BINGHAM, Jarrod Liberal": 27.29,
+     "WEST, Marlene Family First": 2.05,
+     "BORG, Broden Australian Labor Party": 20.56,
+     "PERERA, Jason Spencer": 0.31,
+     "FRASER, Jason": 1.26,
+     "KATSELIS, Matthew One Nation Victoria": 29.72
     }
    },
    {
@@ -231,17 +231,17 @@
     "booth": "Exford",
     "values": {
      "LEGRO, Hayden The West Party": 7.0,
-     "KELLY, Daire Victorian Socialists": 11.0,
+     "KELLY, Daire Victorian Socialists": 10.0,
      "FARUQ, M.D. Omor": 13.0,
      "LEVCHENKOVA, Veronika The Greens": 78.0,
      "ADIN JAMES, Fiona": 1.0,
-     "BINGHAM, Jarrod Liberal": 134.0,
+     "BINGHAM, Jarrod Liberal": 136.0,
      "WEST, Marlene Family First": 10.0,
-     "BORG, Broden Australian Labor Party": 120.0,
+     "BORG, Broden Australian Labor Party": 118.0,
      "PERERA, Jason Spencer": 3.0,
      "FRASER, Jason": 14.0,
      "KATSELIS, Matthew One Nation Victoria": 93.0,
-     "Informal votes": 74.0,
+     "Informal votes": 75.0,
      "Total votes polled": 558.0
     }
    },
@@ -249,17 +249,17 @@
     "booth": "Eynesbury",
     "values": {
      "LEGRO, Hayden The West Party": 41.0,
-     "KELLY, Daire Victorian Socialists": 26.0,
+     "KELLY, Daire Victorian Socialists": 25.0,
      "FARUQ, M.D. Omor": 1.0,
-     "LEVCHENKOVA, Veronika The Greens": 129.0,
-     "ADIN JAMES, Fiona": 16.0,
-     "BINGHAM, Jarrod Liberal": 329.0,
-     "WEST, Marlene Family First": 24.0,
-     "BORG, Broden Australian Labor Party": 130.0,
+     "LEVCHENKOVA, Veronika The Greens": 128.0,
+     "ADIN JAMES, Fiona": 18.0,
+     "BINGHAM, Jarrod Liberal": 330.0,
+     "WEST, Marlene Family First": 25.0,
+     "BORG, Broden Australian Labor Party": 131.0,
      "PERERA, Jason Spencer": 1.0,
      "FRASER, Jason": 9.0,
-     "KATSELIS, Matthew One Nation Victoria": 406.0,
-     "Informal votes": 95.0,
+     "KATSELIS, Matthew One Nation Victoria": 408.0,
+     "Informal votes": 90.0,
      "Total votes polled": 1207.0
     }
    },
@@ -303,18 +303,18 @@
     "booth": "Melton Central",
     "values": {
      "LEGRO, Hayden The West Party": 28.0,
-     "KELLY, Daire Victorian Socialists": 16.0,
+     "KELLY, Daire Victorian Socialists": 14.0,
      "FARUQ, M.D. Omor": 5.0,
-     "LEVCHENKOVA, Veronika The Greens": 162.0,
+     "LEVCHENKOVA, Veronika The Greens": 164.0,
      "ADIN JAMES, Fiona": 15.0,
-     "BINGHAM, Jarrod Liberal": 214.0,
+     "BINGHAM, Jarrod Liberal": 211.0,
      "WEST, Marlene Family First": 33.0,
-     "BORG, Broden Australian Labor Party": 238.0,
-     "PERERA, Jason Spencer": 3.0,
+     "BORG, Broden Australian Labor Party": 239.0,
+     "PERERA, Jason Spencer": 2.0,
      "FRASER, Jason": 10.0,
-     "KATSELIS, Matthew One Nation Victoria": 406.0,
-     "Informal votes": 213.0,
-     "Total votes polled": 1343.0
+     "KATSELIS, Matthew One Nation Victoria": 408.0,
+     "Informal votes": 216.0,
+     "Total votes polled": 1345.0
     }
    },
    {
@@ -338,19 +338,19 @@
    {
     "booth": "Melton West",
     "values": {
-     "LEGRO, Hayden The West Party": 37.0,
-     "KELLY, Daire Victorian Socialists": 33.0,
+     "LEGRO, Hayden The West Party": 35.0,
+     "KELLY, Daire Victorian Socialists": 32.0,
      "FARUQ, M.D. Omor": 7.0,
      "LEVCHENKOVA, Veronika The Greens": 127.0,
      "ADIN JAMES, Fiona": 19.0,
-     "BINGHAM, Jarrod Liberal": 131.0,
+     "BINGHAM, Jarrod Liberal": 129.0,
      "WEST, Marlene Family First": 10.0,
-     "BORG, Broden Australian Labor Party": 134.0,
-     "PERERA, Jason Spencer": 3.0,
-     "FRASER, Jason": 10.0,
-     "KATSELIS, Matthew One Nation Victoria": 233.0,
-     "Informal votes": 77.0,
-     "Total votes polled": 821.0
+     "BORG, Broden Australian Labor Party": 133.0,
+     "PERERA, Jason Spencer": 4.0,
+     "FRASER, Jason": 8.0,
+     "KATSELIS, Matthew One Nation Victoria": 235.0,
+     "Informal votes": 85.0,
+     "Total votes polled": 824.0
     }
    },
    {
@@ -410,19 +410,19 @@
    {
     "booth": "Ordinary votes total",
     "values": {
-     "LEGRO, Hayden The West Party": 338.0,
-     "KELLY, Daire Victorian Socialists": 285.0,
+     "LEGRO, Hayden The West Party": 336.0,
+     "KELLY, Daire Victorian Socialists": 280.0,
      "FARUQ, M.D. Omor": 140.0,
-     "LEVCHENKOVA, Veronika The Greens": 1561.0,
-     "ADIN JAMES, Fiona": 161.0,
-     "BINGHAM, Jarrod Liberal": 2645.0,
-     "WEST, Marlene Family First": 257.0,
-     "BORG, Broden Australian Labor Party": 2190.0,
+     "LEVCHENKOVA, Veronika The Greens": 1562.0,
+     "ADIN JAMES, Fiona": 163.0,
+     "BINGHAM, Jarrod Liberal": 2643.0,
+     "WEST, Marlene Family First": 258.0,
+     "BORG, Broden Australian Labor Party": 2189.0,
      "PERERA, Jason Spencer": 46.0,
-     "FRASER, Jason": 173.0,
-     "KATSELIS, Matthew One Nation Victoria": 3397.0,
-     "Informal votes": 1417.0,
-     "Total votes polled": 12610.0
+     "FRASER, Jason": 171.0,
+     "KATSELIS, Matthew One Nation Victoria": 3403.0,
+     "Informal votes": 1424.0,
+     "Total votes polled": 12615.0
     }
    },
    {
@@ -486,37 +486,37 @@
    {
     "booth": "Other early votes",
     "values": {
-     "LEGRO, Hayden The West Party": 1.0,
-     "KELLY, Daire Victorian Socialists": 1.0,
-     "FARUQ, M.D. Omor": 0.0,
-     "LEVCHENKOVA, Veronika The Greens": 3.0,
-     "ADIN JAMES, Fiona": 0.0,
-     "BINGHAM, Jarrod Liberal": 9.0,
-     "WEST, Marlene Family First": 3.0,
-     "BORG, Broden Australian Labor Party": 14.0,
-     "PERERA, Jason Spencer": 0.0,
-     "FRASER, Jason": 0.0,
-     "KATSELIS, Matthew One Nation Victoria": 1.0,
-     "Informal votes": 1.0,
-     "Total votes polled": 33.0
+     "LEGRO, Hayden The West Party": 26.0,
+     "KELLY, Daire Victorian Socialists": 39.0,
+     "FARUQ, M.D. Omor": 3.0,
+     "LEVCHENKOVA, Veronika The Greens": 99.0,
+     "ADIN JAMES, Fiona": 13.0,
+     "BINGHAM, Jarrod Liberal": 194.0,
+     "WEST, Marlene Family First": 38.0,
+     "BORG, Broden Australian Labor Party": 149.0,
+     "PERERA, Jason Spencer": 1.0,
+     "FRASER, Jason": 9.0,
+     "KATSELIS, Matthew One Nation Victoria": 231.0,
+     "Informal votes": 112.0,
+     "Total votes polled": 914.0
     }
    },
    {
     "booth": "Early votes total",
     "values": {
-     "LEGRO, Hayden The West Party": 732.0,
-     "KELLY, Daire Victorian Socialists": 394.0,
-     "FARUQ, M.D. Omor": 270.0,
-     "LEVCHENKOVA, Veronika The Greens": 2090.0,
-     "ADIN JAMES, Fiona": 193.0,
-     "BINGHAM, Jarrod Liberal": 6195.0,
-     "WEST, Marlene Family First": 367.0,
-     "BORG, Broden Australian Labor Party": 4663.0,
-     "PERERA, Jason Spencer": 62.0,
-     "FRASER, Jason": 215.0,
-     "KATSELIS, Matthew One Nation Victoria": 6056.0,
-     "Informal votes": 2082.0,
-     "Total votes polled": 23319.0
+     "LEGRO, Hayden The West Party": 757.0,
+     "KELLY, Daire Victorian Socialists": 432.0,
+     "FARUQ, M.D. Omor": 273.0,
+     "LEVCHENKOVA, Veronika The Greens": 2186.0,
+     "ADIN JAMES, Fiona": 206.0,
+     "BINGHAM, Jarrod Liberal": 6380.0,
+     "WEST, Marlene Family First": 402.0,
+     "BORG, Broden Australian Labor Party": 4798.0,
+     "PERERA, Jason Spencer": 63.0,
+     "FRASER, Jason": 224.0,
+     "KATSELIS, Matthew One Nation Victoria": 6286.0,
+     "Informal votes": 2193.0,
+     "Total votes polled": 24200.0
     }
    },
    {
@@ -562,19 +562,19 @@
    {
     "booth": "Postal votes",
     "values": {
-     "LEGRO, Hayden The West Party": 62.0,
-     "KELLY, Daire Victorian Socialists": 37.0,
-     "FARUQ, M.D. Omor": 30.0,
-     "LEVCHENKOVA, Veronika The Greens": 205.0,
-     "ADIN JAMES, Fiona": 64.0,
-     "BINGHAM, Jarrod Liberal": 740.0,
-     "WEST, Marlene Family First": 65.0,
-     "BORG, Broden Australian Labor Party": 493.0,
-     "PERERA, Jason Spencer": 3.0,
-     "FRASER, Jason": 49.0,
-     "KATSELIS, Matthew One Nation Victoria": 878.0,
-     "Informal votes": 127.0,
-     "Total votes polled": 2753.0
+     "LEGRO, Hayden The West Party": 123.0,
+     "KELLY, Daire Victorian Socialists": 88.0,
+     "FARUQ, M.D. Omor": 55.0,
+     "LEVCHENKOVA, Veronika The Greens": 488.0,
+     "ADIN JAMES, Fiona": 135.0,
+     "BINGHAM, Jarrod Liberal": 1475.0,
+     "WEST, Marlene Family First": 126.0,
+     "BORG, Broden Australian Labor Party": 917.0,
+     "PERERA, Jason Spencer": 11.0,
+     "FRASER, Jason": 91.0,
+     "KATSELIS, Matthew One Nation Victoria": 1741.0,
+     "Informal votes": 238.0,
+     "Total votes polled": 5488.0
     }
    },
    {
@@ -598,19 +598,19 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "LEGRO, Hayden The West Party": 63.0,
-     "KELLY, Daire Victorian Socialists": 37.0,
-     "FARUQ, M.D. Omor": 30.0,
-     "LEVCHENKOVA, Veronika The Greens": 207.0,
-     "ADIN JAMES, Fiona": 64.0,
-     "BINGHAM, Jarrod Liberal": 740.0,
-     "WEST, Marlene Family First": 69.0,
-     "BORG, Broden Australian Labor Party": 498.0,
-     "PERERA, Jason Spencer": 3.0,
-     "FRASER, Jason": 49.0,
-     "KATSELIS, Matthew One Nation Victoria": 881.0,
-     "Informal votes": 127.0,
-     "Total votes polled": 2768.0
+     "LEGRO, Hayden The West Party": 124.0,
+     "KELLY, Daire Victorian Socialists": 88.0,
+     "FARUQ, M.D. Omor": 55.0,
+     "LEVCHENKOVA, Veronika The Greens": 490.0,
+     "ADIN JAMES, Fiona": 135.0,
+     "BINGHAM, Jarrod Liberal": 1475.0,
+     "WEST, Marlene Family First": 130.0,
+     "BORG, Broden Australian Labor Party": 922.0,
+     "PERERA, Jason Spencer": 11.0,
+     "FRASER, Jason": 91.0,
+     "KATSELIS, Matthew One Nation Victoria": 1744.0,
+     "Informal votes": 238.0,
+     "Total votes polled": 5503.0
     }
    }
   ]
@@ -627,18 +627,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "BORG, Broden Australian Labor Party": 3399.0,
-     "KATSELIS, Matthew One Nation Victoria": 4467.0,
+     "BORG, Broden Australian Labor Party": 6465.0,
+     "KATSELIS, Matthew One Nation Victoria": 8275.0,
      "Miss-sorts": 1.0,
-     "Informal votes": 794.0,
-     "Total votes polled": 8661.0
+     "Informal votes": 1482.0,
+     "Total votes polled": 16223.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "BORG, Broden Australian Labor Party": 43.21,
-     "KATSELIS, Matthew One Nation Victoria": 56.79
+     "BORG, Broden Australian Labor Party": 43.86,
+     "KATSELIS, Matthew One Nation Victoria": 56.14
     }
    },
    {
@@ -688,21 +688,21 @@
    {
     "booth": "Exford",
     "values": {
-     "BORG, Broden Australian Labor Party": 0.0,
-     "KATSELIS, Matthew One Nation Victoria": 0.0,
+     "BORG, Broden Australian Labor Party": 303.0,
+     "KATSELIS, Matthew One Nation Victoria": 180.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 75.0,
+     "Total votes polled": 558.0
     }
    },
    {
     "booth": "Eynesbury",
     "values": {
-     "BORG, Broden Australian Labor Party": 0.0,
-     "KATSELIS, Matthew One Nation Victoria": 0.0,
+     "BORG, Broden Australian Labor Party": 390.0,
+     "KATSELIS, Matthew One Nation Victoria": 727.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 90.0,
+     "Total votes polled": 1207.0
     }
    },
    {
@@ -728,11 +728,11 @@
    {
     "booth": "Melton Central",
     "values": {
-     "BORG, Broden Australian Labor Party": 0.0,
-     "KATSELIS, Matthew One Nation Victoria": 0.0,
+     "BORG, Broden Australian Labor Party": 523.0,
+     "KATSELIS, Matthew One Nation Victoria": 606.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 216.0,
+     "Total votes polled": 1345.0
     }
    },
    {
@@ -748,11 +748,11 @@
    {
     "booth": "Melton West",
     "values": {
-     "BORG, Broden Australian Labor Party": 0.0,
-     "KATSELIS, Matthew One Nation Victoria": 0.0,
+     "BORG, Broden Australian Labor Party": 369.0,
+     "KATSELIS, Matthew One Nation Victoria": 370.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 85.0,
+     "Total votes polled": 824.0
     }
    },
    {
@@ -788,11 +788,11 @@
    {
     "booth": "Ordinary votes total",
     "values": {
-     "BORG, Broden Australian Labor Party": 2298.0,
-     "KATSELIS, Matthew One Nation Victoria": 2578.0,
+     "BORG, Broden Australian Labor Party": 3883.0,
+     "KATSELIS, Matthew One Nation Victoria": 4461.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 643.0,
-     "Total votes polled": 5519.0
+     "Informal votes": 1109.0,
+     "Total votes polled": 9453.0
     }
    },
    {
@@ -832,21 +832,21 @@
    {
     "booth": "Other early votes",
     "values": {
-     "BORG, Broden Australian Labor Party": 20.0,
-     "KATSELIS, Matthew One Nation Victoria": 12.0,
+     "BORG, Broden Australian Labor Party": 407.0,
+     "KATSELIS, Matthew One Nation Victoria": 392.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 1.0,
-     "Total votes polled": 33.0
+     "Informal votes": 112.0,
+     "Total votes polled": 911.0
     }
    },
    {
     "booth": "Early votes total",
     "values": {
-     "BORG, Broden Australian Labor Party": 165.0,
-     "KATSELIS, Matthew One Nation Victoria": 200.0,
+     "BORG, Broden Australian Labor Party": 552.0,
+     "KATSELIS, Matthew One Nation Victoria": 580.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 24.0,
-     "Total votes polled": 389.0
+     "Informal votes": 135.0,
+     "Total votes polled": 1267.0
     }
    },
    {
@@ -856,11 +856,11 @@
    {
     "booth": "Absent votes",
     "values": {
-     "BORG, Broden Australian Labor Party": 0.0,
-     "KATSELIS, Matthew One Nation Victoria": 0.0,
+     "BORG, Broden Australian Labor Party": 8.0,
+     "KATSELIS, Matthew One Nation Victoria": 7.0,
      "Miss-sorts": 0.0,
      "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Total votes polled": 15.0
     }
    },
    {
@@ -876,11 +876,11 @@
    {
     "booth": "Postal votes",
     "values": {
-     "BORG, Broden Australian Labor Party": 936.0,
-     "KATSELIS, Matthew One Nation Victoria": 1689.0,
+     "BORG, Broden Australian Labor Party": 2022.0,
+     "KATSELIS, Matthew One Nation Victoria": 3227.0,
      "Miss-sorts": 1.0,
-     "Informal votes": 127.0,
-     "Total votes polled": 2753.0
+     "Informal votes": 238.0,
+     "Total votes polled": 5488.0
     }
    },
    {
@@ -896,11 +896,11 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "BORG, Broden Australian Labor Party": 936.0,
-     "KATSELIS, Matthew One Nation Victoria": 1689.0,
+     "BORG, Broden Australian Labor Party": 2030.0,
+     "KATSELIS, Matthew One Nation Victoria": 3234.0,
      "Miss-sorts": 1.0,
-     "Informal votes": 127.0,
-     "Total votes polled": 2753.0
+     "Informal votes": 238.0,
+     "Total votes polled": 5503.0
     }
    }
   ]

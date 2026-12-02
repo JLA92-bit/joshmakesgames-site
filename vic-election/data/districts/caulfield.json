@@ -3,14 +3,14 @@
  "name": "Caulfield",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/caulfield-district-results",
  "status": 200,
- "fetched_at": "2026-11-30T12:17:35+00:00",
+ "fetched_at": "2026-12-02T15:42:21+00:00",
  "title": "Caulfield election results 2026 | Victorian Electoral Commission",
- "last_updated": "Monday, 30 November 2026 21:25:25",
+ "last_updated": "Wednesday, 2 December 2026 21:00:05",
  "enrolment": 51087,
- "formal": 33625,
- "informal": 1218,
- "total_votes": 34843,
- "counted_pct": 68.2,
+ "formal": 37842,
+ "informal": 1428,
+ "total_votes": 39270,
+ "counted_pct": 76.87,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,58 +18,58 @@
   {
    "candidate": "DOLEJŠÍ, Angel",
    "party": "The Greens",
-   "votes": 6161,
-   "pct": 18.32
+   "votes": 6980,
+   "pct": 18.45
   },
   {
    "candidate": "SHROOT, Yaakov Ziv",
    "party": "",
-   "votes": 420,
-   "pct": 1.25
+   "votes": 488,
+   "pct": 1.29
   },
   {
    "candidate": "ABABNEH, Malak",
    "party": "Victorian Socialists",
-   "votes": 1327,
-   "pct": 3.95
+   "votes": 1487,
+   "pct": 3.93
   },
   {
    "candidate": "STAFRACE, Mikaela",
    "party": "Australian Labor Party",
-   "votes": 4649,
-   "pct": 13.83
+   "votes": 5196,
+   "pct": 13.73
   },
   {
    "candidate": "GILBERT, Geneviève",
    "party": "Family First",
-   "votes": 235,
-   "pct": 0.7
+   "votes": 262,
+   "pct": 0.69
   },
   {
    "candidate": "SOUTHWICK, David",
    "party": "Liberal",
-   "votes": 18177,
-   "pct": 54.06
+   "votes": 20366,
+   "pct": 53.82
   },
   {
    "candidate": "ABELMAN, Michael",
    "party": "One Nation Victoria",
-   "votes": 2656,
-   "pct": 7.9
+   "votes": 3063,
+   "pct": 8.09
   }
  ],
  "tcp": [
   {
    "candidate": "DOLEJŠÍ, Angel",
    "party": "The Greens",
-   "votes": 4313,
-   "pct": 34.77
+   "votes": 12775,
+   "pct": 34.65
   },
   {
    "candidate": "SOUTHWICK, David",
    "party": "Liberal",
-   "votes": 8090,
-   "pct": 65.23
+   "votes": 24094,
+   "pct": 65.35
   }
  ],
  "links": {

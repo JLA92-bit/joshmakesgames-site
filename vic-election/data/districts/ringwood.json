@@ -3,14 +3,14 @@
  "name": "Ringwood",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ringwood-district-results",
  "status": 200,
- "fetched_at": "2026-11-30T12:17:59+00:00",
+ "fetched_at": "2026-12-02T15:42:42+00:00",
  "title": "Ringwood election results 2026 | Victorian Electoral Commission",
- "last_updated": "Monday, 30 November 2026 21:25:31",
+ "last_updated": "Wednesday, 2 December 2026 21:00:11",
  "enrolment": 54911,
- "formal": 41674,
- "informal": 1850,
- "total_votes": 43524,
- "counted_pct": 79.26,
+ "formal": 43647,
+ "informal": 2053,
+ "total_votes": 45700,
+ "counted_pct": 83.23,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,70 +18,70 @@
   {
    "candidate": "HALSE, Rachel",
    "party": "Australian Labor Party",
-   "votes": 7596,
-   "pct": 18.23
+   "votes": 7945,
+   "pct": 18.2
   },
   {
    "candidate": "McGOWAN, Nick",
    "party": "Liberal",
-   "votes": 17265,
+   "votes": 18082,
    "pct": 41.43
   },
   {
    "candidate": "NORTON, Christopher William",
    "party": "Labour DLP",
-   "votes": 201,
-   "pct": 0.48
+   "votes": 216,
+   "pct": 0.49
   },
   {
    "candidate": "HUANG, Elaine",
    "party": "Family First",
-   "votes": 801,
-   "pct": 1.92
+   "votes": 845,
+   "pct": 1.94
   },
   {
    "candidate": "CUTTS, Prue",
    "party": "",
-   "votes": 2703,
-   "pct": 6.49
+   "votes": 2799,
+   "pct": 6.41
   },
   {
    "candidate": "MILLS, Amy",
    "party": "The Greens",
-   "votes": 6662,
-   "pct": 15.99
+   "votes": 6971,
+   "pct": 15.97
   },
   {
    "candidate": "O'CONNOR, John",
    "party": "One Nation Victoria",
-   "votes": 4513,
-   "pct": 10.83
+   "votes": 4770,
+   "pct": 10.93
   },
   {
    "candidate": "WALKER, Lyndon",
    "party": "Animal Justice Party",
-   "votes": 495,
+   "votes": 521,
    "pct": 1.19
   },
   {
    "candidate": "GARDNER, Jack",
    "party": "Victorian Socialists",
-   "votes": 1438,
-   "pct": 3.45
+   "votes": 1498,
+   "pct": 3.43
   }
  ],
  "tcp": [
   {
    "candidate": "HALSE, Rachel",
    "party": "Australian Labor Party",
-   "votes": 14851,
-   "pct": 39.91
+   "votes": 17435,
+   "pct": 39.95
   },
   {
    "candidate": "McGOWAN, Nick",
    "party": "Liberal",
-   "votes": 22363,
-   "pct": 60.09
+   "votes": 26212,
+   "pct": 60.05
   }
  ],
  "links": {
