@@ -3,14 +3,14 @@
  "name": "Dandenong",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/dandenong-district-results",
  "status": 200,
- "fetched_at": "2026-12-01T02:15:54+00:00",
+ "fetched_at": "2026-12-03T17:32:57+00:00",
  "title": "Dandenong election results 2026 | Victorian Electoral Commission",
- "last_updated": "Tuesday, 1 December 2026 13:15:05",
+ "last_updated": "Thursday, 3 December 2026 21:00:06",
  "enrolment": 54251,
- "formal": 35457,
- "informal": 3847,
- "total_votes": 39304,
- "counted_pct": 72.45,
+ "formal": 38820,
+ "informal": 4523,
+ "total_votes": 43343,
+ "counted_pct": 79.89,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,64 +18,64 @@
   {
    "candidate": "BILLINGS, William",
    "party": "Liberal",
-   "votes": 9020,
-   "pct": 25.44
+   "votes": 9948,
+   "pct": 25.63
   },
   {
    "candidate": "McMAHON, Jack",
    "party": "Victorian Socialists",
-   "votes": 1033,
-   "pct": 2.91
+   "votes": 1143,
+   "pct": 2.94
   },
   {
    "candidate": "KHAN, Arshad Ali",
    "party": "",
-   "votes": 580,
-   "pct": 1.64
+   "votes": 616,
+   "pct": 1.59
   },
   {
    "candidate": "HARVEY, Jacqueline",
    "party": "Family First",
-   "votes": 992,
-   "pct": 2.8
+   "votes": 1111,
+   "pct": 2.86
   },
   {
    "candidate": "WILLIAMS, Gabrielle",
    "party": "Australian Labor Party",
-   "votes": 12625,
-   "pct": 35.61
+   "votes": 13552,
+   "pct": 34.91
   },
   {
    "candidate": "FORTE, Jordan",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 347,
-   "pct": 0.98
+   "votes": 323,
+   "pct": 0.83
   },
   {
    "candidate": "D'ARCY, Catherine",
    "party": "The Greens",
-   "votes": 4897,
-   "pct": 13.81
+   "votes": 5545,
+   "pct": 14.28
   },
   {
    "candidate": "WRIGHT, Glenda",
    "party": "One Nation Victoria",
-   "votes": 5963,
-   "pct": 16.82
+   "votes": 6582,
+   "pct": 16.96
   }
  ],
  "tcp": [
   {
    "candidate": "BILLINGS, William",
    "party": "Liberal",
-   "votes": 1018,
-   "pct": 54.76
+   "votes": 18031,
+   "pct": 46.45
   },
   {
    "candidate": "WILLIAMS, Gabrielle",
    "party": "Australian Labor Party",
-   "votes": 841,
-   "pct": 45.24
+   "votes": 20789,
+   "pct": 53.55
   }
  ],
  "links": {

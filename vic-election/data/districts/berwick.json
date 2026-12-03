@@ -3,14 +3,14 @@
  "name": "Berwick",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/berwick-district-results",
  "status": 200,
- "fetched_at": "2026-12-01T02:15:50+00:00",
+ "fetched_at": "2026-12-03T17:32:48+00:00",
  "title": "Berwick election results 2026 | Victorian Electoral Commission",
- "last_updated": "Tuesday, 1 December 2026 13:15:03",
+ "last_updated": "Thursday, 3 December 2026 21:00:03",
  "enrolment": 67010,
- "formal": 47112,
- "informal": 2663,
- "total_votes": 49775,
- "counted_pct": 74.28,
+ "formal": 52489,
+ "informal": 3033,
+ "total_votes": 55522,
+ "counted_pct": 82.86,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,70 +18,70 @@
   {
    "candidate": "KHAN, Rana",
    "party": "Australian Labor Party",
-   "votes": 7151,
-   "pct": 15.18
+   "votes": 7820,
+   "pct": 14.9
   },
   {
    "candidate": "DE SILVA, Roshan",
    "party": "The Greens",
-   "votes": 5932,
-   "pct": 12.59
+   "votes": 6651,
+   "pct": 12.67
   },
   {
    "candidate": "DE PAOLIS, Vincenzo",
    "party": "Family First",
-   "votes": 877,
-   "pct": 1.86
+   "votes": 1002,
+   "pct": 1.91
   },
   {
    "candidate": "PIASTRINO, Michael",
    "party": "One Nation Victoria",
-   "votes": 8805,
-   "pct": 18.69
+   "votes": 9896,
+   "pct": 18.85
   },
   {
    "candidate": "BATTIN, Brad",
    "party": "Liberal",
-   "votes": 22824,
-   "pct": 48.45
+   "votes": 25378,
+   "pct": 48.35
   },
   {
    "candidate": "DOWLING, Scott",
    "party": "Citizens Party",
-   "votes": 189,
+   "votes": 211,
    "pct": 0.4
   },
   {
    "candidate": "JOHN, David",
    "party": "",
-   "votes": 296,
+   "votes": 332,
    "pct": 0.63
   },
   {
    "candidate": "AMARASIRI GUNAWARDANA, Nalinda",
    "party": "Victorian Socialists",
-   "votes": 669,
-   "pct": 1.42
+   "votes": 777,
+   "pct": 1.48
   },
   {
    "candidate": "KING, Ethelyn",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 369,
-   "pct": 0.78
+   "votes": 422,
+   "pct": 0.8
   }
  ],
  "tcp": [
   {
    "candidate": "KHAN, Rana",
    "party": "Australian Labor Party",
-   "votes": 13253,
-   "pct": 28.16
+   "votes": 14742,
+   "pct": 28.09
   },
   {
    "candidate": "BATTIN, Brad",
    "party": "Liberal",
-   "votes": 33811,
-   "pct": 71.84
+   "votes": 37747,
+   "pct": 71.91
   }
  ],
  "links": {

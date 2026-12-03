@@ -3,14 +3,14 @@
  "name": "Mordialloc",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/mordialloc-district-results",
  "status": 200,
- "fetched_at": "2026-12-01T02:16:05+00:00",
+ "fetched_at": "2026-12-03T17:33:11+00:00",
  "title": "Mordialloc election results 2026 | Victorian Electoral Commission",
- "last_updated": "Tuesday, 1 December 2026 13:15:09",
+ "last_updated": "Thursday, 3 December 2026 21:00:10",
  "enrolment": 54102,
- "formal": 40841,
- "informal": 1580,
- "total_votes": 42421,
- "counted_pct": 78.41,
+ "formal": 45426,
+ "informal": 1957,
+ "total_votes": 47383,
+ "counted_pct": 87.58,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,64 +18,64 @@
   {
    "candidate": "O'HALLORAN, Paul",
    "party": "Liberal",
-   "votes": 17905,
-   "pct": 43.84
+   "votes": 19666,
+   "pct": 43.29
   },
   {
    "candidate": "HOSSAIN, Mahee",
    "party": "Victorian Socialists",
-   "votes": 1290,
-   "pct": 3.16
+   "votes": 1450,
+   "pct": 3.19
   },
   {
    "candidate": "POTUCEK, Lily",
    "party": "Family First",
-   "votes": 540,
-   "pct": 1.32
+   "votes": 626,
+   "pct": 1.38
   },
   {
    "candidate": "VERSTEEGEN, Rachel",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 292,
-   "pct": 0.71
+   "votes": 345,
+   "pct": 0.76
   },
   {
    "candidate": "TICEHURST, Nadia",
    "party": "One Nation Victoria",
-   "votes": 5581,
-   "pct": 13.67
+   "votes": 6345,
+   "pct": 13.97
   },
   {
    "candidate": "BRESKIN, Alex",
    "party": "The Greens",
-   "votes": 5762,
-   "pct": 14.11
+   "votes": 6558,
+   "pct": 14.44
   },
   {
    "candidate": "RICHARDSON, Tim",
    "party": "Australian Labor Party",
-   "votes": 8650,
-   "pct": 21.18
+   "votes": 9468,
+   "pct": 20.84
   },
   {
    "candidate": "THOMPSON, Renee",
    "party": "Legalise Cannabis Victoria",
-   "votes": 821,
-   "pct": 2.01
+   "votes": 968,
+   "pct": 2.13
   }
  ],
  "tcp": [
   {
    "candidate": "O'HALLORAN, Paul",
    "party": "Liberal",
-   "votes": 24161,
-   "pct": 61.97
+   "votes": 28185,
+   "pct": 62.05
   },
   {
    "candidate": "RICHARDSON, Tim",
    "party": "Australian Labor Party",
-   "votes": 14825,
-   "pct": 38.03
+   "votes": 17241,
+   "pct": 37.95
   }
  ],
  "links": {

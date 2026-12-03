@@ -3,14 +3,14 @@
  "name": "Bundoora",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/bundoora-district-results",
  "status": 200,
- "fetched_at": "2026-12-01T02:15:51+00:00",
+ "fetched_at": "2026-12-03T17:32:54+00:00",
  "title": "Bundoora election results 2026 | Victorian Electoral Commission",
- "last_updated": "Tuesday, 1 December 2026 13:15:03",
+ "last_updated": "Thursday, 3 December 2026 21:00:04",
  "enrolment": 48975,
- "formal": 35109,
- "informal": 1903,
- "total_votes": 37012,
- "counted_pct": 75.57,
+ "formal": 37653,
+ "informal": 2113,
+ "total_votes": 39766,
+ "counted_pct": 81.2,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,64 +18,64 @@
   {
    "candidate": "MURPHY-WEBSTER, Melissa",
    "party": "",
-   "votes": 967,
-   "pct": 2.75
+   "votes": 1038,
+   "pct": 2.76
   },
   {
    "candidate": "LAITALA, Nina",
    "party": "The Greens",
-   "votes": 5372,
-   "pct": 15.3
+   "votes": 5744,
+   "pct": 15.26
   },
   {
    "candidate": "PARR, Chris",
    "party": "Liberal",
-   "votes": 11491,
-   "pct": 32.73
+   "votes": 12294,
+   "pct": 32.65
   },
   {
    "candidate": "WHALLEY, Bruce",
    "party": "One Nation Victoria",
-   "votes": 6307,
-   "pct": 17.96
+   "votes": 6800,
+   "pct": 18.06
   },
   {
    "candidate": "RANCIE, Rae",
    "party": "Family First",
-   "votes": 573,
-   "pct": 1.63
+   "votes": 619,
+   "pct": 1.64
   },
   {
    "candidate": "NICOLOSI, Chloe",
    "party": "Animal Justice Party",
-   "votes": 542,
-   "pct": 1.54
+   "votes": 611,
+   "pct": 1.62
   },
   {
    "candidate": "BROOKS, Colin",
    "party": "Australian Labor Party",
-   "votes": 8557,
-   "pct": 24.37
+   "votes": 9120,
+   "pct": 24.22
   },
   {
    "candidate": "SANYAL, Sagar",
    "party": "Victorian Socialists",
-   "votes": 1300,
-   "pct": 3.7
+   "votes": 1427,
+   "pct": 3.79
   }
  ],
  "tcp": [
   {
    "candidate": "PARR, Chris",
    "party": "Liberal",
-   "votes": 19619,
-   "pct": 55.9
+   "votes": 21126,
+   "pct": 56.11
   },
   {
    "candidate": "BROOKS, Colin",
    "party": "Australian Labor Party",
-   "votes": 15476,
-   "pct": 44.1
+   "votes": 16527,
+   "pct": 43.89
   }
  ],
  "links": {
