@@ -3,14 +3,14 @@
  "name": "Warrandyte",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/warrandyte-district-results",
  "status": 200,
- "fetched_at": "2026-12-02T15:42:46+00:00",
+ "fetched_at": "2026-12-04T18:04:09+00:00",
  "title": "Warrandyte election results 2026 | Victorian Electoral Commission",
- "last_updated": "Wednesday, 2 December 2026 21:00:14",
+ "last_updated": "Friday, 4 December 2026 21:00:15",
  "enrolment": 52068,
- "formal": 42574,
- "informal": 1096,
- "total_votes": 43670,
- "counted_pct": 83.87,
+ "formal": 44801,
+ "informal": 1160,
+ "total_votes": 45961,
+ "counted_pct": 88.27,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,52 +18,52 @@
   {
    "candidate": "STANLEY, John",
    "party": "Victorian Socialists",
-   "votes": 1264,
-   "pct": 2.97
+   "votes": 1384,
+   "pct": 3.09
   },
   {
    "candidate": "WERNER, Nicole",
    "party": "Liberal",
-   "votes": 23898,
-   "pct": 56.13
+   "votes": 24922,
+   "pct": 55.63
   },
   {
    "candidate": "PATERSON, Rebecca",
    "party": "Australian Labor Party",
-   "votes": 5887,
-   "pct": 13.83
+   "votes": 6185,
+   "pct": 13.81
   },
   {
    "candidate": "SCHWAB, Caleb",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 374,
-   "pct": 0.88
+   "votes": 402,
+   "pct": 0.9
   },
   {
    "candidate": "MURADIAN, Vanessa",
    "party": "The Greens",
-   "votes": 5716,
-   "pct": 13.43
+   "votes": 6103,
+   "pct": 13.62
   },
   {
    "candidate": "BURNSIDE, Mark",
    "party": "One Nation Victoria",
-   "votes": 5435,
-   "pct": 12.77
+   "votes": 5805,
+   "pct": 12.96
   }
  ],
  "tcp": [
   {
    "candidate": "WERNER, Nicole",
    "party": "Liberal",
-   "votes": 30978,
-   "pct": 72.76
+   "votes": 32469,
+   "pct": 72.47
   },
   {
    "candidate": "PATERSON, Rebecca",
    "party": "Australian Labor Party",
-   "votes": 11596,
-   "pct": 27.24
+   "votes": 12332,
+   "pct": 27.53
   }
  ],
  "links": {
@@ -85,25 +85,25 @@
    {
     "booth": "Total first preference votes",
     "values": {
-     "STANLEY, John Victorian Socialists": 1264.0,
-     "WERNER, Nicole Liberal": 23898.0,
-     "PATERSON, Rebecca Australian Labor Party": 5887.0,
-     "SCHWAB, Caleb Libertarian (formerly Liberal Democrats)": 374.0,
-     "MURADIAN, Vanessa The Greens": 5716.0,
-     "BURNSIDE, Mark One Nation Victoria": 5435.0,
-     "Informal votes": 1096.0,
-     "Total votes polled": 43670.0
+     "STANLEY, John Victorian Socialists": 1384.0,
+     "WERNER, Nicole Liberal": 24922.0,
+     "PATERSON, Rebecca Australian Labor Party": 6185.0,
+     "SCHWAB, Caleb Libertarian (formerly Liberal Democrats)": 402.0,
+     "MURADIAN, Vanessa The Greens": 6103.0,
+     "BURNSIDE, Mark One Nation Victoria": 5805.0,
+     "Informal votes": 1160.0,
+     "Total votes polled": 45961.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "STANLEY, John Victorian Socialists": 2.97,
-     "WERNER, Nicole Liberal": 56.13,
-     "PATERSON, Rebecca Australian Labor Party": 13.83,
-     "SCHWAB, Caleb Libertarian (formerly Liberal Democrats)": 0.88,
-     "MURADIAN, Vanessa The Greens": 13.43,
-     "BURNSIDE, Mark One Nation Victoria": 12.77
+     "STANLEY, John Victorian Socialists": 3.09,
+     "WERNER, Nicole Liberal": 55.63,
+     "PATERSON, Rebecca Australian Labor Party": 13.81,
+     "SCHWAB, Caleb Libertarian (formerly Liberal Democrats)": 0.9,
+     "MURADIAN, Vanessa The Greens": 13.62,
+     "BURNSIDE, Mark One Nation Victoria": 12.96
     }
    },
    {
@@ -496,12 +496,12 @@
     "values": {
      "STANLEY, John Victorian Socialists": 4.0,
      "WERNER, Nicole Liberal": 54.0,
-     "PATERSON, Rebecca Australian Labor Party": 23.0,
+     "PATERSON, Rebecca Australian Labor Party": 24.0,
      "SCHWAB, Caleb Libertarian (formerly Liberal Democrats)": 0.0,
      "MURADIAN, Vanessa The Greens": 4.0,
      "BURNSIDE, Mark One Nation Victoria": 8.0,
      "Informal votes": 3.0,
-     "Total votes polled": 96.0
+     "Total votes polled": 97.0
     }
    },
    {
@@ -522,12 +522,12 @@
     "values": {
      "STANLEY, John Victorian Socialists": 692.0,
      "WERNER, Nicole Liberal": 13852.0,
-     "PATERSON, Rebecca Australian Labor Party": 3231.0,
+     "PATERSON, Rebecca Australian Labor Party": 3232.0,
      "SCHWAB, Caleb Libertarian (formerly Liberal Democrats)": 197.0,
      "MURADIAN, Vanessa The Greens": 3176.0,
      "BURNSIDE, Mark One Nation Victoria": 3169.0,
      "Informal votes": 622.0,
-     "Total votes polled": 24939.0
+     "Total votes polled": 24940.0
     }
    },
    {
@@ -537,14 +537,14 @@
    {
     "booth": "Absent votes",
     "values": {
-     "STANLEY, John Victorian Socialists": 0.0,
-     "WERNER, Nicole Liberal": 4.0,
-     "PATERSON, Rebecca Australian Labor Party": 1.0,
-     "SCHWAB, Caleb Libertarian (formerly Liberal Democrats)": 0.0,
-     "MURADIAN, Vanessa The Greens": 0.0,
-     "BURNSIDE, Mark One Nation Victoria": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 5.0
+     "STANLEY, John Victorian Socialists": 83.0,
+     "WERNER, Nicole Liberal": 507.0,
+     "PATERSON, Rebecca Australian Labor Party": 162.0,
+     "SCHWAB, Caleb Libertarian (formerly Liberal Democrats)": 11.0,
+     "MURADIAN, Vanessa The Greens": 231.0,
+     "BURNSIDE, Mark One Nation Victoria": 253.0,
+     "Informal votes": 52.0,
+     "Total votes polled": 1299.0
     }
    },
    {
@@ -563,14 +563,14 @@
    {
     "booth": "Postal votes",
     "values": {
-     "STANLEY, John Victorian Socialists": 130.0,
-     "WERNER, Nicole Liberal": 3711.0,
-     "PATERSON, Rebecca Australian Labor Party": 806.0,
-     "SCHWAB, Caleb Libertarian (formerly Liberal Democrats)": 39.0,
-     "MURADIAN, Vanessa The Greens": 475.0,
-     "BURNSIDE, Mark One Nation Victoria": 629.0,
-     "Informal votes": 78.0,
-     "Total votes polled": 5868.0
+     "STANLEY, John Victorian Socialists": 167.0,
+     "WERNER, Nicole Liberal": 4232.0,
+     "PATERSON, Rebecca Australian Labor Party": 942.0,
+     "SCHWAB, Caleb Libertarian (formerly Liberal Democrats)": 56.0,
+     "MURADIAN, Vanessa The Greens": 631.0,
+     "BURNSIDE, Mark One Nation Victoria": 746.0,
+     "Informal votes": 90.0,
+     "Total votes polled": 6864.0
     }
    },
    {
@@ -589,14 +589,14 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "STANLEY, John Victorian Socialists": 130.0,
-     "WERNER, Nicole Liberal": 3715.0,
-     "PATERSON, Rebecca Australian Labor Party": 807.0,
-     "SCHWAB, Caleb Libertarian (formerly Liberal Democrats)": 39.0,
-     "MURADIAN, Vanessa The Greens": 475.0,
-     "BURNSIDE, Mark One Nation Victoria": 629.0,
-     "Informal votes": 78.0,
-     "Total votes polled": 5873.0
+     "STANLEY, John Victorian Socialists": 250.0,
+     "WERNER, Nicole Liberal": 4739.0,
+     "PATERSON, Rebecca Australian Labor Party": 1104.0,
+     "SCHWAB, Caleb Libertarian (formerly Liberal Democrats)": 67.0,
+     "MURADIAN, Vanessa The Greens": 862.0,
+     "BURNSIDE, Mark One Nation Victoria": 999.0,
+     "Informal votes": 142.0,
+     "Total votes polled": 8163.0
     }
    }
   ]
@@ -613,18 +613,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "WERNER, Nicole Liberal": 30978.0,
-     "PATERSON, Rebecca Australian Labor Party": 11596.0,
+     "WERNER, Nicole Liberal": 32469.0,
+     "PATERSON, Rebecca Australian Labor Party": 12332.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 1096.0,
-     "Total votes polled": 43670.0
+     "Informal votes": 1160.0,
+     "Total votes polled": 45961.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "WERNER, Nicole Liberal": 72.76,
-     "PATERSON, Rebecca Australian Labor Party": 27.24
+     "WERNER, Nicole Liberal": 72.47,
+     "PATERSON, Rebecca Australian Labor Party": 27.53
     }
    },
    {
@@ -929,10 +929,10 @@
     "booth": "Warrandyte - MEVC",
     "values": {
      "WERNER, Nicole Liberal": 64.0,
-     "PATERSON, Rebecca Australian Labor Party": 29.0,
+     "PATERSON, Rebecca Australian Labor Party": 30.0,
      "Miss-sorts": 0.0,
      "Informal votes": 3.0,
-     "Total votes polled": 96.0
+     "Total votes polled": 97.0
     }
    },
    {
@@ -949,10 +949,10 @@
     "booth": "Early votes total",
     "values": {
      "WERNER, Nicole Liberal": 17888.0,
-     "PATERSON, Rebecca Australian Labor Party": 6429.0,
+     "PATERSON, Rebecca Australian Labor Party": 6430.0,
      "Miss-sorts": 0.0,
      "Informal votes": 622.0,
-     "Total votes polled": 24939.0
+     "Total votes polled": 24940.0
     }
    },
    {
@@ -962,11 +962,11 @@
    {
     "booth": "Absent votes",
     "values": {
-     "WERNER, Nicole Liberal": 4.0,
-     "PATERSON, Rebecca Australian Labor Party": 1.0,
+     "WERNER, Nicole Liberal": 806.0,
+     "PATERSON, Rebecca Australian Labor Party": 441.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 5.0
+     "Informal votes": 52.0,
+     "Total votes polled": 1299.0
     }
    },
    {
@@ -982,11 +982,11 @@
    {
     "booth": "Postal votes",
     "values": {
-     "WERNER, Nicole Liberal": 4501.0,
-     "PATERSON, Rebecca Australian Labor Party": 1289.0,
+     "WERNER, Nicole Liberal": 5190.0,
+     "PATERSON, Rebecca Australian Labor Party": 1584.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 78.0,
-     "Total votes polled": 5868.0
+     "Informal votes": 90.0,
+     "Total votes polled": 6864.0
     }
    },
    {
@@ -1002,11 +1002,11 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "WERNER, Nicole Liberal": 4505.0,
-     "PATERSON, Rebecca Australian Labor Party": 1290.0,
+     "WERNER, Nicole Liberal": 5996.0,
+     "PATERSON, Rebecca Australian Labor Party": 2025.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 78.0,
-     "Total votes polled": 5873.0
+     "Informal votes": 142.0,
+     "Total votes polled": 8163.0
     }
    }
   ]
