@@ -3,14 +3,14 @@
  "name": "Carrum",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/carrum-district-results",
  "status": 200,
- "fetched_at": "2026-12-01T19:20:35+00:00",
+ "fetched_at": "2026-12-04T09:17:37+00:00",
  "title": "Carrum election results 2026 | Victorian Electoral Commission",
- "last_updated": "Tuesday, 1 December 2026 21:00:05",
+ "last_updated": "Friday, 4 December 2026 20:15:06",
  "enrolment": 54535,
- "formal": 38312,
- "informal": 1998,
- "total_votes": 40310,
- "counted_pct": 73.92,
+ "formal": 45308,
+ "informal": 2394,
+ "total_votes": 47702,
+ "counted_pct": 87.47,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,64 +18,64 @@
   {
    "candidate": "MATHEWS, Joshua",
    "party": "One Nation Victoria",
-   "votes": 9441,
-   "pct": 24.64
+   "votes": 11185,
+   "pct": 24.69
   },
   {
    "candidate": "ABABNEH, Reema",
    "party": "Victorian Socialists",
-   "votes": 927,
-   "pct": 2.42
+   "votes": 1094,
+   "pct": 2.41
   },
   {
    "candidate": "MOORE, Carolyn",
    "party": "Animal Justice Party",
-   "votes": 672,
-   "pct": 1.75
+   "votes": 862,
+   "pct": 1.9
   },
   {
    "candidate": "MACKENZIE, Harley",
    "party": "Legalise Cannabis Victoria",
-   "votes": 1073,
-   "pct": 2.8
+   "votes": 1319,
+   "pct": 2.91
   },
   {
    "candidate": "SMITH, Trevor",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 378,
-   "pct": 0.99
+   "votes": 453,
+   "pct": 1.0
   },
   {
    "candidate": "KILKENNY, Sonya",
    "party": "Australian Labor Party",
-   "votes": 8347,
-   "pct": 21.79
+   "votes": 9692,
+   "pct": 21.39
   },
   {
    "candidate": "PEGRUM, Zoe",
    "party": "The Greens",
-   "votes": 4557,
-   "pct": 11.89
+   "votes": 5475,
+   "pct": 12.08
   },
   {
    "candidate": "SHELLEY, Jeff",
    "party": "Liberal",
-   "votes": 12917,
-   "pct": 33.72
+   "votes": 15228,
+   "pct": 33.61
   }
  ],
  "tcp": [
   {
    "candidate": "KILKENNY, Sonya",
    "party": "Australian Labor Party",
-   "votes": 15088,
-   "pct": 39.39
+   "votes": 17840,
+   "pct": 39.37
   },
   {
    "candidate": "SHELLEY, Jeff",
    "party": "Liberal",
-   "votes": 23220,
-   "pct": 60.61
+   "votes": 27468,
+   "pct": 60.63
   }
  ],
  "links": {

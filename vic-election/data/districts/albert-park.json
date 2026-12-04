@@ -3,14 +3,14 @@
  "name": "Albert Park",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/albert-park-district-results",
  "status": 200,
- "fetched_at": "2026-12-01T19:20:25+00:00",
+ "fetched_at": "2026-12-04T09:17:29+00:00",
  "title": "Albert Park election results 2026 | Victorian Electoral Commission",
- "last_updated": "Tuesday, 1 December 2026 21:00:03",
+ "last_updated": "Friday, 4 December 2026 20:15:03",
  "enrolment": 51117,
- "formal": 34539,
- "informal": 1496,
- "total_votes": 36035,
- "counted_pct": 70.5,
+ "formal": 38482,
+ "informal": 1767,
+ "total_votes": 40249,
+ "counted_pct": 78.74,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,58 +18,58 @@
   {
    "candidate": "DRAGWIDGE, Georgie",
    "party": "",
-   "votes": 1975,
-   "pct": 5.72
+   "votes": 2169,
+   "pct": 5.64
   },
   {
    "candidate": "SEMMENS, Sonya",
    "party": "The Greens",
-   "votes": 7752,
-   "pct": 22.44
+   "votes": 8689,
+   "pct": 22.58
   },
   {
    "candidate": "COOK, Andrew",
    "party": "Liberal",
-   "votes": 13191,
-   "pct": 38.19
+   "votes": 14683,
+   "pct": 38.16
   },
   {
    "candidate": "TAYLOR, Nina",
    "party": "Australian Labor Party",
-   "votes": 6233,
-   "pct": 18.05
+   "votes": 6858,
+   "pct": 17.82
   },
   {
    "candidate": "KING, Adrian William",
    "party": "",
-   "votes": 676,
-   "pct": 1.96
+   "votes": 758,
+   "pct": 1.97
   },
   {
    "candidate": "LINDRUM, Tam",
    "party": "One Nation Victoria",
-   "votes": 3322,
-   "pct": 9.62
+   "votes": 3773,
+   "pct": 9.8
   },
   {
    "candidate": "BOLGER, Colleen",
    "party": "Victorian Socialists",
-   "votes": 1390,
-   "pct": 4.02
+   "votes": 1552,
+   "pct": 4.03
   }
  ],
  "tcp": [
   {
    "candidate": "SEMMENS, Sonya",
    "party": "The Greens",
-   "votes": 7053,
-   "pct": 52.71
+   "votes": 18114,
+   "pct": 47.66
   },
   {
    "candidate": "COOK, Andrew",
    "party": "Liberal",
-   "votes": 6329,
-   "pct": 47.29
+   "votes": 19890,
+   "pct": 52.34
   }
  ],
  "links": {
