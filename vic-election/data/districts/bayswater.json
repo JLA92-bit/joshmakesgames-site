@@ -3,14 +3,14 @@
  "name": "Bayswater",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/bayswater-district-results",
  "status": 200,
- "fetched_at": "2026-12-05T00:52:27+00:00",
+ "fetched_at": "2026-12-05T23:25:18+00:00",
  "title": "Bayswater election results 2026 | Victorian Electoral Commission",
- "last_updated": "Saturday, 5 December 2026 11:45:03",
+ "last_updated": "Sunday, 6 December 2026 10:15:02",
  "enrolment": 51511,
- "formal": 42574,
- "informal": 2696,
- "total_votes": 45270,
- "counted_pct": 87.88,
+ "formal": 43955,
+ "informal": 2763,
+ "total_votes": 46718,
+ "counted_pct": 90.7,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,64 +18,64 @@
   {
    "candidate": "BLEAKNEY, Kayte",
    "party": "One Nation Victoria",
-   "votes": 8562,
-   "pct": 20.11
+   "votes": 8868,
+   "pct": 20.18
   },
   {
    "candidate": "KENNEDY, Jess",
    "party": "The Greens",
-   "votes": 6200,
-   "pct": 14.56
+   "votes": 6448,
+   "pct": 14.67
   },
   {
    "candidate": "BUXTON, Julie",
    "party": "Australian Labor Party",
-   "votes": 7913,
-   "pct": 18.59
+   "votes": 8162,
+   "pct": 18.57
   },
   {
    "candidate": "KITCHEN, David",
    "party": "Liberal",
-   "votes": 16310,
-   "pct": 38.31
+   "votes": 16763,
+   "pct": 38.14
   },
   {
    "candidate": "CLARKE, Mathew",
    "party": "",
-   "votes": 625,
-   "pct": 1.47
+   "votes": 650,
+   "pct": 1.48
   },
   {
    "candidate": "HUBBARD, Naomi",
    "party": "Labour DLP",
-   "votes": 263,
-   "pct": 0.62
+   "votes": 277,
+   "pct": 0.63
   },
   {
    "candidate": "FERGUSON, Alec",
    "party": "Victorian Socialists",
-   "votes": 1483,
-   "pct": 3.48
+   "votes": 1535,
+   "pct": 3.49
   },
   {
    "candidate": "COOMBES, Gary",
    "party": "Family First",
-   "votes": 1218,
-   "pct": 2.86
+   "votes": 1252,
+   "pct": 2.85
   }
  ],
  "tcp": [
   {
    "candidate": "BUXTON, Julie",
    "party": "Australian Labor Party",
-   "votes": 16110,
-   "pct": 37.84
+   "votes": 16669,
+   "pct": 37.92
   },
   {
    "candidate": "KITCHEN, David",
    "party": "Liberal",
-   "votes": 26464,
-   "pct": 62.16
+   "votes": 27286,
+   "pct": 62.08
   }
  ],
  "links": {

@@ -3,14 +3,14 @@
  "name": "Hawthorn",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/hawthorn-district-results",
  "status": 200,
- "fetched_at": "2026-12-05T00:52:45+00:00",
+ "fetched_at": "2026-12-05T23:25:36+00:00",
  "title": "Hawthorn District results | Victorian Electoral Commission",
- "last_updated": "Saturday, 5 December 2026 11:45:07",
+ "last_updated": "Sunday, 6 December 2026 10:15:07",
  "enrolment": 51920,
- "formal": 41430,
- "informal": 1080,
- "total_votes": 42510,
- "counted_pct": 81.88,
+ "formal": 45442,
+ "informal": 1211,
+ "total_votes": 46653,
+ "counted_pct": 89.86,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,58 +18,58 @@
   {
    "candidate": "CROSBY, Clive",
    "party": "Australian Labor Party",
-   "votes": 3040,
-   "pct": 7.34
+   "votes": 3384,
+   "pct": 7.45
   },
   {
    "candidate": "ROCHA, Kylie",
    "party": "The Greens",
-   "votes": 4246,
-   "pct": 10.25
+   "votes": 4897,
+   "pct": 10.78
   },
   {
    "candidate": "IBUKI, Shima",
    "party": "",
-   "votes": 10234,
-   "pct": 24.7
+   "votes": 10901,
+   "pct": 23.99
   },
   {
    "candidate": "PRIBILOVICS, Paul",
    "party": "One Nation Victoria",
-   "votes": 2249,
-   "pct": 5.43
+   "votes": 2498,
+   "pct": 5.5
   },
   {
    "candidate": "NICOLL, Adam",
    "party": "Family First",
-   "votes": 302,
-   "pct": 0.73
+   "votes": 337,
+   "pct": 0.74
   },
   {
    "candidate": "McENEARNEY, Tess",
    "party": "Victorian Socialists",
-   "votes": 1238,
-   "pct": 2.99
+   "votes": 1388,
+   "pct": 3.05
   },
   {
    "candidate": "PESUTTO, John",
    "party": "Liberal",
-   "votes": 20121,
-   "pct": 48.57
+   "votes": 22037,
+   "pct": 48.49
   }
  ],
  "tcp": [
   {
    "candidate": "IBUKI, Shima",
    "party": "",
-   "votes": 17812,
-   "pct": 42.99
+   "votes": 19387,
+   "pct": 42.66
   },
   {
    "candidate": "PESUTTO, John",
    "party": "Liberal",
-   "votes": 23618,
-   "pct": 57.01
+   "votes": 26055,
+   "pct": 57.34
   }
  ],
  "links": {

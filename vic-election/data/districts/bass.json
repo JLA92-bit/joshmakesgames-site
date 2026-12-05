@@ -3,14 +3,14 @@
  "name": "Bass",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/bass-district-results",
  "status": 200,
- "fetched_at": "2026-12-05T17:28:32+00:00",
+ "fetched_at": "2026-12-05T23:24:20+00:00",
  "title": "Bass District results | Victorian Electoral Commission",
- "last_updated": "Saturday, 5 December 2026 21:00:02",
+ "last_updated": "Sunday, 6 December 2026 10:15:02",
  "enrolment": 57998,
- "formal": 50865,
- "informal": 1541,
- "total_votes": 52406,
- "counted_pct": 90.36,
+ "formal": 50928,
+ "informal": 1547,
+ "total_votes": 52475,
+ "counted_pct": 90.48,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,38 +18,38 @@
   {
    "candidate": "JOBE, Chris",
    "party": "Victorian Socialists",
-   "votes": 1784,
-   "pct": 3.51
+   "votes": 1785,
+   "pct": 3.5
   },
   {
    "candidate": "THORN, Sophie",
    "party": "The Greens",
-   "votes": 6822,
-   "pct": 13.41
+   "votes": 6834,
+   "pct": 13.42
   },
   {
    "candidate": "SCHELLEKENS, Nikole",
    "party": "One Nation Victoria",
-   "votes": 15897,
+   "votes": 15917,
    "pct": 31.25
   },
   {
    "candidate": "HALSTEAD, Rochelle",
    "party": "Liberal",
-   "votes": 17889,
+   "votes": 17913,
    "pct": 35.17
   },
   {
    "candidate": "CAUNEAC, Ben",
    "party": "Family First",
-   "votes": 1022,
+   "votes": 1024,
    "pct": 2.01
   },
   {
    "candidate": "BUCKINGHAM, Chris",
    "party": "Australian Labor Party",
-   "votes": 7451,
-   "pct": 14.65
+   "votes": 7455,
+   "pct": 14.64
   }
  ],
  "tcp": [
@@ -85,25 +85,25 @@
    {
     "booth": "Total first preference votes",
     "values": {
-     "JOBE, Chris Victorian Socialists": 1784.0,
-     "THORN, Sophie The Greens": 6822.0,
-     "SCHELLEKENS, Nikole One Nation Victoria": 15897.0,
-     "HALSTEAD, Rochelle Liberal": 17889.0,
-     "CAUNEAC, Ben Family First": 1022.0,
-     "BUCKINGHAM, Chris Australian Labor Party": 7451.0,
-     "Informal votes": 1541.0,
-     "Total votes polled": 52406.0
+     "JOBE, Chris Victorian Socialists": 1785.0,
+     "THORN, Sophie The Greens": 6834.0,
+     "SCHELLEKENS, Nikole One Nation Victoria": 15917.0,
+     "HALSTEAD, Rochelle Liberal": 17913.0,
+     "CAUNEAC, Ben Family First": 1024.0,
+     "BUCKINGHAM, Chris Australian Labor Party": 7455.0,
+     "Informal votes": 1547.0,
+     "Total votes polled": 52475.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "JOBE, Chris Victorian Socialists": 3.51,
-     "THORN, Sophie The Greens": 13.41,
+     "JOBE, Chris Victorian Socialists": 3.5,
+     "THORN, Sophie The Greens": 13.42,
      "SCHELLEKENS, Nikole One Nation Victoria": 31.25,
      "HALSTEAD, Rochelle Liberal": 35.17,
      "CAUNEAC, Ben Family First": 2.01,
-     "BUCKINGHAM, Chris Australian Labor Party": 14.65
+     "BUCKINGHAM, Chris Australian Labor Party": 14.64
     }
    },
    {
@@ -550,14 +550,14 @@
    {
     "booth": "Postal votes",
     "values": {
-     "JOBE, Chris Victorian Socialists": 193.0,
-     "THORN, Sophie The Greens": 637.0,
-     "SCHELLEKENS, Nikole One Nation Victoria": 2147.0,
-     "HALSTEAD, Rochelle Liberal": 2998.0,
-     "CAUNEAC, Ben Family First": 169.0,
-     "BUCKINGHAM, Chris Australian Labor Party": 948.0,
-     "Informal votes": 91.0,
-     "Total votes polled": 7183.0
+     "JOBE, Chris Victorian Socialists": 194.0,
+     "THORN, Sophie The Greens": 649.0,
+     "SCHELLEKENS, Nikole One Nation Victoria": 2167.0,
+     "HALSTEAD, Rochelle Liberal": 3022.0,
+     "CAUNEAC, Ben Family First": 171.0,
+     "BUCKINGHAM, Chris Australian Labor Party": 952.0,
+     "Informal votes": 97.0,
+     "Total votes polled": 7252.0
     }
    },
    {
@@ -576,14 +576,14 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "JOBE, Chris Victorian Socialists": 256.0,
-     "THORN, Sophie The Greens": 857.0,
-     "SCHELLEKENS, Nikole One Nation Victoria": 2627.0,
-     "HALSTEAD, Rochelle Liberal": 3342.0,
-     "CAUNEAC, Ben Family First": 224.0,
-     "BUCKINGHAM, Chris Australian Labor Party": 1137.0,
-     "Informal votes": 143.0,
-     "Total votes polled": 8586.0
+     "JOBE, Chris Victorian Socialists": 257.0,
+     "THORN, Sophie The Greens": 869.0,
+     "SCHELLEKENS, Nikole One Nation Victoria": 2647.0,
+     "HALSTEAD, Rochelle Liberal": 3366.0,
+     "CAUNEAC, Ben Family First": 226.0,
+     "BUCKINGHAM, Chris Australian Labor Party": 1141.0,
+     "Informal votes": 149.0,
+     "Total votes polled": 8655.0
     }
    }
   ]
