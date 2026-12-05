@@ -3,14 +3,14 @@
  "name": "Macedon",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/macedon-district-results",
  "status": 200,
- "fetched_at": "2026-12-03T17:33:07+00:00",
+ "fetched_at": "2026-12-05T00:52:48+00:00",
  "title": "Macedon election results 2026 | Victorian Electoral Commission",
- "last_updated": "Thursday, 3 December 2026 21:00:08",
+ "last_updated": "Saturday, 5 December 2026 11:45:07",
  "enrolment": 51446,
- "formal": 40953,
- "informal": 1932,
- "total_votes": 42885,
- "counted_pct": 83.36,
+ "formal": 41033,
+ "informal": 1950,
+ "total_votes": 42983,
+ "counted_pct": 83.55,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,13 +18,13 @@
   {
    "candidate": "BONANNO, Dom",
    "party": "",
-   "votes": 1027,
+   "votes": 1029,
    "pct": 2.51
   },
   {
    "candidate": "DEATH, Annette",
    "party": "Australian Labor Party",
-   "votes": 6584,
+   "votes": 6597,
    "pct": 16.08
   },
   {
@@ -36,52 +36,52 @@
   {
    "candidate": "MCRAE MCLEOD, Marley",
    "party": "The Greens",
-   "votes": 5930,
-   "pct": 14.48
+   "votes": 5936,
+   "pct": 14.47
   },
   {
    "candidate": "SETON, Michael",
    "party": "",
-   "votes": 1172,
+   "votes": 1174,
    "pct": 2.86
   },
   {
    "candidate": "MAYNE, Bernadette",
    "party": "Family First",
-   "votes": 444,
+   "votes": 445,
    "pct": 1.08
   },
   {
    "candidate": "KORINFSKY, Natalie",
    "party": "Animal Justice Party",
-   "votes": 2066,
+   "votes": 2070,
    "pct": 5.04
   },
   {
    "candidate": "KENDALL, Kate",
    "party": "Liberal",
-   "votes": 13776,
+   "votes": 13803,
    "pct": 33.64
   },
   {
    "candidate": "PAROLIN, Damien",
    "party": "One Nation Victoria",
-   "votes": 8725,
-   "pct": 21.3
+   "votes": 8750,
+   "pct": 21.32
   }
  ],
  "tcp": [
   {
    "candidate": "DEATH, Annette",
    "party": "Australian Labor Party",
-   "votes": 16456,
-   "pct": 40.18
+   "votes": 16478,
+   "pct": 40.16
   },
   {
    "candidate": "KENDALL, Kate",
    "party": "Liberal",
-   "votes": 24497,
-   "pct": 59.82
+   "votes": 24555,
+   "pct": 59.84
   }
  ],
  "links": {

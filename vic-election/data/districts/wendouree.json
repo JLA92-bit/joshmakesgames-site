@@ -3,14 +3,14 @@
  "name": "Wendouree",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/wendouree-district-results",
  "status": 200,
- "fetched_at": "2026-12-03T17:33:28+00:00",
+ "fetched_at": "2026-12-05T00:53:07+00:00",
  "title": "Wendouree election results 2026 | Victorian Electoral Commission",
- "last_updated": "Thursday, 3 December 2026 21:00:16",
+ "last_updated": "Saturday, 5 December 2026 11:45:14",
  "enrolment": 53581,
- "formal": 44217,
- "informal": 2330,
- "total_votes": 46547,
- "counted_pct": 86.87,
+ "formal": 44637,
+ "informal": 2339,
+ "total_votes": 46976,
+ "counted_pct": 87.67,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,58 +18,58 @@
   {
    "candidate": "ADDISON, Juliana",
    "party": "Australian Labor Party",
-   "votes": 10710,
-   "pct": 24.22
+   "votes": 10817,
+   "pct": 24.23
   },
   {
    "candidate": "ROBINSON, Stuart",
    "party": "One Nation Victoria",
-   "votes": 10340,
-   "pct": 23.38
+   "votes": 10431,
+   "pct": 23.37
   },
   {
    "candidate": "BYRNE, Ruth",
    "party": "Family First",
-   "votes": 1211,
+   "votes": 1224,
    "pct": 2.74
   },
   {
    "candidate": "MEAGHER, Chris",
    "party": "Victorian Socialists",
-   "votes": 1403,
-   "pct": 3.17
+   "votes": 1409,
+   "pct": 3.16
   },
   {
    "candidate": "RONAN, Gav",
    "party": "Liberal",
-   "votes": 12480,
-   "pct": 28.22
+   "votes": 12593,
+   "pct": 28.21
   },
   {
    "candidate": "COLLINS, Melissa",
    "party": "Animal Justice Party",
-   "votes": 1016,
-   "pct": 2.3
+   "votes": 1033,
+   "pct": 2.31
   },
   {
    "candidate": "BURNS, Ellen",
    "party": "The Greens",
-   "votes": 7057,
-   "pct": 15.96
+   "votes": 7130,
+   "pct": 15.97
   }
  ],
  "tcp": [
   {
    "candidate": "ADDISON, Juliana",
    "party": "Australian Labor Party",
-   "votes": 19622,
-   "pct": 44.38
+   "votes": 19820,
+   "pct": 44.4
   },
   {
    "candidate": "RONAN, Gav",
    "party": "Liberal",
-   "votes": 24595,
-   "pct": 55.62
+   "votes": 24817,
+   "pct": 55.6
   }
  ],
  "links": {
@@ -92,27 +92,27 @@
    {
     "booth": "Total first preference votes",
     "values": {
-     "ADDISON, Juliana Australian Labor Party": 10710.0,
-     "ROBINSON, Stuart One Nation Victoria": 10340.0,
-     "BYRNE, Ruth Family First": 1211.0,
-     "MEAGHER, Chris Victorian Socialists": 1403.0,
-     "RONAN, Gav Liberal": 12480.0,
-     "COLLINS, Melissa Animal Justice Party": 1016.0,
-     "BURNS, Ellen The Greens": 7057.0,
-     "Informal votes": 2330.0,
-     "Total votes polled": 46547.0
+     "ADDISON, Juliana Australian Labor Party": 10817.0,
+     "ROBINSON, Stuart One Nation Victoria": 10431.0,
+     "BYRNE, Ruth Family First": 1224.0,
+     "MEAGHER, Chris Victorian Socialists": 1409.0,
+     "RONAN, Gav Liberal": 12593.0,
+     "COLLINS, Melissa Animal Justice Party": 1033.0,
+     "BURNS, Ellen The Greens": 7130.0,
+     "Informal votes": 2339.0,
+     "Total votes polled": 46976.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "ADDISON, Juliana Australian Labor Party": 24.22,
-     "ROBINSON, Stuart One Nation Victoria": 23.38,
+     "ADDISON, Juliana Australian Labor Party": 24.23,
+     "ROBINSON, Stuart One Nation Victoria": 23.37,
      "BYRNE, Ruth Family First": 2.74,
-     "MEAGHER, Chris Victorian Socialists": 3.17,
-     "RONAN, Gav Liberal": 28.22,
-     "COLLINS, Melissa Animal Justice Party": 2.3,
-     "BURNS, Ellen The Greens": 15.96
+     "MEAGHER, Chris Victorian Socialists": 3.16,
+     "RONAN, Gav Liberal": 28.21,
+     "COLLINS, Melissa Animal Justice Party": 2.31,
+     "BURNS, Ellen The Greens": 15.97
     }
    },
    {
@@ -508,15 +508,15 @@
    {
     "booth": "Postal votes",
     "values": {
-     "ADDISON, Juliana Australian Labor Party": 930.0,
-     "ROBINSON, Stuart One Nation Victoria": 718.0,
-     "BYRNE, Ruth Family First": 81.0,
-     "MEAGHER, Chris Victorian Socialists": 84.0,
-     "RONAN, Gav Liberal": 1024.0,
-     "COLLINS, Melissa Animal Justice Party": 108.0,
-     "BURNS, Ellen The Greens": 423.0,
-     "Informal votes": 98.0,
-     "Total votes polled": 3466.0
+     "ADDISON, Juliana Australian Labor Party": 1037.0,
+     "ROBINSON, Stuart One Nation Victoria": 809.0,
+     "BYRNE, Ruth Family First": 94.0,
+     "MEAGHER, Chris Victorian Socialists": 90.0,
+     "RONAN, Gav Liberal": 1137.0,
+     "COLLINS, Melissa Animal Justice Party": 125.0,
+     "BURNS, Ellen The Greens": 496.0,
+     "Informal votes": 107.0,
+     "Total votes polled": 3895.0
     }
    },
    {
@@ -536,15 +536,15 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "ADDISON, Juliana Australian Labor Party": 1146.0,
-     "ROBINSON, Stuart One Nation Victoria": 1071.0,
-     "BYRNE, Ruth Family First": 112.0,
-     "MEAGHER, Chris Victorian Socialists": 135.0,
-     "RONAN, Gav Liberal": 1216.0,
-     "COLLINS, Melissa Animal Justice Party": 136.0,
-     "BURNS, Ellen The Greens": 618.0,
-     "Informal votes": 173.0,
-     "Total votes polled": 4607.0
+     "ADDISON, Juliana Australian Labor Party": 1253.0,
+     "ROBINSON, Stuart One Nation Victoria": 1162.0,
+     "BYRNE, Ruth Family First": 125.0,
+     "MEAGHER, Chris Victorian Socialists": 141.0,
+     "RONAN, Gav Liberal": 1329.0,
+     "COLLINS, Melissa Animal Justice Party": 153.0,
+     "BURNS, Ellen The Greens": 691.0,
+     "Informal votes": 182.0,
+     "Total votes polled": 5036.0
     }
    }
   ]
@@ -561,18 +561,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "ADDISON, Juliana Australian Labor Party": 19622.0,
-     "RONAN, Gav Liberal": 24595.0,
+     "ADDISON, Juliana Australian Labor Party": 19820.0,
+     "RONAN, Gav Liberal": 24817.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 2330.0,
-     "Total votes polled": 46547.0
+     "Informal votes": 2339.0,
+     "Total votes polled": 46976.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "ADDISON, Juliana Australian Labor Party": 44.38,
-     "RONAN, Gav Liberal": 55.62
+     "ADDISON, Juliana Australian Labor Party": 44.4,
+     "RONAN, Gav Liberal": 55.6
     }
    },
    {
@@ -860,11 +860,11 @@
    {
     "booth": "Postal votes",
     "values": {
-     "ADDISON, Juliana Australian Labor Party": 1500.0,
-     "RONAN, Gav Liberal": 1868.0,
+     "ADDISON, Juliana Australian Labor Party": 1698.0,
+     "RONAN, Gav Liberal": 2090.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 98.0,
-     "Total votes polled": 3466.0
+     "Informal votes": 107.0,
+     "Total votes polled": 3895.0
     }
    },
    {
@@ -880,11 +880,11 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "ADDISON, Juliana Australian Labor Party": 2014.0,
-     "RONAN, Gav Liberal": 2420.0,
+     "ADDISON, Juliana Australian Labor Party": 2212.0,
+     "RONAN, Gav Liberal": 2642.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 173.0,
-     "Total votes polled": 4607.0
+     "Informal votes": 182.0,
+     "Total votes polled": 5036.0
     }
    }
   ]

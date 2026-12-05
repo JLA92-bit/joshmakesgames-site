@@ -3,14 +3,14 @@
  "name": "Ripon",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ripon-district-results",
  "status": 200,
- "fetched_at": "2026-12-03T17:33:23+00:00",
+ "fetched_at": "2026-12-05T00:53:03+00:00",
  "title": "Ripon election results 2026 | Victorian Electoral Commission",
- "last_updated": "Thursday, 3 December 2026 21:00:13",
+ "last_updated": "Saturday, 5 December 2026 11:45:11",
  "enrolment": 54525,
- "formal": 41671,
- "informal": 4072,
- "total_votes": 45743,
- "counted_pct": 83.89,
+ "formal": 43397,
+ "informal": 4257,
+ "total_votes": 47654,
+ "counted_pct": 87.4,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,92 +18,77 @@
   {
    "candidate": "WOJTKOWSKI, Krzysztof",
    "party": "Shooters, Fishers and Farmers Party Victoria",
-   "votes": 1041,
-   "pct": 2.5
+   "votes": 1096,
+   "pct": 2.53
   },
   {
    "candidate": "QUINCE, Bernard",
    "party": "",
-   "votes": 171,
+   "votes": 177,
    "pct": 0.41
   },
   {
    "candidate": "MCGRATH, Mark",
    "party": "Family First",
-   "votes": 670,
-   "pct": 1.61
+   "votes": 720,
+   "pct": 1.66
   },
   {
    "candidate": "SKRUZNY, Ronald",
    "party": "Labour DLP",
-   "votes": 220,
+   "votes": 230,
    "pct": 0.53
   },
   {
    "candidate": "BRENNAN-JONES, Taylah",
    "party": "Victorian Socialists",
-   "votes": 682,
-   "pct": 1.64
+   "votes": 724,
+   "pct": 1.67
   },
   {
    "candidate": "BARRY, Jeff",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 189,
-   "pct": 0.45
+   "votes": 202,
+   "pct": 0.47
   },
   {
    "candidate": "ANDREI, Trevor Scott",
    "party": "",
-   "votes": 139,
+   "votes": 143,
    "pct": 0.33
   },
   {
    "candidate": "HAYLETT, Martha",
    "party": "Australian Labor Party",
-   "votes": 7405,
-   "pct": 17.77
+   "votes": 7636,
+   "pct": 17.6
   },
   {
    "candidate": "DRYLIE, Tim",
    "party": "The Greens",
-   "votes": 3884,
-   "pct": 9.32
+   "votes": 4175,
+   "pct": 9.62
   },
   {
    "candidate": "BUXTON, Donna",
    "party": "One Nation Victoria",
-   "votes": 13562,
-   "pct": 32.55
+   "votes": 14171,
+   "pct": 32.65
   },
   {
    "candidate": "READ, Megan",
    "party": "Liberal",
-   "votes": 10219,
-   "pct": 24.52
+   "votes": 10540,
+   "pct": 24.29
   },
   {
    "candidate": "ARMSTRONG, Jo",
    "party": "The Nationals",
-   "votes": 3489,
-   "pct": 8.37
-  }
- ],
- "tcp": [
-  {
-   "candidate": "HAYLETT, Martha",
-   "party": "Australian Labor Party",
-   "votes": 14554,
-   "pct": 36.13
-  },
-  {
-   "candidate": "BUXTON, Donna",
-   "party": "One Nation Victoria",
-   "votes": 25727,
-   "pct": 63.87
+   "votes": 3583,
+   "pct": 8.26
   }
  ],
  "links": {
-  "booths_primary": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ripon-district-results/Ripon-District-results-by-voting-centre",
-  "booths_tcp": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ripon-district-results/Ripon-2CP-results-by-voting-centre"
+  "booths_primary": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ripon-district-results/Ripon-District-results-by-voting-centre"
  }
 }

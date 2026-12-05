@@ -3,14 +3,14 @@
  "name": "Essendon",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/essendon-district-results",
  "status": 200,
- "fetched_at": "2026-12-03T17:32:58+00:00",
+ "fetched_at": "2026-12-05T00:52:39+00:00",
  "title": "Essendon election results 2026 | Victorian Electoral Commission",
- "last_updated": "Thursday, 3 December 2026 21:00:06",
+ "last_updated": "Saturday, 5 December 2026 11:45:05",
  "enrolment": 53729,
- "formal": 41294,
- "informal": 2337,
- "total_votes": 43631,
- "counted_pct": 81.21,
+ "formal": 42879,
+ "informal": 2478,
+ "total_votes": 45357,
+ "counted_pct": 84.42,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,64 +18,64 @@
   {
    "candidate": "BARNES, John",
    "party": "One Nation Victoria",
-   "votes": 4900,
-   "pct": 11.87
+   "votes": 5093,
+   "pct": 11.88
   },
   {
    "candidate": "ADAMS, Ava",
    "party": "",
-   "votes": 2092,
-   "pct": 5.07
+   "votes": 2162,
+   "pct": 5.04
   },
   {
    "candidate": "LE DEUX, Tommy",
    "party": "Liberal",
-   "votes": 12512,
-   "pct": 30.3
+   "votes": 12872,
+   "pct": 30.02
   },
   {
    "candidate": "MOHAMUD, Anab",
    "party": "",
-   "votes": 199,
-   "pct": 0.48
+   "votes": 216,
+   "pct": 0.5
   },
   {
    "candidate": "THEODOSIS, Kat",
    "party": "Australian Labor Party",
-   "votes": 7605,
-   "pct": 18.42
+   "votes": 7892,
+   "pct": 18.41
   },
   {
    "candidate": "WILLIAMS, James",
    "party": "The Greens",
-   "votes": 6810,
-   "pct": 16.49
+   "votes": 7200,
+   "pct": 16.79
   },
   {
    "candidate": "YILDIZ, Oscar",
    "party": "",
-   "votes": 3921,
-   "pct": 9.5
+   "votes": 4025,
+   "pct": 9.39
   },
   {
    "candidate": "KEDEM, Michal",
    "party": "Victorian Socialists",
-   "votes": 3255,
-   "pct": 7.88
+   "votes": 3419,
+   "pct": 7.97
   }
  ],
  "tcp": [
   {
    "candidate": "LE DEUX, Tommy",
    "party": "Liberal",
-   "votes": 21797,
-   "pct": 52.78
+   "votes": 22501,
+   "pct": 52.48
   },
   {
    "candidate": "THEODOSIS, Kat",
    "party": "Australian Labor Party",
-   "votes": 19497,
-   "pct": 47.22
+   "votes": 20378,
+   "pct": 47.52
   }
  ],
  "links": {
