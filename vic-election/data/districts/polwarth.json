@@ -3,14 +3,14 @@
  "name": "Polwarth",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/polwarth-district-results",
  "status": 200,
- "fetched_at": "2026-12-04T09:17:58+00:00",
+ "fetched_at": "2026-12-05T08:37:58+00:00",
  "title": "Polwarth election results 2026 | Victorian Electoral Commission",
- "last_updated": "Friday, 4 December 2026 20:15:12",
+ "last_updated": "Saturday, 5 December 2026 19:30:11",
  "enrolment": 55081,
- "formal": 43860,
- "informal": 2046,
- "total_votes": 45906,
- "counted_pct": 83.34,
+ "formal": 45316,
+ "informal": 2119,
+ "total_votes": 47435,
+ "counted_pct": 86.12,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,58 +18,58 @@
   {
    "candidate": "TOLLEY, Lula",
    "party": "Victorian Socialists",
-   "votes": 1089,
-   "pct": 2.48
+   "votes": 1161,
+   "pct": 2.56
   },
   {
    "candidate": "RIORDAN, Richard",
    "party": "Liberal",
-   "votes": 18908,
-   "pct": 43.11
+   "votes": 19471,
+   "pct": 42.97
   },
   {
    "candidate": "HUSSEIN, Hutch",
    "party": "Australian Labor Party",
-   "votes": 5864,
-   "pct": 13.37
+   "votes": 6090,
+   "pct": 13.44
   },
   {
    "candidate": "HOLDEN, Jesse",
    "party": "The Greens",
-   "votes": 8019,
-   "pct": 18.28
+   "votes": 8375,
+   "pct": 18.48
   },
   {
    "candidate": "CARBINS, Brenton",
    "party": "Citizens Party",
-   "votes": 252,
+   "votes": 260,
    "pct": 0.57
   },
   {
    "candidate": "MALCOLM, Anna",
    "party": "One Nation Victoria",
-   "votes": 9037,
-   "pct": 20.6
+   "votes": 9246,
+   "pct": 20.4
   },
   {
    "candidate": "COLLA, Vince",
    "party": "Family First",
-   "votes": 691,
-   "pct": 1.58
+   "votes": 713,
+   "pct": 1.57
   }
  ],
  "tcp": [
   {
    "candidate": "RIORDAN, Richard",
    "party": "Liberal",
-   "votes": 27155,
-   "pct": 62.61
+   "votes": 27996,
+   "pct": 62.31
   },
   {
    "candidate": "HOLDEN, Jesse",
    "party": "The Greens",
-   "votes": 16220,
-   "pct": 37.39
+   "votes": 16935,
+   "pct": 37.69
   }
  ],
  "links": {

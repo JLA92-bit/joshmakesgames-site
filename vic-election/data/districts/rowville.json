@@ -3,14 +3,14 @@
  "name": "Rowville",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/rowville-district-results",
  "status": 200,
- "fetched_at": "2026-12-04T09:18:01+00:00",
+ "fetched_at": "2026-12-05T08:38:02+00:00",
  "title": "Rowville election results 2026 | Victorian Electoral Commission",
- "last_updated": "Friday, 4 December 2026 20:15:14",
+ "last_updated": "Saturday, 5 December 2026 19:30:11",
  "enrolment": 50564,
- "formal": 41681,
- "informal": 1959,
- "total_votes": 43640,
- "counted_pct": 86.31,
+ "formal": 44320,
+ "informal": 2053,
+ "total_votes": 46373,
+ "counted_pct": 91.71,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,58 +18,58 @@
   {
    "candidate": "MASSEY, David",
    "party": "The Greens",
-   "votes": 4950,
-   "pct": 11.88
+   "votes": 5332,
+   "pct": 12.03
   },
   {
    "candidate": "WILLIAMS, Max",
    "party": "Liberal",
-   "votes": 20479,
-   "pct": 49.13
+   "votes": 21755,
+   "pct": 49.09
   },
   {
    "candidate": "DOBRZYNSKI, Fiona",
    "party": "Family First",
-   "votes": 1107,
-   "pct": 2.66
+   "votes": 1192,
+   "pct": 2.69
   },
   {
    "candidate": "SHAHBAZ, Muhammad",
    "party": "Australian Labor Party",
-   "votes": 6320,
-   "pct": 15.16
+   "votes": 6704,
+   "pct": 15.13
   },
   {
    "candidate": "WATT, Bradley",
    "party": "One Nation Victoria",
-   "votes": 7533,
-   "pct": 18.07
+   "votes": 7951,
+   "pct": 17.94
   },
   {
    "candidate": "ROBSON, Scott",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 332,
+   "votes": 353,
    "pct": 0.8
   },
   {
    "candidate": "HIEMSTRA, Lars",
    "party": "Victorian Socialists",
-   "votes": 960,
-   "pct": 2.3
+   "votes": 1033,
+   "pct": 2.33
   }
  ],
  "tcp": [
   {
    "candidate": "WILLIAMS, Max",
    "party": "Liberal",
-   "votes": 30276,
-   "pct": 72.64
+   "votes": 32139,
+   "pct": 72.52
   },
   {
    "candidate": "SHAHBAZ, Muhammad",
    "party": "Australian Labor Party",
-   "votes": 11405,
-   "pct": 27.36
+   "votes": 12181,
+   "pct": 27.48
   }
  ],
  "links": {

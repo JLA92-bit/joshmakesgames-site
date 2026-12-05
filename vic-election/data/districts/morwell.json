@@ -3,14 +3,14 @@
  "name": "Morwell",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/morwell-district-results",
  "status": 200,
- "fetched_at": "2026-12-05T00:52:02+00:00",
+ "fetched_at": "2026-12-05T08:37:03+00:00",
  "title": "Morwell election results 2026 | Victorian Electoral Commission",
- "last_updated": "Saturday, 5 December 2026 11:45:09",
+ "last_updated": "Saturday, 5 December 2026 19:30:08",
  "enrolment": 55328,
- "formal": 45571,
- "informal": 2637,
- "total_votes": 48208,
- "counted_pct": 87.13,
+ "formal": 46338,
+ "informal": 2674,
+ "total_votes": 49012,
+ "counted_pct": 88.58,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,58 +18,58 @@
   {
    "candidate": "CLARKE, Brendan",
    "party": "Family First",
-   "votes": 1595,
-   "pct": 3.5
+   "votes": 1631,
+   "pct": 3.52
   },
   {
    "candidate": "LUND, Tracie",
    "party": "Australian Labor Party",
-   "votes": 6526,
-   "pct": 14.32
+   "votes": 6641,
+   "pct": 14.33
   },
   {
    "candidate": "HINE, Rochelle",
    "party": "The Greens",
-   "votes": 4154,
-   "pct": 9.12
+   "votes": 4282,
+   "pct": 9.24
   },
   {
    "candidate": "McPHEE, Ross",
    "party": "Labour DLP",
-   "votes": 371,
-   "pct": 0.81
+   "votes": 385,
+   "pct": 0.83
   },
   {
    "candidate": "CAMERON, Martin",
    "party": "The Nationals",
-   "votes": 13536,
-   "pct": 29.7
+   "votes": 13707,
+   "pct": 29.58
   },
   {
    "candidate": "ACREMAN, Natalie",
    "party": "Victorian Socialists",
-   "votes": 991,
-   "pct": 2.17
+   "votes": 1013,
+   "pct": 2.19
   },
   {
    "candidate": "MURPHY, Casey",
    "party": "One Nation Victoria",
-   "votes": 18398,
-   "pct": 40.37
+   "votes": 18679,
+   "pct": 40.31
   }
  ],
  "tcp": [
   {
    "candidate": "CAMERON, Martin",
    "party": "The Nationals",
-   "votes": 25099,
-   "pct": 55.08
+   "votes": 25534,
+   "pct": 55.1
   },
   {
    "candidate": "MURPHY, Casey",
    "party": "One Nation Victoria",
-   "votes": 20472,
-   "pct": 44.92
+   "votes": 20804,
+   "pct": 44.9
   }
  ],
  "links": {
@@ -92,27 +92,27 @@
    {
     "booth": "Total first preference votes",
     "values": {
-     "CLARKE, Brendan Family First": 1595.0,
-     "LUND, Tracie Australian Labor Party": 6526.0,
-     "HINE, Rochelle The Greens": 4154.0,
-     "McPHEE, Ross Labour DLP": 371.0,
-     "CAMERON, Martin The Nationals": 13536.0,
-     "ACREMAN, Natalie Victorian Socialists": 991.0,
-     "MURPHY, Casey One Nation Victoria": 18398.0,
-     "Informal votes": 2637.0,
-     "Total votes polled": 48208.0
+     "CLARKE, Brendan Family First": 1631.0,
+     "LUND, Tracie Australian Labor Party": 6641.0,
+     "HINE, Rochelle The Greens": 4282.0,
+     "McPHEE, Ross Labour DLP": 385.0,
+     "CAMERON, Martin The Nationals": 13707.0,
+     "ACREMAN, Natalie Victorian Socialists": 1013.0,
+     "MURPHY, Casey One Nation Victoria": 18679.0,
+     "Informal votes": 2674.0,
+     "Total votes polled": 49012.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "CLARKE, Brendan Family First": 3.5,
-     "LUND, Tracie Australian Labor Party": 14.32,
-     "HINE, Rochelle The Greens": 9.12,
-     "McPHEE, Ross Labour DLP": 0.81,
-     "CAMERON, Martin The Nationals": 29.7,
-     "ACREMAN, Natalie Victorian Socialists": 2.17,
-     "MURPHY, Casey One Nation Victoria": 40.37
+     "CLARKE, Brendan Family First": 3.52,
+     "LUND, Tracie Australian Labor Party": 14.33,
+     "HINE, Rochelle The Greens": 9.24,
+     "McPHEE, Ross Labour DLP": 0.83,
+     "CAMERON, Martin The Nationals": 29.58,
+     "ACREMAN, Natalie Victorian Socialists": 2.19,
+     "MURPHY, Casey One Nation Victoria": 40.31
     }
    },
    {
@@ -476,29 +476,29 @@
    {
     "booth": "Other early votes",
     "values": {
-     "CLARKE, Brendan Family First": 29.0,
-     "LUND, Tracie Australian Labor Party": 90.0,
-     "HINE, Rochelle The Greens": 79.0,
-     "McPHEE, Ross Labour DLP": 6.0,
-     "CAMERON, Martin The Nationals": 109.0,
-     "ACREMAN, Natalie Victorian Socialists": 26.0,
-     "MURPHY, Casey One Nation Victoria": 199.0,
-     "Informal votes": 42.0,
-     "Total votes polled": 580.0
+     "CLARKE, Brendan Family First": 50.0,
+     "LUND, Tracie Australian Labor Party": 152.0,
+     "HINE, Rochelle The Greens": 153.0,
+     "McPHEE, Ross Labour DLP": 9.0,
+     "CAMERON, Martin The Nationals": 203.0,
+     "ACREMAN, Natalie Victorian Socialists": 40.0,
+     "MURPHY, Casey One Nation Victoria": 350.0,
+     "Informal votes": 66.0,
+     "Total votes polled": 1023.0
     }
    },
    {
     "booth": "Early votes total",
     "values": {
-     "CLARKE, Brendan Family First": 961.0,
-     "LUND, Tracie Australian Labor Party": 4404.0,
-     "HINE, Rochelle The Greens": 2519.0,
-     "McPHEE, Ross Labour DLP": 226.0,
-     "CAMERON, Martin The Nationals": 9685.0,
-     "ACREMAN, Natalie Victorian Socialists": 588.0,
-     "MURPHY, Casey One Nation Victoria": 12364.0,
-     "Informal votes": 1736.0,
-     "Total votes polled": 32483.0
+     "CLARKE, Brendan Family First": 982.0,
+     "LUND, Tracie Australian Labor Party": 4466.0,
+     "HINE, Rochelle The Greens": 2593.0,
+     "McPHEE, Ross Labour DLP": 229.0,
+     "CAMERON, Martin The Nationals": 9779.0,
+     "ACREMAN, Natalie Victorian Socialists": 602.0,
+     "MURPHY, Casey One Nation Victoria": 12515.0,
+     "Informal votes": 1760.0,
+     "Total votes polled": 32926.0
     }
    },
    {
@@ -536,15 +536,15 @@
    {
     "booth": "Postal votes",
     "values": {
-     "CLARKE, Brendan Family First": 126.0,
-     "LUND, Tracie Australian Labor Party": 544.0,
-     "HINE, Rochelle The Greens": 252.0,
-     "McPHEE, Ross Labour DLP": 35.0,
-     "CAMERON, Martin The Nationals": 1051.0,
-     "ACREMAN, Natalie Victorian Socialists": 72.0,
-     "MURPHY, Casey One Nation Victoria": 1170.0,
-     "Informal votes": 105.0,
-     "Total votes polled": 3355.0
+     "CLARKE, Brendan Family First": 141.0,
+     "LUND, Tracie Australian Labor Party": 597.0,
+     "HINE, Rochelle The Greens": 306.0,
+     "McPHEE, Ross Labour DLP": 46.0,
+     "CAMERON, Martin The Nationals": 1128.0,
+     "ACREMAN, Natalie Victorian Socialists": 80.0,
+     "MURPHY, Casey One Nation Victoria": 1300.0,
+     "Informal votes": 118.0,
+     "Total votes polled": 3716.0
     }
    },
    {
@@ -564,15 +564,15 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "CLARKE, Brendan Family First": 155.0,
-     "LUND, Tracie Australian Labor Party": 616.0,
-     "HINE, Rochelle The Greens": 339.0,
-     "McPHEE, Ross Labour DLP": 46.0,
-     "CAMERON, Martin The Nationals": 1125.0,
-     "ACREMAN, Natalie Victorian Socialists": 97.0,
-     "MURPHY, Casey One Nation Victoria": 1405.0,
-     "Informal votes": 158.0,
-     "Total votes polled": 3941.0
+     "CLARKE, Brendan Family First": 170.0,
+     "LUND, Tracie Australian Labor Party": 669.0,
+     "HINE, Rochelle The Greens": 393.0,
+     "McPHEE, Ross Labour DLP": 57.0,
+     "CAMERON, Martin The Nationals": 1202.0,
+     "ACREMAN, Natalie Victorian Socialists": 105.0,
+     "MURPHY, Casey One Nation Victoria": 1535.0,
+     "Informal votes": 171.0,
+     "Total votes polled": 4302.0
     }
    }
   ]
@@ -589,18 +589,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "CAMERON, Martin The Nationals": 25099.0,
-     "MURPHY, Casey One Nation Victoria": 20472.0,
+     "CAMERON, Martin The Nationals": 25534.0,
+     "MURPHY, Casey One Nation Victoria": 20804.0,
      "Miss-sorts": 1.0,
-     "Informal votes": 2636.0,
-     "Total votes polled": 48208.0
+     "Informal votes": 2673.0,
+     "Total votes polled": 49012.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "CAMERON, Martin The Nationals": 55.08,
-     "MURPHY, Casey One Nation Victoria": 44.92
+     "CAMERON, Martin The Nationals": 55.1,
+     "MURPHY, Casey One Nation Victoria": 44.9
     }
    },
    {
@@ -864,21 +864,21 @@
    {
     "booth": "Other early votes",
     "values": {
-     "CAMERON, Martin The Nationals": 299.0,
-     "MURPHY, Casey One Nation Victoria": 239.0,
+     "CAMERON, Martin The Nationals": 536.0,
+     "MURPHY, Casey One Nation Victoria": 421.0,
      "Miss-sorts": 1.0,
-     "Informal votes": 41.0,
-     "Total votes polled": 580.0
+     "Informal votes": 65.0,
+     "Total votes polled": 1023.0
     }
    },
    {
     "booth": "Early votes total",
     "values": {
-     "CAMERON, Martin The Nationals": 17156.0,
-     "MURPHY, Casey One Nation Victoria": 13591.0,
+     "CAMERON, Martin The Nationals": 17393.0,
+     "MURPHY, Casey One Nation Victoria": 13773.0,
      "Miss-sorts": 1.0,
-     "Informal votes": 1735.0,
-     "Total votes polled": 32483.0
+     "Informal votes": 1759.0,
+     "Total votes polled": 32926.0
     }
    },
    {
@@ -908,11 +908,11 @@
    {
     "booth": "Postal votes",
     "values": {
-     "CAMERON, Martin The Nationals": 1907.0,
-     "MURPHY, Casey One Nation Victoria": 1343.0,
+     "CAMERON, Martin The Nationals": 2105.0,
+     "MURPHY, Casey One Nation Victoria": 1493.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 105.0,
-     "Total votes polled": 3355.0
+     "Informal votes": 118.0,
+     "Total votes polled": 3716.0
     }
    },
    {
@@ -928,11 +928,11 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "CAMERON, Martin The Nationals": 2156.0,
-     "MURPHY, Casey One Nation Victoria": 1627.0,
+     "CAMERON, Martin The Nationals": 2354.0,
+     "MURPHY, Casey One Nation Victoria": 1777.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 158.0,
-     "Total votes polled": 3941.0
+     "Informal votes": 171.0,
+     "Total votes polled": 4302.0
     }
    }
   ]

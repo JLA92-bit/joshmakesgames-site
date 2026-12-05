@@ -3,14 +3,14 @@
  "name": "St Albans",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/st-albans-district-results",
  "status": 200,
- "fetched_at": "2026-12-05T00:52:13+00:00",
+ "fetched_at": "2026-12-05T08:37:15+00:00",
  "title": "St Albans election results 2026 | Victorian Electoral Commission",
- "last_updated": "Saturday, 5 December 2026 11:45:13",
+ "last_updated": "Saturday, 5 December 2026 19:30:12",
  "enrolment": 47825,
- "formal": 32349,
- "informal": 3427,
- "total_votes": 35776,
- "counted_pct": 74.81,
+ "formal": 33939,
+ "informal": 3593,
+ "total_votes": 37532,
+ "counted_pct": 78.48,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,70 +18,70 @@
   {
    "candidate": "WALKER, Luân",
    "party": "The West Party",
-   "votes": 1309,
-   "pct": 4.05
+   "votes": 1352,
+   "pct": 3.98
   },
   {
    "candidate": "HUYNH, Thuc Bao",
    "party": "The Greens",
-   "votes": 3736,
-   "pct": 11.55
+   "votes": 3950,
+   "pct": 11.64
   },
   {
    "candidate": "NGUYEN, Leanna",
    "party": "Victorian Socialists",
-   "votes": 2327,
-   "pct": 7.19
+   "votes": 2434,
+   "pct": 7.17
   },
   {
    "candidate": "SULEYMAN, Natalie",
    "party": "Australian Labor Party",
-   "votes": 9955,
-   "pct": 30.77
+   "votes": 10304,
+   "pct": 30.36
   },
   {
    "candidate": "DUNSTAN, Rob",
    "party": "Liberal",
-   "votes": 8415,
+   "votes": 8828,
    "pct": 26.01
   },
   {
    "candidate": "JANTEN, Kerry",
    "party": "",
-   "votes": 226,
+   "votes": 237,
    "pct": 0.7
   },
   {
    "candidate": "HAKIZIMANA, Alex",
    "party": "Family First",
-   "votes": 578,
-   "pct": 1.79
+   "votes": 623,
+   "pct": 1.84
   },
   {
    "candidate": "COWELL, John",
    "party": "One Nation Victoria",
-   "votes": 5648,
-   "pct": 17.46
+   "votes": 6050,
+   "pct": 17.83
   },
   {
    "candidate": "DAVINDER KAUR",
    "party": "The Republican",
-   "votes": 155,
-   "pct": 0.48
+   "votes": 161,
+   "pct": 0.47
   }
  ],
  "tcp": [
   {
    "candidate": "SULEYMAN, Natalie",
    "party": "Australian Labor Party",
-   "votes": 16970,
-   "pct": 52.46
+   "votes": 17618,
+   "pct": 51.91
   },
   {
    "candidate": "DUNSTAN, Rob",
    "party": "Liberal",
-   "votes": 15377,
-   "pct": 47.54
+   "votes": 16319,
+   "pct": 48.09
   }
  ],
  "links": {
@@ -106,31 +106,31 @@
    {
     "booth": "Total first preference votes",
     "values": {
-     "WALKER, Luân The West Party": 1309.0,
-     "HUYNH, Thuc Bao The Greens": 3736.0,
-     "NGUYEN, Leanna Victorian Socialists": 2327.0,
-     "SULEYMAN, Natalie Australian Labor Party": 9955.0,
-     "DUNSTAN, Rob Liberal": 8415.0,
-     "JANTEN, Kerry": 226.0,
-     "HAKIZIMANA, Alex Family First": 578.0,
-     "COWELL, John One Nation Victoria": 5648.0,
-     "DAVINDER KAUR The Republican": 155.0,
-     "Informal votes": 3427.0,
-     "Total votes polled": 35776.0
+     "WALKER, Luân The West Party": 1352.0,
+     "HUYNH, Thuc Bao The Greens": 3950.0,
+     "NGUYEN, Leanna Victorian Socialists": 2434.0,
+     "SULEYMAN, Natalie Australian Labor Party": 10304.0,
+     "DUNSTAN, Rob Liberal": 8828.0,
+     "JANTEN, Kerry": 237.0,
+     "HAKIZIMANA, Alex Family First": 623.0,
+     "COWELL, John One Nation Victoria": 6050.0,
+     "DAVINDER KAUR The Republican": 161.0,
+     "Informal votes": 3593.0,
+     "Total votes polled": 37532.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "WALKER, Luân The West Party": 4.05,
-     "HUYNH, Thuc Bao The Greens": 11.55,
-     "NGUYEN, Leanna Victorian Socialists": 7.19,
-     "SULEYMAN, Natalie Australian Labor Party": 30.77,
+     "WALKER, Luân The West Party": 3.98,
+     "HUYNH, Thuc Bao The Greens": 11.64,
+     "NGUYEN, Leanna Victorian Socialists": 7.17,
+     "SULEYMAN, Natalie Australian Labor Party": 30.36,
      "DUNSTAN, Rob Liberal": 26.01,
      "JANTEN, Kerry": 0.7,
-     "HAKIZIMANA, Alex Family First": 1.79,
-     "COWELL, John One Nation Victoria": 17.46,
-     "DAVINDER KAUR The Republican": 0.48
+     "HAKIZIMANA, Alex Family First": 1.84,
+     "COWELL, John One Nation Victoria": 17.83,
+     "DAVINDER KAUR The Republican": 0.47
     }
    },
    {
@@ -432,33 +432,33 @@
    {
     "booth": "Other early votes",
     "values": {
-     "WALKER, Luân The West Party": 85.0,
-     "HUYNH, Thuc Bao The Greens": 229.0,
-     "NGUYEN, Leanna Victorian Socialists": 131.0,
-     "SULEYMAN, Natalie Australian Labor Party": 363.0,
-     "DUNSTAN, Rob Liberal": 440.0,
-     "JANTEN, Kerry": 6.0,
-     "HAKIZIMANA, Alex Family First": 23.0,
-     "COWELL, John One Nation Victoria": 257.0,
-     "DAVINDER KAUR The Republican": 14.0,
-     "Informal votes": 172.0,
-     "Total votes polled": 1720.0
+     "WALKER, Luân The West Party": 125.0,
+     "HUYNH, Thuc Bao The Greens": 436.0,
+     "NGUYEN, Leanna Victorian Socialists": 234.0,
+     "SULEYMAN, Natalie Australian Labor Party": 690.0,
+     "DUNSTAN, Rob Liberal": 842.0,
+     "JANTEN, Kerry": 16.0,
+     "HAKIZIMANA, Alex Family First": 68.0,
+     "COWELL, John One Nation Victoria": 651.0,
+     "DAVINDER KAUR The Republican": 20.0,
+     "Informal votes": 338.0,
+     "Total votes polled": 3420.0
     }
    },
    {
     "booth": "Early votes total",
     "values": {
-     "WALKER, Luân The West Party": 902.0,
-     "HUYNH, Thuc Bao The Greens": 2148.0,
-     "NGUYEN, Leanna Victorian Socialists": 1502.0,
-     "SULEYMAN, Natalie Australian Labor Party": 6447.0,
-     "DUNSTAN, Rob Liberal": 5155.0,
-     "JANTEN, Kerry": 120.0,
-     "HAKIZIMANA, Alex Family First": 305.0,
-     "COWELL, John One Nation Victoria": 3009.0,
-     "DAVINDER KAUR The Republican": 93.0,
-     "Informal votes": 2270.0,
-     "Total votes polled": 21951.0
+     "WALKER, Luân The West Party": 942.0,
+     "HUYNH, Thuc Bao The Greens": 2355.0,
+     "NGUYEN, Leanna Victorian Socialists": 1605.0,
+     "SULEYMAN, Natalie Australian Labor Party": 6774.0,
+     "DUNSTAN, Rob Liberal": 5557.0,
+     "JANTEN, Kerry": 130.0,
+     "HAKIZIMANA, Alex Family First": 350.0,
+     "COWELL, John One Nation Victoria": 3403.0,
+     "DAVINDER KAUR The Republican": 99.0,
+     "Informal votes": 2436.0,
+     "Total votes polled": 23651.0
     }
    },
    {
@@ -500,17 +500,17 @@
    {
     "booth": "Postal votes",
     "values": {
-     "WALKER, Luân The West Party": 163.0,
-     "HUYNH, Thuc Bao The Greens": 617.0,
-     "NGUYEN, Leanna Victorian Socialists": 260.0,
-     "SULEYMAN, Natalie Australian Labor Party": 1517.0,
-     "DUNSTAN, Rob Liberal": 1606.0,
-     "JANTEN, Kerry": 51.0,
+     "WALKER, Luân The West Party": 166.0,
+     "HUYNH, Thuc Bao The Greens": 624.0,
+     "NGUYEN, Leanna Victorian Socialists": 264.0,
+     "SULEYMAN, Natalie Australian Labor Party": 1539.0,
+     "DUNSTAN, Rob Liberal": 1617.0,
+     "JANTEN, Kerry": 52.0,
      "HAKIZIMANA, Alex Family First": 124.0,
-     "COWELL, John One Nation Victoria": 1180.0,
+     "COWELL, John One Nation Victoria": 1188.0,
      "DAVINDER KAUR The Republican": 28.0,
      "Informal votes": 228.0,
-     "Total votes polled": 5774.0
+     "Total votes polled": 5830.0
     }
    },
    {
@@ -532,17 +532,17 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "WALKER, Luân The West Party": 184.0,
-     "HUYNH, Thuc Bao The Greens": 732.0,
-     "NGUYEN, Leanna Victorian Socialists": 292.0,
-     "SULEYMAN, Natalie Australian Labor Party": 1638.0,
-     "DUNSTAN, Rob Liberal": 1737.0,
-     "JANTEN, Kerry": 58.0,
+     "WALKER, Luân The West Party": 187.0,
+     "HUYNH, Thuc Bao The Greens": 739.0,
+     "NGUYEN, Leanna Victorian Socialists": 296.0,
+     "SULEYMAN, Natalie Australian Labor Party": 1660.0,
+     "DUNSTAN, Rob Liberal": 1748.0,
+     "JANTEN, Kerry": 59.0,
      "HAKIZIMANA, Alex Family First": 140.0,
-     "COWELL, John One Nation Victoria": 1337.0,
+     "COWELL, John One Nation Victoria": 1345.0,
      "DAVINDER KAUR The Republican": 32.0,
      "Informal votes": 324.0,
-     "Total votes polled": 6474.0
+     "Total votes polled": 6530.0
     }
    }
   ]
@@ -559,18 +559,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "SULEYMAN, Natalie Australian Labor Party": 16970.0,
-     "DUNSTAN, Rob Liberal": 15377.0,
+     "SULEYMAN, Natalie Australian Labor Party": 17618.0,
+     "DUNSTAN, Rob Liberal": 16319.0,
      "Miss-sorts": 2.0,
-     "Informal votes": 3427.0,
-     "Total votes polled": 35776.0
+     "Informal votes": 3593.0,
+     "Total votes polled": 37532.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "SULEYMAN, Natalie Australian Labor Party": 52.46,
-     "DUNSTAN, Rob Liberal": 47.54
+     "SULEYMAN, Natalie Australian Labor Party": 51.91,
+     "DUNSTAN, Rob Liberal": 48.09
     }
    },
    {
@@ -764,21 +764,21 @@
    {
     "booth": "Other early votes",
     "values": {
-     "SULEYMAN, Natalie Australian Labor Party": 755.0,
-     "DUNSTAN, Rob Liberal": 793.0,
+     "SULEYMAN, Natalie Australian Labor Party": 1370.0,
+     "DUNSTAN, Rob Liberal": 1712.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 172.0,
-     "Total votes polled": 1720.0
+     "Informal votes": 338.0,
+     "Total votes polled": 3420.0
     }
    },
    {
     "booth": "Early votes total",
     "values": {
-     "SULEYMAN, Natalie Australian Labor Party": 10555.0,
-     "DUNSTAN, Rob Liberal": 9124.0,
+     "SULEYMAN, Natalie Australian Labor Party": 11170.0,
+     "DUNSTAN, Rob Liberal": 10043.0,
      "Miss-sorts": 2.0,
-     "Informal votes": 2270.0,
-     "Total votes polled": 21951.0
+     "Informal votes": 2436.0,
+     "Total votes polled": 23651.0
     }
    },
    {
@@ -808,11 +808,11 @@
    {
     "booth": "Postal votes",
     "values": {
-     "SULEYMAN, Natalie Australian Labor Party": 2729.0,
-     "DUNSTAN, Rob Liberal": 2817.0,
+     "SULEYMAN, Natalie Australian Labor Party": 2762.0,
+     "DUNSTAN, Rob Liberal": 2840.0,
      "Miss-sorts": 0.0,
      "Informal votes": 228.0,
-     "Total votes polled": 5774.0
+     "Total votes polled": 5830.0
     }
    },
    {
@@ -828,11 +828,11 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "SULEYMAN, Natalie Australian Labor Party": 3021.0,
-     "DUNSTAN, Rob Liberal": 3129.0,
+     "SULEYMAN, Natalie Australian Labor Party": 3054.0,
+     "DUNSTAN, Rob Liberal": 3152.0,
      "Miss-sorts": 0.0,
      "Informal votes": 324.0,
-     "Total votes polled": 6474.0
+     "Total votes polled": 6530.0
     }
    }
   ]
