@@ -3,14 +3,14 @@
  "name": "Euroa",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/euroa-district-results",
  "status": 200,
- "fetched_at": "2026-12-04T18:03:47+00:00",
+ "fetched_at": "2026-12-05T17:29:41+00:00",
  "title": "Euroa election results 2026 | Victorian Electoral Commission",
- "last_updated": "Friday, 4 December 2026 21:00:05",
+ "last_updated": "Saturday, 5 December 2026 21:00:05",
  "enrolment": 53147,
- "formal": 42957,
- "informal": 2025,
- "total_votes": 44982,
- "counted_pct": 84.64,
+ "formal": 44959,
+ "informal": 2128,
+ "total_votes": 47087,
+ "counted_pct": 88.6,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,58 +18,58 @@
   {
    "candidate": "CLEELAND, Annabelle",
    "party": "The Nationals",
-   "votes": 18965,
-   "pct": 44.15
+   "votes": 19714,
+   "pct": 43.85
   },
   {
    "candidate": "TAOUK, Moussa",
    "party": "Family First",
-   "votes": 697,
-   "pct": 1.62
+   "votes": 742,
+   "pct": 1.65
   },
   {
    "candidate": "REGAN, Alysia",
    "party": "The Greens",
-   "votes": 3073,
-   "pct": 7.15
+   "votes": 3269,
+   "pct": 7.27
   },
   {
    "candidate": "KELLY, Karina",
    "party": "Animal Justice Party",
-   "votes": 928,
-   "pct": 2.16
+   "votes": 989,
+   "pct": 2.2
   },
   {
    "candidate": "KELLY, Julian",
    "party": "Australian Labor Party",
-   "votes": 4102,
-   "pct": 9.55
+   "votes": 4330,
+   "pct": 9.63
   },
   {
    "candidate": "CAMPBELL, Steve",
    "party": "One Nation Victoria",
-   "votes": 14384,
-   "pct": 33.48
+   "votes": 15050,
+   "pct": 33.47
   },
   {
    "candidate": "LYLE, Zoe",
    "party": "Victorian Socialists",
-   "votes": 808,
-   "pct": 1.88
+   "votes": 865,
+   "pct": 1.92
   }
  ],
  "tcp": [
   {
    "candidate": "CLEELAND, Annabelle",
    "party": "The Nationals",
-   "votes": 27084,
-   "pct": 63.05
+   "votes": 27849,
+   "pct": 62.98
   },
   {
    "candidate": "CAMPBELL, Steve",
    "party": "One Nation Victoria",
-   "votes": 15873,
-   "pct": 36.95
+   "votes": 16368,
+   "pct": 37.02
   }
  ],
  "links": {

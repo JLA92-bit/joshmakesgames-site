@@ -3,14 +3,14 @@
  "name": "Monbulk",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/monbulk-district-results",
  "status": 200,
- "fetched_at": "2026-12-04T18:03:56+00:00",
+ "fetched_at": "2026-12-05T17:29:50+00:00",
  "title": "Monbulk election results 2026 | Victorian Electoral Commission",
- "last_updated": "Friday, 4 December 2026 21:00:09",
+ "last_updated": "Saturday, 5 December 2026 21:00:09",
  "enrolment": 50003,
- "formal": 41533,
- "informal": 1654,
- "total_votes": 43187,
- "counted_pct": 86.37,
+ "formal": 43555,
+ "informal": 1739,
+ "total_votes": 45294,
+ "counted_pct": 90.58,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,58 +18,58 @@
   {
    "candidate": "FITZMAURICE, Clare",
    "party": "Liberal",
-   "votes": 12219,
-   "pct": 29.42
+   "votes": 12851,
+   "pct": 29.51
   },
   {
    "candidate": "MANNERS, Craig",
    "party": "Family First",
-   "votes": 838,
-   "pct": 2.02
+   "votes": 876,
+   "pct": 2.01
   },
   {
    "candidate": "DE MARTINO, Daniela",
    "party": "Australian Labor Party",
-   "votes": 8440,
-   "pct": 20.32
+   "votes": 8813,
+   "pct": 20.23
   },
   {
    "candidate": "DOWELL, Adrian",
    "party": "One Nation Victoria",
-   "votes": 9041,
-   "pct": 21.77
+   "votes": 9495,
+   "pct": 21.8
   },
   {
    "candidate": "BLAIR, Merran",
    "party": "The Greens",
-   "votes": 7950,
-   "pct": 19.14
+   "votes": 8312,
+   "pct": 19.08
   },
   {
    "candidate": "WORMALD, Alyssa",
    "party": "Animal Justice Party",
-   "votes": 1184,
-   "pct": 2.85
+   "votes": 1252,
+   "pct": 2.87
   },
   {
    "candidate": "BRIGGS, Noah",
    "party": "Victorian Socialists",
-   "votes": 1861,
-   "pct": 4.48
+   "votes": 1956,
+   "pct": 4.49
   }
  ],
  "tcp": [
   {
    "candidate": "FITZMAURICE, Clare",
    "party": "Liberal",
-   "votes": 22914,
-   "pct": 55.18
+   "votes": 23850,
+   "pct": 55.35
   },
   {
    "candidate": "DE MARTINO, Daniela",
    "party": "Australian Labor Party",
-   "votes": 18612,
-   "pct": 44.82
+   "votes": 19241,
+   "pct": 44.65
   }
  ],
  "links": {

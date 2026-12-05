@@ -3,14 +3,14 @@
  "name": "South West Coast",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/south-west-coast-district-results",
  "status": 200,
- "fetched_at": "2026-12-04T18:04:08+00:00",
+ "fetched_at": "2026-12-05T17:30:03+00:00",
  "title": "South-West Coast election results 2026 | Victorian Electoral Commission",
- "last_updated": "Friday, 4 December 2026 21:00:13",
+ "last_updated": "Saturday, 5 December 2026 21:00:13",
  "enrolment": 54428,
- "formal": 46522,
- "informal": 1511,
- "total_votes": 48033,
- "counted_pct": 88.25,
+ "formal": 48061,
+ "informal": 1544,
+ "total_votes": 49605,
+ "counted_pct": 91.14,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,52 +18,52 @@
   {
    "candidate": "BUCHAN, Tamhas",
    "party": "Family First",
-   "votes": 1222,
-   "pct": 2.63
+   "votes": 1256,
+   "pct": 2.61
   },
   {
    "candidate": "HUGHES, Richard",
    "party": "One Nation Victoria",
-   "votes": 12941,
-   "pct": 27.82
+   "votes": 13380,
+   "pct": 27.84
   },
   {
    "candidate": "GOVANSTONE, Andrew",
    "party": "Australian Labor Party",
-   "votes": 5554,
-   "pct": 11.94
+   "votes": 5752,
+   "pct": 11.97
   },
   {
    "candidate": "WATTS, Silver Rose",
    "party": "The Greens",
-   "votes": 5245,
-   "pct": 11.27
+   "votes": 5520,
+   "pct": 11.49
   },
   {
    "candidate": "BRITNELL, Roma",
    "party": "Liberal",
-   "votes": 20472,
-   "pct": 44.0
+   "votes": 21012,
+   "pct": 43.72
   },
   {
    "candidate": "SHEPPARD, Hera",
    "party": "Victorian Socialists",
-   "votes": 1088,
-   "pct": 2.34
+   "votes": 1141,
+   "pct": 2.37
   }
  ],
  "tcp": [
   {
    "candidate": "HUGHES, Richard",
    "party": "One Nation Victoria",
-   "votes": 15626,
-   "pct": 33.59
+   "votes": 15800,
+   "pct": 33.56
   },
   {
    "candidate": "BRITNELL, Roma",
    "party": "Liberal",
-   "votes": 30896,
-   "pct": 66.41
+   "votes": 31285,
+   "pct": 66.44
   }
  ],
  "links": {

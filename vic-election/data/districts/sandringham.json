@@ -3,14 +3,14 @@
  "name": "Sandringham",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/sandringham-district-results",
  "status": 200,
- "fetched_at": "2026-12-04T18:04:05+00:00",
+ "fetched_at": "2026-12-05T17:30:02+00:00",
  "title": "Sandringham election results 2026 | Victorian Electoral Commission",
- "last_updated": "Friday, 4 December 2026 21:00:13",
+ "last_updated": "Saturday, 5 December 2026 21:00:13",
  "enrolment": 49842,
- "formal": 43365,
- "informal": 713,
- "total_votes": 44078,
- "counted_pct": 88.44,
+ "formal": 44646,
+ "informal": 732,
+ "total_votes": 45378,
+ "counted_pct": 91.04,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,46 +18,46 @@
   {
    "candidate": "STEVENSON, Lauren",
    "party": "Victorian Socialists",
-   "votes": 1540,
-   "pct": 3.55
+   "votes": 1605,
+   "pct": 3.59
   },
   {
    "candidate": "FOTAKIS, Timon",
    "party": "The Greens",
-   "votes": 7292,
-   "pct": 16.82
+   "votes": 7539,
+   "pct": 16.89
   },
   {
    "candidate": "ROWSWELL, Brad",
    "party": "Liberal",
-   "votes": 23903,
-   "pct": 55.12
+   "votes": 24519,
+   "pct": 54.92
   },
   {
    "candidate": "SAGRIS-DESMOND, Anastasia",
    "party": "Australian Labor Party",
-   "votes": 6197,
-   "pct": 14.29
+   "votes": 6398,
+   "pct": 14.33
   },
   {
    "candidate": "BLIGHT, Anthony",
    "party": "One Nation Victoria",
-   "votes": 4433,
-   "pct": 10.22
+   "votes": 4585,
+   "pct": 10.27
   }
  ],
  "tcp": [
   {
    "candidate": "ROWSWELL, Brad",
    "party": "Liberal",
-   "votes": 30020,
-   "pct": 69.23
+   "votes": 30837,
+   "pct": 69.07
   },
   {
    "candidate": "SAGRIS-DESMOND, Anastasia",
    "party": "Australian Labor Party",
-   "votes": 13345,
-   "pct": 30.77
+   "votes": 13809,
+   "pct": 30.93
   }
  ],
  "links": {

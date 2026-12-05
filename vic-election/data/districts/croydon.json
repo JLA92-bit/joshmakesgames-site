@@ -3,14 +3,14 @@
  "name": "Croydon",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/croydon-district-results",
  "status": 200,
- "fetched_at": "2026-12-04T18:03:44+00:00",
+ "fetched_at": "2026-12-05T17:29:38+00:00",
  "title": "Croydon election results 2026 | Victorian Electoral Commission",
- "last_updated": "Friday, 4 December 2026 21:00:05",
+ "last_updated": "Saturday, 5 December 2026 21:00:04",
  "enrolment": 55612,
- "formal": 45350,
- "informal": 2434,
- "total_votes": 47784,
- "counted_pct": 85.92,
+ "formal": 46105,
+ "informal": 2472,
+ "total_votes": 48577,
+ "counted_pct": 87.35,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,64 +18,64 @@
   {
    "candidate": "FARR, Richard",
    "party": "Australian Labor Party",
-   "votes": 7200,
-   "pct": 15.88
+   "votes": 7304,
+   "pct": 15.84
   },
   {
    "candidate": "VANDERWOLF, David",
    "party": "",
-   "votes": 1940,
-   "pct": 4.28
+   "votes": 1968,
+   "pct": 4.27
   },
   {
    "candidate": "SCHWAB, Nathan",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 410,
-   "pct": 0.9
+   "votes": 418,
+   "pct": 0.91
   },
   {
    "candidate": "THOMAS, Nofoao",
    "party": "Family First",
-   "votes": 1111,
-   "pct": 2.45
+   "votes": 1139,
+   "pct": 2.47
   },
   {
    "candidate": "WOOLDRIDGE, Toby",
    "party": "Liberal",
-   "votes": 18245,
-   "pct": 40.23
+   "votes": 18522,
+   "pct": 40.17
   },
   {
    "candidate": "GRIMSHAW, Beth",
    "party": "Victorian Socialists",
-   "votes": 1333,
-   "pct": 2.94
+   "votes": 1362,
+   "pct": 2.95
   },
   {
    "candidate": "BRINDLEY, Glenn",
    "party": "One Nation Victoria",
-   "votes": 8292,
-   "pct": 18.28
+   "votes": 8431,
+   "pct": 18.29
   },
   {
    "candidate": "FERNANDO, Lini",
    "party": "The Greens",
-   "votes": 6819,
-   "pct": 15.04
+   "votes": 6961,
+   "pct": 15.1
   }
  ],
  "tcp": [
   {
    "candidate": "FARR, Richard",
    "party": "Australian Labor Party",
-   "votes": 16333,
-   "pct": 36.02
+   "votes": 16611,
+   "pct": 36.03
   },
   {
    "candidate": "WOOLDRIDGE, Toby",
    "party": "Liberal",
-   "votes": 29017,
-   "pct": 63.98
+   "votes": 29494,
+   "pct": 63.97
   }
  ],
  "links": {
