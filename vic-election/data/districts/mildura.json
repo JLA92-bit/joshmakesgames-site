@@ -3,14 +3,14 @@
  "name": "Mildura",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/mildura-district-results",
  "status": 200,
- "fetched_at": "2026-12-05T23:25:42+00:00",
+ "fetched_at": "2026-12-06T21:21:51+00:00",
  "title": "Mildura election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 6 December 2026 10:15:09",
+ "last_updated": "Sunday, 6 December 2026 21:00:09",
  "enrolment": 48557,
- "formal": 39250,
- "informal": 2317,
- "total_votes": 41567,
- "counted_pct": 85.6,
+ "formal": 39574,
+ "informal": 2340,
+ "total_votes": 41914,
+ "counted_pct": 86.32,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,58 +18,58 @@
   {
    "candidate": "NTAHOMVUKIYE, Joselyne",
    "party": "Family First",
-   "votes": 773,
-   "pct": 1.97
+   "votes": 786,
+   "pct": 1.99
   },
   {
    "candidate": "COOPER, Guy",
    "party": "One Nation Victoria",
-   "votes": 15279,
-   "pct": 38.93
+   "votes": 15404,
+   "pct": 38.92
   },
   {
    "candidate": "NAYEF, Renee",
    "party": "Victorian Socialists",
-   "votes": 390,
-   "pct": 0.99
+   "votes": 394,
+   "pct": 1.0
   },
   {
    "candidate": "BENHAM, Jade",
    "party": "The Nationals",
-   "votes": 16989,
-   "pct": 43.28
+   "votes": 17104,
+   "pct": 43.22
   },
   {
    "candidate": "FRIES, Vanessa",
    "party": "Animal Justice Party",
-   "votes": 508,
+   "votes": 512,
    "pct": 1.29
   },
   {
    "candidate": "ZIGOURAS, Stella",
    "party": "Australian Labor Party",
-   "votes": 2441,
-   "pct": 6.22
+   "votes": 2470,
+   "pct": 6.24
   },
   {
    "candidate": "CLEMENTS, Katie",
    "party": "The Greens",
-   "votes": 2870,
-   "pct": 7.31
+   "votes": 2904,
+   "pct": 7.34
   }
  ],
  "tcp": [
   {
    "candidate": "COOPER, Guy",
    "party": "One Nation Victoria",
-   "votes": 16827,
-   "pct": 43.38
+   "votes": 16974,
+   "pct": 43.4
   },
   {
    "candidate": "BENHAM, Jade",
    "party": "The Nationals",
-   "votes": 21961,
-   "pct": 56.62
+   "votes": 22138,
+   "pct": 56.6
   }
  ],
  "links": {

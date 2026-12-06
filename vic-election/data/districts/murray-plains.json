@@ -3,14 +3,14 @@
  "name": "Murray Plains",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/murray-plains-district-results",
  "status": 200,
- "fetched_at": "2026-12-05T23:25:45+00:00",
+ "fetched_at": "2026-12-06T21:21:54+00:00",
  "title": "Murray Plains election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 6 December 2026 10:15:09",
+ "last_updated": "Sunday, 6 December 2026 21:00:09",
  "enrolment": 48371,
- "formal": 40718,
- "informal": 2077,
- "total_votes": 42795,
- "counted_pct": 88.47,
+ "formal": 41102,
+ "informal": 2101,
+ "total_votes": 43203,
+ "counted_pct": 89.32,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,57 +18,57 @@
   {
    "candidate": "COLLARD, Peita",
    "party": "Animal Justice Party",
-   "votes": 920,
-   "pct": 2.26
+   "votes": 932,
+   "pct": 2.27
   },
   {
    "candidate": "HOSKING, Brett",
    "party": "The Nationals",
-   "votes": 15736,
-   "pct": 38.65
+   "votes": 15847,
+   "pct": 38.56
   },
   {
    "candidate": "MCDONALD, Ewan",
    "party": "Family First",
-   "votes": 858,
+   "votes": 868,
    "pct": 2.11
   },
   {
    "candidate": "SMITH, Garner",
    "party": "One Nation Victoria",
-   "votes": 17988,
+   "votes": 18157,
    "pct": 44.18
   },
   {
    "candidate": "GRUNDY, Christine",
    "party": "Australian Labor Party",
-   "votes": 2540,
-   "pct": 6.24
+   "votes": 2569,
+   "pct": 6.25
   },
   {
    "candidate": "SANIF, Asyiqin",
    "party": "Victorian Socialists",
-   "votes": 391,
+   "votes": 396,
    "pct": 0.96
   },
   {
    "candidate": "COOK, Zoe",
    "party": "The Greens",
-   "votes": 2285,
-   "pct": 5.61
+   "votes": 2333,
+   "pct": 5.68
   }
  ],
  "tcp": [
   {
    "candidate": "HOSKING, Brett",
    "party": "The Nationals",
-   "votes": 21219,
+   "votes": 21267,
    "pct": 52.15
   },
   {
    "candidate": "SMITH, Garner",
    "party": "One Nation Victoria",
-   "votes": 19469,
+   "votes": 19516,
    "pct": 47.85
   }
  ],

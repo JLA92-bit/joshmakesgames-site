@@ -3,14 +3,14 @@
  "name": "Tarneit",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/tarneit-district-results",
  "status": 200,
- "fetched_at": "2026-12-05T23:25:56+00:00",
+ "fetched_at": "2026-12-06T21:22:03+00:00",
  "title": "Tarneit election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 6 December 2026 10:15:13",
+ "last_updated": "Sunday, 6 December 2026 21:00:14",
  "enrolment": 60755,
- "formal": 47764,
- "informal": 4936,
- "total_votes": 52700,
- "counted_pct": 86.74,
+ "formal": 48304,
+ "informal": 5037,
+ "total_votes": 53341,
+ "counted_pct": 87.8,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,73 +18,73 @@
   {
    "candidate": "MOINUDDIN, Aijaz",
    "party": "",
-   "votes": 631,
-   "pct": 1.32
+   "votes": 642,
+   "pct": 1.33
   },
   {
    "candidate": "WIGHT, Dylan",
    "party": "Australian Labor Party",
-   "votes": 10402,
-   "pct": 21.78
+   "votes": 10536,
+   "pct": 21.81
   },
   {
    "candidate": "ISLAM, SM Zaberul",
    "party": "",
-   "votes": 250,
-   "pct": 0.52
+   "votes": 258,
+   "pct": 0.53
   },
   {
    "candidate": "ELSBURY, Andrew",
    "party": "The West Party",
-   "votes": 1909,
-   "pct": 4.0
+   "votes": 1918,
+   "pct": 3.97
   },
   {
    "candidate": "VAN KEULEN, Leah",
    "party": "Victorian Socialists",
-   "votes": 1998,
-   "pct": 4.18
+   "votes": 2022,
+   "pct": 4.19
   },
   {
    "candidate": "NIYONGABIRE, Horizana",
    "party": "Family First",
-   "votes": 945,
-   "pct": 1.98
+   "votes": 963,
+   "pct": 1.99
   },
   {
    "candidate": "AHMED, Rahima Ibrahim",
    "party": "",
-   "votes": 264,
-   "pct": 0.55
+   "votes": 275,
+   "pct": 0.57
   },
   {
    "candidate": "RAHN, Maurita",
    "party": "Animal Justice Party",
-   "votes": 451,
-   "pct": 0.94
+   "votes": 457,
+   "pct": 0.95
   },
   {
    "candidate": "VILLAGONZALO, Walter",
    "party": "One Nation Victoria",
-   "votes": 9444,
-   "pct": 19.77
+   "votes": 9538,
+   "pct": 19.75
   },
   {
    "candidate": "RIFAI, A. Raheem",
    "party": "The Greens",
-   "votes": 7447,
+   "votes": 7533,
    "pct": 15.59
   },
   {
    "candidate": "UPPARLAPALLE, Venkat Ram",
    "party": "Liberal",
-   "votes": 13687,
-   "pct": 28.66
+   "votes": 13822,
+   "pct": 28.61
   },
   {
    "candidate": "SUDHAGANI, Sindhu",
    "party": "The Republican",
-   "votes": 336,
+   "votes": 340,
    "pct": 0.7
   }
  ],
@@ -92,14 +92,14 @@
   {
    "candidate": "WIGHT, Dylan",
    "party": "Australian Labor Party",
-   "votes": 21519,
-   "pct": 45.05
+   "votes": 21806,
+   "pct": 45.14
   },
   {
    "candidate": "UPPARLAPALLE, Venkat Ram",
    "party": "Liberal",
-   "votes": 26245,
-   "pct": 54.95
+   "votes": 26498,
+   "pct": 54.86
   }
  ],
  "links": {
@@ -127,36 +127,36 @@
    {
     "booth": "Total first preference votes",
     "values": {
-     "MOINUDDIN, Aijaz": 631.0,
-     "WIGHT, Dylan Australian Labor Party": 10402.0,
-     "ISLAM, SM Zaberul": 250.0,
-     "ELSBURY, Andrew The West Party": 1909.0,
-     "VAN KEULEN, Leah Victorian Socialists": 1998.0,
-     "NIYONGABIRE, Horizana Family First": 945.0,
-     "AHMED, Rahima Ibrahim": 264.0,
-     "RAHN, Maurita Animal Justice Party": 451.0,
-     "VILLAGONZALO, Walter One Nation Victoria": 9444.0,
-     "RIFAI, A. Raheem The Greens": 7447.0,
-     "UPPARLAPALLE, Venkat Ram Liberal": 13687.0,
-     "SUDHAGANI, Sindhu The Republican": 336.0,
-     "Informal votes": 4936.0,
-     "Total votes polled": 52700.0
+     "MOINUDDIN, Aijaz": 642.0,
+     "WIGHT, Dylan Australian Labor Party": 10536.0,
+     "ISLAM, SM Zaberul": 258.0,
+     "ELSBURY, Andrew The West Party": 1918.0,
+     "VAN KEULEN, Leah Victorian Socialists": 2022.0,
+     "NIYONGABIRE, Horizana Family First": 963.0,
+     "AHMED, Rahima Ibrahim": 275.0,
+     "RAHN, Maurita Animal Justice Party": 457.0,
+     "VILLAGONZALO, Walter One Nation Victoria": 9538.0,
+     "RIFAI, A. Raheem The Greens": 7533.0,
+     "UPPARLAPALLE, Venkat Ram Liberal": 13822.0,
+     "SUDHAGANI, Sindhu The Republican": 340.0,
+     "Informal votes": 5037.0,
+     "Total votes polled": 53341.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "MOINUDDIN, Aijaz": 1.32,
-     "WIGHT, Dylan Australian Labor Party": 21.78,
-     "ISLAM, SM Zaberul": 0.52,
-     "ELSBURY, Andrew The West Party": 4.0,
-     "VAN KEULEN, Leah Victorian Socialists": 4.18,
-     "NIYONGABIRE, Horizana Family First": 1.98,
-     "AHMED, Rahima Ibrahim": 0.55,
-     "RAHN, Maurita Animal Justice Party": 0.94,
-     "VILLAGONZALO, Walter One Nation Victoria": 19.77,
+     "MOINUDDIN, Aijaz": 1.33,
+     "WIGHT, Dylan Australian Labor Party": 21.81,
+     "ISLAM, SM Zaberul": 0.53,
+     "ELSBURY, Andrew The West Party": 3.97,
+     "VAN KEULEN, Leah Victorian Socialists": 4.19,
+     "NIYONGABIRE, Horizana Family First": 1.99,
+     "AHMED, Rahima Ibrahim": 0.57,
+     "RAHN, Maurita Animal Justice Party": 0.95,
+     "VILLAGONZALO, Walter One Nation Victoria": 19.75,
      "RIFAI, A. Raheem The Greens": 15.59,
-     "UPPARLAPALLE, Venkat Ram Liberal": 28.66,
+     "UPPARLAPALLE, Venkat Ram Liberal": 28.61,
      "SUDHAGANI, Sindhu The Republican": 0.7
     }
    },
@@ -631,20 +631,20 @@
    {
     "booth": "Absent votes",
     "values": {
-     "MOINUDDIN, Aijaz": 16.0,
-     "WIGHT, Dylan Australian Labor Party": 97.0,
-     "ISLAM, SM Zaberul": 5.0,
-     "ELSBURY, Andrew The West Party": 11.0,
-     "VAN KEULEN, Leah Victorian Socialists": 17.0,
-     "NIYONGABIRE, Horizana Family First": 11.0,
-     "AHMED, Rahima Ibrahim": 5.0,
-     "RAHN, Maurita Animal Justice Party": 2.0,
-     "VILLAGONZALO, Walter One Nation Victoria": 76.0,
-     "RIFAI, A. Raheem The Greens": 68.0,
-     "UPPARLAPALLE, Venkat Ram Liberal": 61.0,
-     "SUDHAGANI, Sindhu The Republican": 6.0,
-     "Informal votes": 57.0,
-     "Total votes polled": 432.0
+     "MOINUDDIN, Aijaz": 26.0,
+     "WIGHT, Dylan Australian Labor Party": 211.0,
+     "ISLAM, SM Zaberul": 13.0,
+     "ELSBURY, Andrew The West Party": 20.0,
+     "VAN KEULEN, Leah Victorian Socialists": 40.0,
+     "NIYONGABIRE, Horizana Family First": 26.0,
+     "AHMED, Rahima Ibrahim": 15.0,
+     "RAHN, Maurita Animal Justice Party": 8.0,
+     "VILLAGONZALO, Walter One Nation Victoria": 163.0,
+     "RIFAI, A. Raheem The Greens": 148.0,
+     "UPPARLAPALLE, Venkat Ram Liberal": 165.0,
+     "SUDHAGANI, Sindhu The Republican": 10.0,
+     "Informal votes": 156.0,
+     "Total votes polled": 1001.0
     }
    },
    {
@@ -669,20 +669,20 @@
    {
     "booth": "Postal votes",
     "values": {
-     "MOINUDDIN, Aijaz": 50.0,
-     "WIGHT, Dylan Australian Labor Party": 1341.0,
+     "MOINUDDIN, Aijaz": 51.0,
+     "WIGHT, Dylan Australian Labor Party": 1361.0,
      "ISLAM, SM Zaberul": 22.0,
      "ELSBURY, Andrew The West Party": 324.0,
-     "VAN KEULEN, Leah Victorian Socialists": 177.0,
-     "NIYONGABIRE, Horizana Family First": 138.0,
-     "AHMED, Rahima Ibrahim": 46.0,
+     "VAN KEULEN, Leah Victorian Socialists": 178.0,
+     "NIYONGABIRE, Horizana Family First": 141.0,
+     "AHMED, Rahima Ibrahim": 47.0,
      "RAHN, Maurita Animal Justice Party": 106.0,
-     "VILLAGONZALO, Walter One Nation Victoria": 1586.0,
-     "RIFAI, A. Raheem The Greens": 842.0,
-     "UPPARLAPALLE, Venkat Ram Liberal": 1640.0,
+     "VILLAGONZALO, Walter One Nation Victoria": 1593.0,
+     "RIFAI, A. Raheem The Greens": 848.0,
+     "UPPARLAPALLE, Venkat Ram Liberal": 1671.0,
      "SUDHAGANI, Sindhu The Republican": 33.0,
-     "Informal votes": 291.0,
-     "Total votes polled": 6596.0
+     "Informal votes": 293.0,
+     "Total votes polled": 6668.0
     }
    },
    {
@@ -707,20 +707,20 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "MOINUDDIN, Aijaz": 66.0,
-     "WIGHT, Dylan Australian Labor Party": 1438.0,
-     "ISLAM, SM Zaberul": 27.0,
-     "ELSBURY, Andrew The West Party": 335.0,
-     "VAN KEULEN, Leah Victorian Socialists": 194.0,
-     "NIYONGABIRE, Horizana Family First": 149.0,
-     "AHMED, Rahima Ibrahim": 51.0,
-     "RAHN, Maurita Animal Justice Party": 108.0,
-     "VILLAGONZALO, Walter One Nation Victoria": 1662.0,
-     "RIFAI, A. Raheem The Greens": 910.0,
-     "UPPARLAPALLE, Venkat Ram Liberal": 1701.0,
-     "SUDHAGANI, Sindhu The Republican": 39.0,
-     "Informal votes": 348.0,
-     "Total votes polled": 7028.0
+     "MOINUDDIN, Aijaz": 77.0,
+     "WIGHT, Dylan Australian Labor Party": 1572.0,
+     "ISLAM, SM Zaberul": 35.0,
+     "ELSBURY, Andrew The West Party": 344.0,
+     "VAN KEULEN, Leah Victorian Socialists": 218.0,
+     "NIYONGABIRE, Horizana Family First": 167.0,
+     "AHMED, Rahima Ibrahim": 62.0,
+     "RAHN, Maurita Animal Justice Party": 114.0,
+     "VILLAGONZALO, Walter One Nation Victoria": 1756.0,
+     "RIFAI, A. Raheem The Greens": 996.0,
+     "UPPARLAPALLE, Venkat Ram Liberal": 1836.0,
+     "SUDHAGANI, Sindhu The Republican": 43.0,
+     "Informal votes": 449.0,
+     "Total votes polled": 7669.0
     }
    }
   ]
@@ -737,18 +737,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "WIGHT, Dylan Australian Labor Party": 21519.0,
-     "UPPARLAPALLE, Venkat Ram Liberal": 26245.0,
+     "WIGHT, Dylan Australian Labor Party": 21806.0,
+     "UPPARLAPALLE, Venkat Ram Liberal": 26498.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 4936.0,
-     "Total votes polled": 52700.0
+     "Informal votes": 5037.0,
+     "Total votes polled": 53341.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "WIGHT, Dylan Australian Labor Party": 45.05,
-     "UPPARLAPALLE, Venkat Ram Liberal": 54.95
+     "WIGHT, Dylan Australian Labor Party": 45.14,
+     "UPPARLAPALLE, Venkat Ram Liberal": 54.86
     }
    },
    {
@@ -1006,11 +1006,11 @@
    {
     "booth": "Absent votes",
     "values": {
-     "WIGHT, Dylan Australian Labor Party": 207.0,
-     "UPPARLAPALLE, Venkat Ram Liberal": 168.0,
+     "WIGHT, Dylan Australian Labor Party": 465.0,
+     "UPPARLAPALLE, Venkat Ram Liberal": 380.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 57.0,
-     "Total votes polled": 432.0
+     "Informal votes": 156.0,
+     "Total votes polled": 1001.0
     }
    },
    {
@@ -1026,11 +1026,11 @@
    {
     "booth": "Postal votes",
     "values": {
-     "WIGHT, Dylan Australian Labor Party": 2736.0,
-     "UPPARLAPALLE, Venkat Ram Liberal": 3569.0,
+     "WIGHT, Dylan Australian Labor Party": 2765.0,
+     "UPPARLAPALLE, Venkat Ram Liberal": 3610.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 291.0,
-     "Total votes polled": 6596.0
+     "Informal votes": 293.0,
+     "Total votes polled": 6668.0
     }
    },
    {
@@ -1046,11 +1046,11 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "WIGHT, Dylan Australian Labor Party": 2943.0,
-     "UPPARLAPALLE, Venkat Ram Liberal": 3737.0,
+     "WIGHT, Dylan Australian Labor Party": 3230.0,
+     "UPPARLAPALLE, Venkat Ram Liberal": 3990.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 348.0,
-     "Total votes polled": 7028.0
+     "Informal votes": 449.0,
+     "Total votes polled": 7669.0
     }
    }
   ]

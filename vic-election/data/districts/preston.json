@@ -3,14 +3,14 @@
  "name": "Preston",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/preston-district-results",
  "status": 200,
- "fetched_at": "2026-12-05T23:25:52+00:00",
+ "fetched_at": "2026-12-06T21:21:59+00:00",
  "title": "Preston election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 6 December 2026 10:15:11",
+ "last_updated": "Sunday, 6 December 2026 21:00:12",
  "enrolment": 53545,
- "formal": 35958,
- "informal": 3342,
- "total_votes": 39300,
- "counted_pct": 73.4,
+ "formal": 39935,
+ "informal": 3715,
+ "total_votes": 43650,
+ "counted_pct": 81.52,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,82 +18,82 @@
   {
    "candidate": "DATE, Tim",
    "party": "I'm Voting to Avoid the Fine",
-   "votes": 602,
+   "votes": 667,
    "pct": 1.67
   },
   {
    "candidate": "CHIN, Zheng",
    "party": "",
-   "votes": 1948,
-   "pct": 5.42
+   "votes": 2063,
+   "pct": 5.17
   },
   {
    "candidate": "AL KATRANJI, Hamza",
    "party": "Liberal",
-   "votes": 7145,
-   "pct": 19.87
+   "votes": 7909,
+   "pct": 19.8
   },
   {
    "candidate": "VALENCIA, Julio",
    "party": "Family First",
-   "votes": 501,
+   "votes": 555,
    "pct": 1.39
   },
   {
    "candidate": "FOWLES, William",
    "party": "",
-   "votes": 92,
+   "votes": 105,
    "pct": 0.26
   },
   {
    "candidate": "SANGARYA, Loki",
    "party": "The Greens",
-   "votes": 7306,
-   "pct": 20.32
+   "votes": 8337,
+   "pct": 20.88
   },
   {
    "candidate": "ASHMORE, Serena",
    "party": "Victorian Socialists",
-   "votes": 5114,
-   "pct": 14.22
+   "votes": 5647,
+   "pct": 14.14
   },
   {
    "candidate": "BRYANT, Mark",
    "party": "Free Palestine",
-   "votes": 201,
-   "pct": 0.56
+   "votes": 244,
+   "pct": 0.61
   },
   {
    "candidate": "GUARDIANI, Franco",
    "party": "One Nation Victoria",
-   "votes": 4599,
-   "pct": 12.79
+   "votes": 5168,
+   "pct": 12.94
   },
   {
    "candidate": "DOWER, Simon",
    "party": "Climate Action Now",
-   "votes": 112,
-   "pct": 0.31
+   "votes": 135,
+   "pct": 0.34
   },
   {
    "candidate": "LAMBERT, Nathan",
    "party": "Australian Labor Party",
-   "votes": 8338,
-   "pct": 23.19
+   "votes": 9105,
+   "pct": 22.8
   }
  ],
  "tcp": [
   {
    "candidate": "SANGARYA, Loki",
    "party": "The Greens",
-   "votes": 20465,
-   "pct": 56.99
+   "votes": 23085,
+   "pct": 57.81
   },
   {
    "candidate": "LAMBERT, Nathan",
    "party": "Australian Labor Party",
-   "votes": 15445,
-   "pct": 43.01
+   "votes": 16850,
+   "pct": 42.19
   }
  ],
  "links": {

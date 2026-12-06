@@ -3,14 +3,14 @@
  "name": "Hawthorn",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/hawthorn-district-results",
  "status": 200,
- "fetched_at": "2026-12-05T23:25:36+00:00",
+ "fetched_at": "2026-12-06T21:21:49+00:00",
  "title": "Hawthorn District results | Victorian Electoral Commission",
- "last_updated": "Sunday, 6 December 2026 10:15:07",
+ "last_updated": "Sunday, 6 December 2026 21:00:07",
  "enrolment": 51920,
- "formal": 45442,
- "informal": 1211,
- "total_votes": 46653,
- "counted_pct": 89.86,
+ "formal": 46084,
+ "informal": 1233,
+ "total_votes": 47317,
+ "counted_pct": 91.13,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,58 +18,58 @@
   {
    "candidate": "CROSBY, Clive",
    "party": "Australian Labor Party",
-   "votes": 3384,
+   "votes": 3432,
    "pct": 7.45
   },
   {
    "candidate": "ROCHA, Kylie",
    "party": "The Greens",
-   "votes": 4897,
-   "pct": 10.78
+   "votes": 5035,
+   "pct": 10.93
   },
   {
    "candidate": "IBUKI, Shima",
    "party": "",
-   "votes": 10901,
-   "pct": 23.99
+   "votes": 11023,
+   "pct": 23.92
   },
   {
    "candidate": "PRIBILOVICS, Paul",
    "party": "One Nation Victoria",
-   "votes": 2498,
-   "pct": 5.5
+   "votes": 2541,
+   "pct": 5.51
   },
   {
    "candidate": "NICOLL, Adam",
    "party": "Family First",
-   "votes": 337,
+   "votes": 341,
    "pct": 0.74
   },
   {
    "candidate": "McENEARNEY, Tess",
    "party": "Victorian Socialists",
-   "votes": 1388,
-   "pct": 3.05
+   "votes": 1423,
+   "pct": 3.09
   },
   {
    "candidate": "PESUTTO, John",
    "party": "Liberal",
-   "votes": 22037,
-   "pct": 48.49
+   "votes": 22289,
+   "pct": 48.37
   }
  ],
  "tcp": [
   {
    "candidate": "IBUKI, Shima",
    "party": "",
-   "votes": 19387,
-   "pct": 42.66
+   "votes": 19692,
+   "pct": 42.73
   },
   {
    "candidate": "PESUTTO, John",
    "party": "Liberal",
-   "votes": 26055,
-   "pct": 57.34
+   "votes": 26392,
+   "pct": 57.27
   }
  ],
  "links": {
