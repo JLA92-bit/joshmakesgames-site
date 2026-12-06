@@ -3,14 +3,14 @@
  "name": "Gippsland South",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/gippsland-south-district-results",
  "status": 200,
- "fetched_at": "2026-12-05T08:37:46+00:00",
+ "fetched_at": "2026-12-06T04:08:28+00:00",
  "title": "Gippsland South election results 2026 | Victorian Electoral Commission",
- "last_updated": "Saturday, 5 December 2026 19:30:06",
+ "last_updated": "Sunday, 6 December 2026 15:00:07",
  "enrolment": 50953,
- "formal": 43901,
- "informal": 2568,
- "total_votes": 46469,
- "counted_pct": 91.2,
+ "formal": 43973,
+ "informal": 2577,
+ "total_votes": 46550,
+ "counted_pct": 91.36,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,58 +18,58 @@
   {
    "candidate": "BARRY-MACAULAY, Amy",
    "party": "Australian Labor Party",
-   "votes": 4776,
+   "votes": 4783,
    "pct": 10.88
   },
   {
    "candidate": "McAULIFFE, Jessica",
    "party": "Animal Justice Party",
    "votes": 952,
-   "pct": 2.17
+   "pct": 2.16
   },
   {
    "candidate": "O'BRIEN, Danny",
    "party": "The Nationals",
-   "votes": 16983,
-   "pct": 38.68
+   "votes": 17004,
+   "pct": 38.67
   },
   {
    "candidate": "SCHUHMANN, Phillip",
    "party": "",
-   "votes": 502,
-   "pct": 1.14
+   "votes": 505,
+   "pct": 1.15
   },
   {
    "candidate": "EVANS, Zave",
    "party": "The Greens",
-   "votes": 4584,
-   "pct": 10.44
+   "votes": 4593,
+   "pct": 10.45
   },
   {
    "candidate": "McGENNISKEN, Lachie",
    "party": "Victorian Socialists",
-   "votes": 739,
-   "pct": 1.68
+   "votes": 741,
+   "pct": 1.69
   },
   {
    "candidate": "WILKIE, Bianca",
    "party": "One Nation Victoria",
-   "votes": 15365,
-   "pct": 35.0
+   "votes": 15395,
+   "pct": 35.01
   }
  ],
  "tcp": [
   {
    "candidate": "O'BRIEN, Danny",
    "party": "The Nationals",
-   "votes": 26343,
-   "pct": 61.99
+   "votes": 26381,
+   "pct": 61.97
   },
   {
    "candidate": "WILKIE, Bianca",
    "party": "One Nation Victoria",
-   "votes": 16154,
-   "pct": 38.01
+   "votes": 16188,
+   "pct": 38.03
   }
  ],
  "links": {

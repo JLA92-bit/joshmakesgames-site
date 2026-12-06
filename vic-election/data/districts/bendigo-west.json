@@ -3,14 +3,14 @@
  "name": "Bendigo West",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/bendigo-west-district-results",
  "status": 200,
- "fetched_at": "2026-12-05T08:37:33+00:00",
+ "fetched_at": "2026-12-06T04:08:16+00:00",
  "title": "Bendigo West election results 2026 | Victorian Electoral Commission",
- "last_updated": "Saturday, 5 December 2026 19:30:02",
+ "last_updated": "Sunday, 6 December 2026 15:00:02",
  "enrolment": 49735,
- "formal": 41747,
- "informal": 2259,
- "total_votes": 44006,
- "counted_pct": 88.48,
+ "formal": 41803,
+ "informal": 2262,
+ "total_votes": 44065,
+ "counted_pct": 88.6,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,57 +18,57 @@
   {
    "candidate": "SHALEVSKI, Tayne",
    "party": "Victorian Socialists",
-   "votes": 2107,
+   "votes": 2111,
    "pct": 5.05
   },
   {
    "candidate": "HUTCHINGS, David",
    "party": "The Nationals",
-   "votes": 11609,
+   "votes": 11627,
    "pct": 27.81
   },
   {
    "candidate": "TRANTER, Debra",
    "party": "Animal Justice Party",
-   "votes": 1882,
+   "votes": 1884,
    "pct": 4.51
   },
   {
    "candidate": "BALDWIN, Brenton",
    "party": "Australian Labor Party",
-   "votes": 8188,
-   "pct": 19.61
+   "votes": 8201,
+   "pct": 19.62
   },
   {
    "candidate": "SHAW, Liza",
    "party": "The Greens",
-   "votes": 7191,
-   "pct": 17.23
+   "votes": 7200,
+   "pct": 17.22
   },
   {
    "candidate": "HARISOPOULOS, Christos",
    "party": "Family First",
    "votes": 871,
-   "pct": 2.09
+   "pct": 2.08
   },
   {
    "candidate": "MORGAN, Ellen",
    "party": "One Nation Victoria",
-   "votes": 9899,
-   "pct": 23.71
+   "votes": 9909,
+   "pct": 23.7
   }
  ],
  "tcp": [
   {
    "candidate": "HUTCHINGS, David",
    "party": "The Nationals",
-   "votes": 23839,
+   "votes": 23868,
    "pct": 57.1
   },
   {
    "candidate": "BALDWIN, Brenton",
    "party": "Australian Labor Party",
-   "votes": 17908,
+   "votes": 17935,
    "pct": 42.9
   }
  ],

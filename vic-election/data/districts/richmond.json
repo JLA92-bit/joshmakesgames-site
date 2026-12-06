@@ -3,14 +3,14 @@
  "name": "Richmond",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/richmond-district-results",
  "status": 200,
- "fetched_at": "2026-12-05T08:38:01+00:00",
+ "fetched_at": "2026-12-06T04:08:44+00:00",
  "title": "Richmond election results 2026 | Victorian Electoral Commission",
- "last_updated": "Saturday, 5 December 2026 19:30:11",
+ "last_updated": "Sunday, 6 December 2026 15:00:11",
  "enrolment": 49900,
- "formal": 40138,
- "informal": 2022,
- "total_votes": 42160,
- "counted_pct": 84.49,
+ "formal": 40247,
+ "informal": 2031,
+ "total_votes": 42278,
+ "counted_pct": 84.73,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,25 +18,25 @@
   {
    "candidate": "RINDFLEISH, Harrison",
    "party": "One Nation Victoria",
-   "votes": 2418,
-   "pct": 6.02
+   "votes": 2425,
+   "pct": 6.03
   },
   {
    "candidate": "APONSO, Charles",
    "party": "Liberal",
-   "votes": 9231,
-   "pct": 23.0
+   "votes": 9260,
+   "pct": 23.01
   },
   {
    "candidate": "DITE, Chris",
    "party": "Victorian Socialists",
-   "votes": 4140,
-   "pct": 10.31
+   "votes": 4147,
+   "pct": 10.3
   },
   {
    "candidate": "MCKENZIE, Sarah",
    "party": "Australian Labor Party",
-   "votes": 7373,
+   "votes": 7392,
    "pct": 18.37
   },
   {
@@ -49,39 +49,39 @@
    "candidate": "GRAY, Bernadette",
    "party": "Libertarian (formerly Liberal Democrats)",
    "votes": 179,
-   "pct": 0.45
+   "pct": 0.44
   },
   {
    "candidate": "PEAD-PHILIPSON, Jack",
    "party": "Australian Democrats",
-   "votes": 587,
+   "votes": 589,
    "pct": 1.46
   },
   {
    "candidate": "de VIETRI, Gabrielle",
    "party": "The Greens",
-   "votes": 15245,
-   "pct": 37.98
+   "votes": 15289,
+   "pct": 37.99
   },
   {
    "candidate": "MEYER, David",
    "party": "",
-   "votes": 757,
-   "pct": 1.89
+   "votes": 758,
+   "pct": 1.88
   }
  ],
  "tcp": [
   {
    "candidate": "MCKENZIE, Sarah",
    "party": "Australian Labor Party",
-   "votes": 15787,
-   "pct": 39.49
+   "votes": 15829,
+   "pct": 39.48
   },
   {
    "candidate": "de VIETRI, Gabrielle",
    "party": "The Greens",
-   "votes": 24193,
-   "pct": 60.51
+   "votes": 24260,
+   "pct": 60.52
   }
  ],
  "links": {

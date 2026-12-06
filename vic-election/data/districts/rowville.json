@@ -3,14 +3,14 @@
  "name": "Rowville",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/rowville-district-results",
  "status": 200,
- "fetched_at": "2026-12-05T08:38:02+00:00",
+ "fetched_at": "2026-12-06T04:08:45+00:00",
  "title": "Rowville election results 2026 | Victorian Electoral Commission",
- "last_updated": "Saturday, 5 December 2026 19:30:11",
+ "last_updated": "Sunday, 6 December 2026 15:00:13",
  "enrolment": 50564,
- "formal": 44320,
- "informal": 2053,
- "total_votes": 46373,
- "counted_pct": 91.71,
+ "formal": 44685,
+ "informal": 2070,
+ "total_votes": 46755,
+ "counted_pct": 92.47,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,58 +18,58 @@
   {
    "candidate": "MASSEY, David",
    "party": "The Greens",
-   "votes": 5332,
-   "pct": 12.03
+   "votes": 5418,
+   "pct": 12.12
   },
   {
    "candidate": "WILLIAMS, Max",
    "party": "Liberal",
-   "votes": 21755,
-   "pct": 49.09
+   "votes": 21880,
+   "pct": 48.96
   },
   {
    "candidate": "DOBRZYNSKI, Fiona",
    "party": "Family First",
-   "votes": 1192,
-   "pct": 2.69
+   "votes": 1198,
+   "pct": 2.68
   },
   {
    "candidate": "SHAHBAZ, Muhammad",
    "party": "Australian Labor Party",
-   "votes": 6704,
-   "pct": 15.13
+   "votes": 6744,
+   "pct": 15.09
   },
   {
    "candidate": "WATT, Bradley",
    "party": "One Nation Victoria",
-   "votes": 7951,
-   "pct": 17.94
+   "votes": 8037,
+   "pct": 17.99
   },
   {
    "candidate": "ROBSON, Scott",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 353,
+   "votes": 358,
    "pct": 0.8
   },
   {
    "candidate": "HIEMSTRA, Lars",
    "party": "Victorian Socialists",
-   "votes": 1033,
-   "pct": 2.33
+   "votes": 1050,
+   "pct": 2.35
   }
  ],
  "tcp": [
   {
    "candidate": "WILLIAMS, Max",
    "party": "Liberal",
-   "votes": 32139,
-   "pct": 72.52
+   "votes": 32375,
+   "pct": 72.45
   },
   {
    "candidate": "SHAHBAZ, Muhammad",
    "party": "Australian Labor Party",
-   "votes": 12181,
-   "pct": 27.48
+   "votes": 12310,
+   "pct": 27.55
   }
  ],
  "links": {

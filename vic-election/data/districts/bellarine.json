@@ -3,14 +3,14 @@
  "name": "Bellarine",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/bellarine-district-results",
  "status": 200,
- "fetched_at": "2026-12-05T08:37:31+00:00",
+ "fetched_at": "2026-12-06T04:08:15+00:00",
  "title": "Bellarine election results 2026 | Victorian Electoral Commission",
- "last_updated": "Saturday, 5 December 2026 19:30:02",
+ "last_updated": "Sunday, 6 December 2026 15:00:02",
  "enrolment": 59824,
- "formal": 50943,
- "informal": 2640,
- "total_votes": 53583,
- "counted_pct": 89.57,
+ "formal": 51043,
+ "informal": 2643,
+ "total_votes": 53686,
+ "counted_pct": 89.74,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,38 +18,38 @@
   {
    "candidate": "WHITEHEAD, Callum",
    "party": "Liberal",
-   "votes": 18663,
+   "votes": 18701,
    "pct": 36.64
   },
   {
    "candidate": "MARCHANT, Alison",
    "party": "Australian Labor Party",
-   "votes": 11430,
-   "pct": 22.44
+   "votes": 11449,
+   "pct": 22.43
   },
   {
    "candidate": "MCRAE, Ross",
    "party": "One Nation Victoria",
-   "votes": 9606,
-   "pct": 18.86
+   "votes": 9619,
+   "pct": 18.84
   },
   {
    "candidate": "KEOGH, Ronan",
    "party": "Victorian Socialists",
-   "votes": 600,
+   "votes": 603,
    "pct": 1.18
   },
   {
    "candidate": "LOCKHART, Kate",
    "party": "",
-   "votes": 1176,
+   "votes": 1180,
    "pct": 2.31
   },
   {
    "candidate": "MANUELL, Guy",
    "party": "Family First",
    "votes": 650,
-   "pct": 1.28
+   "pct": 1.27
   },
   {
    "candidate": "WILLIAMS, Dom",
@@ -60,21 +60,21 @@
   {
    "candidate": "POPE, Mitch",
    "party": "The Greens",
-   "votes": 8612,
-   "pct": 16.91
+   "votes": 8635,
+   "pct": 16.92
   }
  ],
  "tcp": [
   {
    "candidate": "WHITEHEAD, Callum",
    "party": "Liberal",
-   "votes": 30154,
+   "votes": 30210,
    "pct": 59.2
   },
   {
    "candidate": "MARCHANT, Alison",
    "party": "Australian Labor Party",
-   "votes": 20778,
+   "votes": 20822,
    "pct": 40.8
   }
  ],

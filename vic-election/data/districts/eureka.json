@@ -3,14 +3,14 @@
  "name": "Eureka",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/eureka-district-results",
  "status": 200,
- "fetched_at": "2026-12-05T08:37:43+00:00",
+ "fetched_at": "2026-12-06T04:08:25+00:00",
  "title": "Eureka election results 2026 | Victorian Electoral Commission",
- "last_updated": "Saturday, 5 December 2026 19:30:04",
+ "last_updated": "Sunday, 6 December 2026 15:00:05",
  "enrolment": 58117,
- "formal": 48969,
- "informal": 3565,
- "total_votes": 52534,
- "counted_pct": 90.39,
+ "formal": 49543,
+ "informal": 3622,
+ "total_votes": 53165,
+ "counted_pct": 91.48,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,70 +18,70 @@
   {
    "candidate": "ZIVKOVIC, Belinda",
    "party": "",
-   "votes": 1222,
+   "votes": 1239,
    "pct": 2.5
   },
   {
    "candidate": "McCOLL, Sam",
    "party": "The Greens",
-   "votes": 7126,
-   "pct": 14.55
+   "votes": 7243,
+   "pct": 14.62
   },
   {
    "candidate": "SETTLE, Michaela",
    "party": "Australian Labor Party",
-   "votes": 8250,
-   "pct": 16.85
+   "votes": 8325,
+   "pct": 16.8
   },
   {
    "candidate": "RAVEN, Andy",
    "party": "Victorian Socialists",
-   "votes": 1141,
-   "pct": 2.33
+   "votes": 1161,
+   "pct": 2.34
   },
   {
    "candidate": "HARKNESS, Ian Maxwell",
    "party": "Family First",
-   "votes": 994,
+   "votes": 1005,
    "pct": 2.03
   },
   {
    "candidate": "MORRISON, Wendy",
    "party": "Animal Justice Party",
-   "votes": 845,
+   "votes": 858,
    "pct": 1.73
   },
   {
    "candidate": "BALLINGER, Paul",
    "party": "One Nation Victoria",
-   "votes": 14815,
-   "pct": 30.25
+   "votes": 15013,
+   "pct": 30.3
   },
   {
    "candidate": "MUIR, Emma",
    "party": "Liberal",
-   "votes": 13573,
-   "pct": 27.72
+   "votes": 13694,
+   "pct": 27.64
   },
   {
    "candidate": "VENDITTI-TAYLOR, Steven",
    "party": "",
-   "votes": 1003,
-   "pct": 2.05
+   "votes": 1005,
+   "pct": 2.03
   }
  ],
  "tcp": [
   {
    "candidate": "SETTLE, Michaela",
    "party": "Australian Labor Party",
-   "votes": 18468,
-   "pct": 38.26
+   "votes": 18702,
+   "pct": 38.29
   },
   {
    "candidate": "MUIR, Emma",
    "party": "Liberal",
-   "votes": 29804,
-   "pct": 61.74
+   "votes": 30144,
+   "pct": 61.71
   }
  ],
  "links": {
