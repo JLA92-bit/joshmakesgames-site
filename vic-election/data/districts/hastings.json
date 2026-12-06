@@ -3,14 +3,14 @@
  "name": "Hastings",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/hastings-district-results",
  "status": 200,
- "fetched_at": "2026-12-06T04:07:28+00:00",
+ "fetched_at": "2026-12-06T13:18:22+00:00",
  "title": "Hastings District results | Victorian Electoral Commission",
- "last_updated": "Sunday, 6 December 2026 15:00:07",
+ "last_updated": "Sunday, 6 December 2026 21:00:07",
  "enrolment": 50849,
- "formal": 44304,
- "informal": 2295,
- "total_votes": 46599,
- "counted_pct": 91.64,
+ "formal": 44367,
+ "informal": 2297,
+ "total_votes": 46664,
+ "counted_pct": 91.77,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,57 +18,57 @@
   {
    "candidate": "COULSON, Chloe",
    "party": "Animal Justice Party",
-   "votes": 1433,
+   "votes": 1435,
    "pct": 3.23
   },
   {
    "candidate": "DENMAN, Michael",
    "party": "Victorian Socialists",
-   "votes": 979,
+   "votes": 980,
    "pct": 2.21
   },
   {
    "candidate": "WILLOUGHBY, Isaac",
    "party": "The Greens",
-   "votes": 5181,
+   "votes": 5187,
    "pct": 11.69
   },
   {
    "candidate": "MERCURIO, Paul",
    "party": "Australian Labor Party",
-   "votes": 7872,
-   "pct": 17.77
+   "votes": 7878,
+   "pct": 17.76
   },
   {
    "candidate": "SCHIEFLER, Frank",
    "party": "Liberal",
-   "votes": 15299,
+   "votes": 15320,
    "pct": 34.53
   },
   {
    "candidate": "SMART, Jason",
    "party": "",
-   "votes": 401,
+   "votes": 402,
    "pct": 0.91
   },
   {
    "candidate": "ANGELICO, Peter",
    "party": "One Nation Victoria",
-   "votes": 13139,
-   "pct": 29.66
+   "votes": 13165,
+   "pct": 29.67
   }
  ],
  "tcp": [
   {
    "candidate": "MERCURIO, Paul",
    "party": "Australian Labor Party",
-   "votes": 14848,
+   "votes": 14866,
    "pct": 33.51
   },
   {
    "candidate": "SCHIEFLER, Frank",
    "party": "Liberal",
-   "votes": 29456,
+   "votes": 29501,
    "pct": 66.49
   }
  ],
@@ -92,15 +92,15 @@
    {
     "booth": "Total first preference votes",
     "values": {
-     "COULSON, Chloe Animal Justice Party": 1433.0,
-     "DENMAN, Michael Victorian Socialists": 979.0,
-     "WILLOUGHBY, Isaac The Greens": 5181.0,
-     "MERCURIO, Paul Australian Labor Party": 7872.0,
-     "SCHIEFLER, Frank Liberal": 15299.0,
-     "SMART, Jason": 401.0,
-     "ANGELICO, Peter One Nation Victoria": 13139.0,
-     "Informal votes": 2295.0,
-     "Total votes polled": 46599.0
+     "COULSON, Chloe Animal Justice Party": 1435.0,
+     "DENMAN, Michael Victorian Socialists": 980.0,
+     "WILLOUGHBY, Isaac The Greens": 5187.0,
+     "MERCURIO, Paul Australian Labor Party": 7878.0,
+     "SCHIEFLER, Frank Liberal": 15320.0,
+     "SMART, Jason": 402.0,
+     "ANGELICO, Peter One Nation Victoria": 13165.0,
+     "Informal votes": 2297.0,
+     "Total votes polled": 46664.0
     }
    },
    {
@@ -109,10 +109,10 @@
      "COULSON, Chloe Animal Justice Party": 3.23,
      "DENMAN, Michael Victorian Socialists": 2.21,
      "WILLOUGHBY, Isaac The Greens": 11.69,
-     "MERCURIO, Paul Australian Labor Party": 17.77,
+     "MERCURIO, Paul Australian Labor Party": 17.76,
      "SCHIEFLER, Frank Liberal": 34.53,
      "SMART, Jason": 0.91,
-     "ANGELICO, Peter One Nation Victoria": 29.66
+     "ANGELICO, Peter One Nation Victoria": 29.67
     }
    },
    {
@@ -420,29 +420,29 @@
    {
     "booth": "Other early votes",
     "values": {
-     "COULSON, Chloe Animal Justice Party": 108.0,
-     "DENMAN, Michael Victorian Socialists": 84.0,
-     "WILLOUGHBY, Isaac The Greens": 358.0,
-     "MERCURIO, Paul Australian Labor Party": 457.0,
-     "SCHIEFLER, Frank Liberal": 991.0,
-     "SMART, Jason": 34.0,
-     "ANGELICO, Peter One Nation Victoria": 910.0,
-     "Informal votes": 213.0,
-     "Total votes polled": 3155.0
+     "COULSON, Chloe Animal Justice Party": 110.0,
+     "DENMAN, Michael Victorian Socialists": 85.0,
+     "WILLOUGHBY, Isaac The Greens": 364.0,
+     "MERCURIO, Paul Australian Labor Party": 463.0,
+     "SCHIEFLER, Frank Liberal": 1012.0,
+     "SMART, Jason": 35.0,
+     "ANGELICO, Peter One Nation Victoria": 936.0,
+     "Informal votes": 215.0,
+     "Total votes polled": 3220.0
     }
    },
    {
     "booth": "Early votes total",
     "values": {
-     "COULSON, Chloe Animal Justice Party": 718.0,
-     "DENMAN, Michael Victorian Socialists": 470.0,
-     "WILLOUGHBY, Isaac The Greens": 2669.0,
-     "MERCURIO, Paul Australian Labor Party": 4352.0,
-     "SCHIEFLER, Frank Liberal": 8849.0,
-     "SMART, Jason": 191.0,
-     "ANGELICO, Peter One Nation Victoria": 7151.0,
-     "Informal votes": 1285.0,
-     "Total votes polled": 25685.0
+     "COULSON, Chloe Animal Justice Party": 720.0,
+     "DENMAN, Michael Victorian Socialists": 471.0,
+     "WILLOUGHBY, Isaac The Greens": 2675.0,
+     "MERCURIO, Paul Australian Labor Party": 4358.0,
+     "SCHIEFLER, Frank Liberal": 8870.0,
+     "SMART, Jason": 192.0,
+     "ANGELICO, Peter One Nation Victoria": 7177.0,
+     "Informal votes": 1287.0,
+     "Total votes polled": 25750.0
     }
    },
    {
@@ -533,11 +533,11 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "MERCURIO, Paul Australian Labor Party": 14848.0,
-     "SCHIEFLER, Frank Liberal": 29456.0,
+     "MERCURIO, Paul Australian Labor Party": 14866.0,
+     "SCHIEFLER, Frank Liberal": 29501.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 2295.0,
-     "Total votes polled": 46599.0
+     "Informal votes": 2297.0,
+     "Total votes polled": 46664.0
     }
    },
    {
@@ -768,21 +768,21 @@
    {
     "booth": "Other early votes",
     "values": {
-     "MERCURIO, Paul Australian Labor Party": 967.0,
-     "SCHIEFLER, Frank Liberal": 1975.0,
+     "MERCURIO, Paul Australian Labor Party": 985.0,
+     "SCHIEFLER, Frank Liberal": 2020.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 213.0,
-     "Total votes polled": 3155.0
+     "Informal votes": 215.0,
+     "Total votes polled": 3220.0
     }
    },
    {
     "booth": "Early votes total",
     "values": {
-     "MERCURIO, Paul Australian Labor Party": 7916.0,
-     "SCHIEFLER, Frank Liberal": 16484.0,
+     "MERCURIO, Paul Australian Labor Party": 7934.0,
+     "SCHIEFLER, Frank Liberal": 16529.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 1285.0,
-     "Total votes polled": 25685.0
+     "Informal votes": 1287.0,
+     "Total votes polled": 25750.0
     }
    },
    {

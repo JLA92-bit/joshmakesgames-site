@@ -3,14 +3,14 @@
  "name": "Pascoe Vale",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/pascoe-vale-district-results",
  "status": 200,
- "fetched_at": "2026-12-05T17:29:57+00:00",
+ "fetched_at": "2026-12-06T13:19:30+00:00",
  "title": "Pascoe Vale election results 2026 | Victorian Electoral Commission",
- "last_updated": "Saturday, 5 December 2026 21:00:11",
+ "last_updated": "Sunday, 6 December 2026 21:00:11",
  "enrolment": 52169,
- "formal": 44122,
- "informal": 2485,
- "total_votes": 46607,
- "counted_pct": 89.34,
+ "formal": 44806,
+ "informal": 2543,
+ "total_votes": 47349,
+ "counted_pct": 90.76,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,76 +18,76 @@
   {
    "candidate": "HICKEY, Amanda",
    "party": "Free Palestine",
-   "votes": 479,
-   "pct": 1.09
+   "votes": 486,
+   "pct": 1.08
   },
   {
    "candidate": "LAWRENCE, Stuart",
    "party": "Climate Action Now",
-   "votes": 185,
+   "votes": 188,
    "pct": 0.42
   },
   {
    "candidate": "CIANFLONE, Anthony",
    "party": "Australian Labor Party",
-   "votes": 10033,
-   "pct": 22.74
+   "votes": 10138,
+   "pct": 22.63
   },
   {
    "candidate": "GANCI, Rosemarie Pauline",
    "party": "One Nation Victoria",
-   "votes": 5496,
-   "pct": 12.46
+   "votes": 5591,
+   "pct": 12.48
   },
   {
    "candidate": "PANOPOULOS, Angelica",
    "party": "The Greens",
-   "votes": 13025,
-   "pct": 29.52
+   "votes": 13284,
+   "pct": 29.65
   },
   {
    "candidate": "ASHTON, Kathrine",
    "party": "Family First",
-   "votes": 413,
-   "pct": 0.94
+   "votes": 425,
+   "pct": 0.95
   },
   {
    "candidate": "ANDREWARTHA, Jacob",
    "party": "Socialist Alliance",
-   "votes": 694,
-   "pct": 1.57
+   "votes": 708,
+   "pct": 1.58
   },
   {
    "candidate": "HAUPT, Kerry",
    "party": "I'm Voting to Avoid the Fine",
-   "votes": 290,
-   "pct": 0.66
+   "votes": 292,
+   "pct": 0.65
   },
   {
    "candidate": "SHAMSILI, Yasemin",
    "party": "Victorian Socialists",
-   "votes": 5119,
-   "pct": 11.6
+   "votes": 5209,
+   "pct": 11.63
   },
   {
    "candidate": "TAGGAR, Rohit",
    "party": "Liberal",
-   "votes": 8388,
-   "pct": 19.01
+   "votes": 8485,
+   "pct": 18.94
   }
  ],
  "tcp": [
   {
    "candidate": "CIANFLONE, Anthony",
    "party": "Australian Labor Party",
-   "votes": 12549,
-   "pct": 44.28
+   "votes": 13225,
+   "pct": 43.52
   },
   {
    "candidate": "PANOPOULOS, Angelica",
    "party": "The Greens",
-   "votes": 15792,
-   "pct": 55.72
+   "votes": 17165,
+   "pct": 56.48
   }
  ],
  "links": {

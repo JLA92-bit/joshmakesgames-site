@@ -3,14 +3,14 @@
  "name": "Williamstown",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/williamstown-district-results",
  "status": 200,
- "fetched_at": "2026-12-05T17:30:06+00:00",
+ "fetched_at": "2026-12-06T13:19:40+00:00",
  "title": "Williamstown election results 2026 | Victorian Electoral Commission",
- "last_updated": "Saturday, 5 December 2026 21:00:15",
+ "last_updated": "Sunday, 6 December 2026 21:00:15",
  "enrolment": 50405,
- "formal": 42079,
- "informal": 2882,
- "total_votes": 44961,
- "counted_pct": 89.2,
+ "formal": 42423,
+ "informal": 2920,
+ "total_votes": 45343,
+ "counted_pct": 89.96,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,26 +18,26 @@
   {
    "candidate": "MARTIN, Oskar",
    "party": "Victorian Socialists",
-   "votes": 2976,
-   "pct": 7.07
+   "votes": 3012,
+   "pct": 7.1
   },
   {
    "candidate": "HOCKING, Ben",
    "party": "The Greens",
-   "votes": 7201,
-   "pct": 17.11
+   "votes": 7272,
+   "pct": 17.14
   },
   {
    "candidate": "O'REGAN, Bruce",
    "party": "Family First",
-   "votes": 591,
+   "votes": 594,
    "pct": 1.4
   },
   {
    "candidate": "LOUGHNAN, Catherine",
    "party": "One Nation Victoria",
-   "votes": 6688,
-   "pct": 15.89
+   "votes": 6753,
+   "pct": 15.92
   },
   {
    "candidate": "YARRA, Sagar Reddy",
@@ -48,26 +48,26 @@
   {
    "candidate": "GANNON, Gill",
    "party": "The West Party",
-   "votes": 3318,
-   "pct": 7.89
+   "votes": 3335,
+   "pct": 7.86
   },
   {
    "candidate": "HORNE, Melissa",
    "party": "Australian Labor Party",
-   "votes": 8853,
-   "pct": 21.04
+   "votes": 8922,
+   "pct": 21.03
   },
   {
    "candidate": "BRIFFA, Tony",
    "party": "",
-   "votes": 3206,
-   "pct": 7.62
+   "votes": 3228,
+   "pct": 7.61
   },
   {
    "candidate": "LINDEMANN, Paul",
    "party": "Liberal",
-   "votes": 9180,
-   "pct": 21.82
+   "votes": 9241,
+   "pct": 21.78
   }
  ],
  "links": {
@@ -91,31 +91,31 @@
    {
     "booth": "Total first preference votes",
     "values": {
-     "MARTIN, Oskar Victorian Socialists": 2976.0,
-     "HOCKING, Ben The Greens": 7201.0,
-     "O'REGAN, Bruce Family First": 591.0,
-     "LOUGHNAN, Catherine One Nation Victoria": 6688.0,
+     "MARTIN, Oskar Victorian Socialists": 3012.0,
+     "HOCKING, Ben The Greens": 7272.0,
+     "O'REGAN, Bruce Family First": 594.0,
+     "LOUGHNAN, Catherine One Nation Victoria": 6753.0,
      "YARRA, Sagar Reddy The Republican": 66.0,
-     "GANNON, Gill The West Party": 3318.0,
-     "HORNE, Melissa Australian Labor Party": 8853.0,
-     "BRIFFA, Tony": 3206.0,
-     "LINDEMANN, Paul Liberal": 9180.0,
-     "Informal votes": 2882.0,
-     "Total votes polled": 44961.0
+     "GANNON, Gill The West Party": 3335.0,
+     "HORNE, Melissa Australian Labor Party": 8922.0,
+     "BRIFFA, Tony": 3228.0,
+     "LINDEMANN, Paul Liberal": 9241.0,
+     "Informal votes": 2920.0,
+     "Total votes polled": 45343.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "MARTIN, Oskar Victorian Socialists": 7.07,
-     "HOCKING, Ben The Greens": 17.11,
+     "MARTIN, Oskar Victorian Socialists": 7.1,
+     "HOCKING, Ben The Greens": 17.14,
      "O'REGAN, Bruce Family First": 1.4,
-     "LOUGHNAN, Catherine One Nation Victoria": 15.89,
+     "LOUGHNAN, Catherine One Nation Victoria": 15.92,
      "YARRA, Sagar Reddy The Republican": 0.16,
-     "GANNON, Gill The West Party": 7.89,
-     "HORNE, Melissa Australian Labor Party": 21.04,
-     "BRIFFA, Tony": 7.62,
-     "LINDEMANN, Paul Liberal": 21.82
+     "GANNON, Gill The West Party": 7.86,
+     "HORNE, Melissa Australian Labor Party": 21.03,
+     "BRIFFA, Tony": 7.61,
+     "LINDEMANN, Paul Liberal": 21.78
     }
    },
    {
@@ -565,17 +565,17 @@
    {
     "booth": "Absent votes",
     "values": {
-     "MARTIN, Oskar Victorian Socialists": 76.0,
-     "HOCKING, Ben The Greens": 147.0,
-     "O'REGAN, Bruce Family First": 6.0,
-     "LOUGHNAN, Catherine One Nation Victoria": 103.0,
+     "MARTIN, Oskar Victorian Socialists": 109.0,
+     "HOCKING, Ben The Greens": 208.0,
+     "O'REGAN, Bruce Family First": 9.0,
+     "LOUGHNAN, Catherine One Nation Victoria": 151.0,
      "YARRA, Sagar Reddy The Republican": 1.0,
-     "GANNON, Gill The West Party": 16.0,
-     "HORNE, Melissa Australian Labor Party": 109.0,
-     "BRIFFA, Tony": 20.0,
-     "LINDEMANN, Paul Liberal": 122.0,
-     "Informal votes": 38.0,
-     "Total votes polled": 638.0
+     "GANNON, Gill The West Party": 28.0,
+     "HORNE, Melissa Australian Labor Party": 168.0,
+     "BRIFFA, Tony": 35.0,
+     "LINDEMANN, Paul Liberal": 170.0,
+     "Informal votes": 72.0,
+     "Total votes polled": 951.0
     }
    },
    {
@@ -597,17 +597,17 @@
    {
     "booth": "Postal votes",
     "values": {
-     "MARTIN, Oskar Victorian Socialists": 237.0,
-     "HOCKING, Ben The Greens": 697.0,
+     "MARTIN, Oskar Victorian Socialists": 240.0,
+     "HOCKING, Ben The Greens": 707.0,
      "O'REGAN, Bruce Family First": 99.0,
-     "LOUGHNAN, Catherine One Nation Victoria": 925.0,
+     "LOUGHNAN, Catherine One Nation Victoria": 942.0,
      "YARRA, Sagar Reddy The Republican": 9.0,
-     "GANNON, Gill The West Party": 409.0,
-     "HORNE, Melissa Australian Labor Party": 1159.0,
-     "BRIFFA, Tony": 498.0,
-     "LINDEMANN, Paul Liberal": 1295.0,
-     "Informal votes": 222.0,
-     "Total votes polled": 5550.0
+     "GANNON, Gill The West Party": 414.0,
+     "HORNE, Melissa Australian Labor Party": 1169.0,
+     "BRIFFA, Tony": 505.0,
+     "LINDEMANN, Paul Liberal": 1308.0,
+     "Informal votes": 226.0,
+     "Total votes polled": 5619.0
     }
    },
    {
@@ -629,17 +629,17 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "MARTIN, Oskar Victorian Socialists": 313.0,
-     "HOCKING, Ben The Greens": 844.0,
-     "O'REGAN, Bruce Family First": 105.0,
-     "LOUGHNAN, Catherine One Nation Victoria": 1028.0,
+     "MARTIN, Oskar Victorian Socialists": 349.0,
+     "HOCKING, Ben The Greens": 915.0,
+     "O'REGAN, Bruce Family First": 108.0,
+     "LOUGHNAN, Catherine One Nation Victoria": 1093.0,
      "YARRA, Sagar Reddy The Republican": 10.0,
-     "GANNON, Gill The West Party": 425.0,
-     "HORNE, Melissa Australian Labor Party": 1268.0,
-     "BRIFFA, Tony": 518.0,
-     "LINDEMANN, Paul Liberal": 1417.0,
-     "Informal votes": 260.0,
-     "Total votes polled": 6188.0
+     "GANNON, Gill The West Party": 442.0,
+     "HORNE, Melissa Australian Labor Party": 1337.0,
+     "BRIFFA, Tony": 540.0,
+     "LINDEMANN, Paul Liberal": 1478.0,
+     "Informal votes": 298.0,
+     "Total votes polled": 6570.0
     }
    }
   ]

@@ -3,14 +3,14 @@
  "name": "Caulfield",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/caulfield-district-results",
  "status": 200,
- "fetched_at": "2026-12-05T17:29:36+00:00",
+ "fetched_at": "2026-12-06T13:19:10+00:00",
  "title": "Caulfield election results 2026 | Victorian Electoral Commission",
- "last_updated": "Saturday, 5 December 2026 21:00:04",
+ "last_updated": "Sunday, 6 December 2026 21:00:05",
  "enrolment": 51087,
- "formal": 42640,
- "informal": 1621,
- "total_votes": 44261,
- "counted_pct": 86.64,
+ "formal": 43325,
+ "informal": 1660,
+ "total_votes": 44985,
+ "counted_pct": 88.06,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,58 +18,58 @@
   {
    "candidate": "DOLEJŠÍ, Angel",
    "party": "The Greens",
-   "votes": 8084,
-   "pct": 18.96
+   "votes": 8295,
+   "pct": 19.15
   },
   {
    "candidate": "SHROOT, Yaakov Ziv",
    "party": "",
-   "votes": 571,
+   "votes": 580,
    "pct": 1.34
   },
   {
    "candidate": "ABABNEH, Malak",
    "party": "Victorian Socialists",
-   "votes": 1707,
-   "pct": 4.0
+   "votes": 1757,
+   "pct": 4.06
   },
   {
    "candidate": "STAFRACE, Mikaela",
    "party": "Australian Labor Party",
-   "votes": 5881,
-   "pct": 13.79
+   "votes": 5979,
+   "pct": 13.8
   },
   {
    "candidate": "GILBERT, Geneviève",
    "party": "Family First",
-   "votes": 309,
+   "votes": 314,
    "pct": 0.72
   },
   {
    "candidate": "SOUTHWICK, David",
    "party": "Liberal",
-   "votes": 22589,
-   "pct": 52.98
+   "votes": 22832,
+   "pct": 52.7
   },
   {
    "candidate": "ABELMAN, Michael",
    "party": "One Nation Victoria",
-   "votes": 3499,
-   "pct": 8.21
+   "votes": 3568,
+   "pct": 8.24
   }
  ],
  "tcp": [
   {
    "candidate": "DOLEJŠÍ, Angel",
    "party": "The Greens",
-   "votes": 14810,
-   "pct": 34.73
+   "votes": 15165,
+   "pct": 35.0
   },
   {
    "candidate": "SOUTHWICK, David",
    "party": "Liberal",
-   "votes": 27830,
-   "pct": 65.27
+   "votes": 28160,
+   "pct": 65.0
   }
  ],
  "links": {

@@ -3,14 +3,14 @@
  "name": "Lowan",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/lowan-district-results",
  "status": 200,
- "fetched_at": "2026-12-05T17:29:47+00:00",
+ "fetched_at": "2026-12-06T13:19:21+00:00",
  "title": "Lowan election results 2026 | Victorian Electoral Commission",
- "last_updated": "Saturday, 5 December 2026 21:00:07",
+ "last_updated": "Sunday, 6 December 2026 21:00:07",
  "enrolment": 51035,
- "formal": 42873,
- "informal": 2931,
- "total_votes": 45804,
- "counted_pct": 89.75,
+ "formal": 43150,
+ "informal": 2955,
+ "total_votes": 46105,
+ "counted_pct": 90.34,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,64 +18,64 @@
   {
    "candidate": "BUTLER, Kieran",
    "party": "",
-   "votes": 826,
-   "pct": 1.93
+   "votes": 843,
+   "pct": 1.95
   },
   {
    "candidate": "HYSLOP, Karen",
    "party": "Australian Democrats",
-   "votes": 758,
+   "votes": 762,
    "pct": 1.77
   },
   {
    "candidate": "KEALY, Emma",
    "party": "The Nationals",
-   "votes": 18384,
-   "pct": 42.88
+   "votes": 18481,
+   "pct": 42.83
   },
   {
    "candidate": "PAVLOVICH, Sue",
    "party": "Australian Labor Party",
-   "votes": 3521,
+   "votes": 3542,
    "pct": 8.21
   },
   {
    "candidate": "ELMES, Lee-Ann",
    "party": "Family First",
-   "votes": 976,
+   "votes": 985,
    "pct": 2.28
   },
   {
    "candidate": "PARTRIDGE, Andrew",
    "party": "One Nation Victoria",
-   "votes": 14405,
-   "pct": 33.6
+   "votes": 14495,
+   "pct": 33.59
   },
   {
    "candidate": "DOWNEY, Jos",
    "party": "Victorian Socialists",
-   "votes": 507,
+   "votes": 511,
    "pct": 1.18
   },
   {
    "candidate": "MORAN, Jeff",
    "party": "The Greens",
-   "votes": 3496,
-   "pct": 8.15
+   "votes": 3531,
+   "pct": 8.18
   }
  ],
  "tcp": [
   {
    "candidate": "KEALY, Emma",
    "party": "The Nationals",
-   "votes": 26361,
-   "pct": 61.49
+   "votes": 26526,
+   "pct": 61.48
   },
   {
    "candidate": "PARTRIDGE, Andrew",
    "party": "One Nation Victoria",
-   "votes": 16510,
-   "pct": 38.51
+   "votes": 16622,
+   "pct": 38.52
   }
  ],
  "links": {

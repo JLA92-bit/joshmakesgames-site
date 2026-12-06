@@ -3,14 +3,14 @@
  "name": "Frankston",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/frankston-district-results",
  "status": 200,
- "fetched_at": "2026-12-05T17:29:43+00:00",
+ "fetched_at": "2026-12-06T13:19:17+00:00",
  "title": "Frankston election results 2026 | Victorian Electoral Commission",
- "last_updated": "Saturday, 5 December 2026 21:00:05",
+ "last_updated": "Sunday, 6 December 2026 21:00:05",
  "enrolment": 51237,
- "formal": 41602,
- "informal": 3060,
- "total_votes": 44662,
- "counted_pct": 87.17,
+ "formal": 41640,
+ "informal": 3064,
+ "total_votes": 44704,
+ "counted_pct": 87.25,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -30,7 +30,7 @@
   {
    "candidate": "BARRY, Nicola",
    "party": "",
-   "votes": 173,
+   "votes": 174,
    "pct": 0.42
   },
   {
@@ -42,8 +42,8 @@
   {
    "candidate": "EDBROOKE, Paul",
    "party": "Australian Labor Party",
-   "votes": 8026,
-   "pct": 19.29
+   "votes": 8029,
+   "pct": 19.28
   },
   {
    "candidate": "ABRAHAM, Chrysten",
@@ -54,14 +54,14 @@
   {
    "candidate": "AMBRY, Bree",
    "party": "Liberal",
-   "votes": 12799,
-   "pct": 30.77
+   "votes": 12805,
+   "pct": 30.75
   },
   {
    "candidate": "STAFFORD, Paul",
    "party": "One Nation Victoria",
-   "votes": 8723,
-   "pct": 20.97
+   "votes": 8740,
+   "pct": 20.99
   },
   {
    "candidate": "HARMAN, Julie",
@@ -72,28 +72,28 @@
   {
    "candidate": "GOULAS, Katie",
    "party": "The Greens",
-   "votes": 6341,
-   "pct": 15.24
+   "votes": 6352,
+   "pct": 15.25
   },
   {
    "candidate": "CHEESEMAN, Andrew",
    "party": "Victorian Socialists",
    "votes": 1247,
-   "pct": 3.0
+   "pct": 2.99
   }
  ],
  "tcp": [
   {
    "candidate": "EDBROOKE, Paul",
    "party": "Australian Labor Party",
-   "votes": 17492,
-   "pct": 42.05
+   "votes": 17505,
+   "pct": 42.04
   },
   {
    "candidate": "AMBRY, Bree",
    "party": "Liberal",
-   "votes": 24110,
-   "pct": 57.95
+   "votes": 24135,
+   "pct": 57.96
   }
  ],
  "links": {

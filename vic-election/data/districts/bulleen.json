@@ -3,14 +3,14 @@
  "name": "Bulleen",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/bulleen-district-results",
  "status": 200,
- "fetched_at": "2026-12-05T17:29:35+00:00",
+ "fetched_at": "2026-12-06T13:19:11+00:00",
  "title": "Bulleen election results 2026 | Victorian Electoral Commission",
- "last_updated": "Saturday, 5 December 2026 21:00:02",
+ "last_updated": "Sunday, 6 December 2026 21:00:03",
  "enrolment": 51233,
- "formal": 42274,
- "informal": 2532,
- "total_votes": 44806,
- "counted_pct": 87.46,
+ "formal": 42803,
+ "informal": 2584,
+ "total_votes": 45387,
+ "counted_pct": 88.59,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,64 +18,64 @@
   {
    "candidate": "RUBLEE, Greg",
    "party": "",
-   "votes": 872,
-   "pct": 2.06
+   "votes": 886,
+   "pct": 2.07
   },
   {
    "candidate": "LIGHTBODY, Tomas",
    "party": "The Greens",
-   "votes": 5039,
-   "pct": 11.92
+   "votes": 5130,
+   "pct": 11.99
   },
   {
    "candidate": "HARVEY, Bradley",
    "party": "Family First",
-   "votes": 609,
-   "pct": 1.44
+   "votes": 619,
+   "pct": 1.45
   },
   {
    "candidate": "GUY, Matthew",
    "party": "Liberal",
-   "votes": 22882,
-   "pct": 54.13
+   "votes": 23124,
+   "pct": 54.02
   },
   {
    "candidate": "PALIOURAS, Amanda",
    "party": "",
-   "votes": 377,
+   "votes": 383,
    "pct": 0.89
   },
   {
    "candidate": "TAFIDIS, Dimitrios",
    "party": "Victorian Socialists",
-   "votes": 978,
-   "pct": 2.31
+   "votes": 1000,
+   "pct": 2.34
   },
   {
    "candidate": "DALE, Tim",
    "party": "Australian Labor Party",
-   "votes": 6229,
+   "votes": 6303,
    "pct": 14.73
   },
   {
    "candidate": "ATHARI, Mahdi",
    "party": "One Nation Victoria",
-   "votes": 5288,
-   "pct": 12.51
+   "votes": 5358,
+   "pct": 12.52
   }
  ],
  "tcp": [
   {
    "candidate": "GUY, Matthew",
    "party": "Liberal",
-   "votes": 30312,
-   "pct": 71.71
+   "votes": 30664,
+   "pct": 71.65
   },
   {
    "candidate": "DALE, Tim",
    "party": "Australian Labor Party",
-   "votes": 11957,
-   "pct": 28.29
+   "votes": 12134,
+   "pct": 28.35
   }
  ],
  "links": {

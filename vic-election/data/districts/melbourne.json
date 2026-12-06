@@ -3,14 +3,14 @@
  "name": "Melbourne",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/melbourne-district-results",
  "status": 200,
- "fetched_at": "2026-12-05T17:29:49+00:00",
+ "fetched_at": "2026-12-06T13:19:22+00:00",
  "title": "Melbourne election results 2026 | Victorian Electoral Commission",
- "last_updated": "Saturday, 5 December 2026 21:00:08",
+ "last_updated": "Sunday, 6 December 2026 21:00:09",
  "enrolment": 57336,
- "formal": 42585,
- "informal": 1948,
- "total_votes": 44533,
- "counted_pct": 77.67,
+ "formal": 44444,
+ "informal": 2057,
+ "total_votes": 46501,
+ "counted_pct": 81.1,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,70 +18,70 @@
   {
    "candidate": "TUCKFIELD, Rowan",
    "party": "",
-   "votes": 471,
+   "votes": 494,
    "pct": 1.11
   },
   {
    "candidate": "SANDELL, Ellen",
    "party": "The Greens",
-   "votes": 16123,
-   "pct": 37.86
+   "votes": 16862,
+   "pct": 37.94
   },
   {
    "candidate": "MCCATHIE, Rob",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 314,
-   "pct": 0.74
+   "votes": 332,
+   "pct": 0.75
   },
   {
    "candidate": "GRIFFITHS, Davydd",
    "party": "Australian Labor Party",
-   "votes": 7078,
-   "pct": 16.62
+   "votes": 7354,
+   "pct": 16.55
   },
   {
    "candidate": "YUSUF, Mohamed",
    "party": "",
-   "votes": 546,
-   "pct": 1.28
+   "votes": 584,
+   "pct": 1.31
   },
   {
    "candidate": "JONES, Naomi",
    "party": "Animal Justice Party",
-   "votes": 700,
-   "pct": 1.64
+   "votes": 736,
+   "pct": 1.66
   },
   {
    "candidate": "CAMILLO, Rafael",
    "party": "Liberal",
-   "votes": 9349,
-   "pct": 21.95
+   "votes": 9712,
+   "pct": 21.85
   },
   {
    "candidate": "VAN DEN LAMB, Jordan",
    "party": "Victorian Socialists",
-   "votes": 5095,
+   "votes": 5315,
    "pct": 11.96
   },
   {
    "candidate": "COURTIS, Phillip",
    "party": "One Nation Victoria",
-   "votes": 2909,
-   "pct": 6.83
+   "votes": 3055,
+   "pct": 6.87
   }
  ],
  "tcp": [
   {
    "candidate": "SANDELL, Ellen",
    "party": "The Greens",
-   "votes": 27890,
-   "pct": 67.71
+   "votes": 29175,
+   "pct": 67.77
   },
   {
    "candidate": "CAMILLO, Rafael",
    "party": "Liberal",
-   "votes": 13302,
-   "pct": 32.29
+   "votes": 13876,
+   "pct": 32.23
   }
  ],
  "links": {
