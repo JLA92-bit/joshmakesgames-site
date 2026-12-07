@@ -3,14 +3,14 @@
  "name": "Brunswick",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/brunswick-district-results",
  "status": 200,
- "fetched_at": "2026-12-06T04:08:19+00:00",
+ "fetched_at": "2026-12-07T02:44:20+00:00",
  "title": "Brunswick election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 6 December 2026 15:00:02",
+ "last_updated": "Monday, 7 December 2026 13:30:03",
  "enrolment": 56194,
- "formal": 42900,
- "informal": 2098,
- "total_votes": 44998,
- "counted_pct": 80.08,
+ "formal": 44476,
+ "informal": 2218,
+ "total_votes": 46694,
+ "counted_pct": 83.09,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,64 +18,64 @@
   {
    "candidate": "FARMER, Naomi",
    "party": "Victorian Socialists",
-   "votes": 7698,
-   "pct": 17.94
+   "votes": 8021,
+   "pct": 18.03
   },
   {
    "candidate": "MARGELIS, John",
    "party": "Liberal",
-   "votes": 5613,
-   "pct": 13.08
+   "votes": 5760,
+   "pct": 12.95
   },
   {
    "candidate": "PULFORD, Adam",
    "party": "The Greens",
-   "votes": 18888,
-   "pct": 44.03
+   "votes": 19666,
+   "pct": 44.22
   },
   {
    "candidate": "HELMAN, Adam",
    "party": "One Nation Victoria",
-   "votes": 2119,
-   "pct": 4.94
+   "votes": 2182,
+   "pct": 4.91
   },
   {
    "candidate": "ROSE, India",
    "party": "Animal Justice Party",
-   "votes": 753,
+   "votes": 783,
    "pct": 1.76
   },
   {
    "candidate": "STEGER, Gabe",
    "party": "Australian Labor Party",
-   "votes": 6914,
-   "pct": 16.12
+   "votes": 7123,
+   "pct": 16.02
   },
   {
    "candidate": "AMANATIDIS, Jack",
    "party": "",
-   "votes": 228,
+   "votes": 234,
    "pct": 0.53
   },
   {
    "candidate": "YUAN, Melissa",
    "party": "",
-   "votes": 687,
-   "pct": 1.6
+   "votes": 707,
+   "pct": 1.59
   }
  ],
  "tcp": [
   {
    "candidate": "PULFORD, Adam",
    "party": "The Greens",
-   "votes": 31373,
-   "pct": 73.13
+   "votes": 32628,
+   "pct": 73.36
   },
   {
    "candidate": "STEGER, Gabe",
    "party": "Australian Labor Party",
-   "votes": 11527,
-   "pct": 26.87
+   "votes": 11848,
+   "pct": 26.64
   }
  ],
  "links": {

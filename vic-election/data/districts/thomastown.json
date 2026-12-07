@@ -3,14 +3,14 @@
  "name": "Thomastown",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/thomastown-district-results",
  "status": 200,
- "fetched_at": "2026-12-06T04:08:47+00:00",
+ "fetched_at": "2026-12-07T02:44:48+00:00",
  "title": "Thomastown election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 6 December 2026 15:00:14",
+ "last_updated": "Monday, 7 December 2026 13:30:13",
  "enrolment": 56190,
- "formal": 42203,
- "informal": 2290,
- "total_votes": 44493,
- "counted_pct": 79.18,
+ "formal": 42828,
+ "informal": 2332,
+ "total_votes": 45160,
+ "counted_pct": 80.37,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,52 +18,52 @@
   {
    "candidate": "RANCIE, Rob",
    "party": "Family First",
-   "votes": 1767,
-   "pct": 4.19
+   "votes": 1817,
+   "pct": 4.24
   },
   {
    "candidate": "STOJCEVSKI, Belinda",
    "party": "Liberal",
-   "votes": 11689,
-   "pct": 27.7
+   "votes": 11821,
+   "pct": 27.6
   },
   {
    "candidate": "ANTHONY, Nadia",
    "party": "One Nation Victoria",
-   "votes": 8858,
-   "pct": 20.99
+   "votes": 9020,
+   "pct": 21.06
   },
   {
    "candidate": "REDDY, Priya",
    "party": "Victorian Socialists",
-   "votes": 4293,
-   "pct": 10.17
+   "votes": 4335,
+   "pct": 10.12
   },
   {
    "candidate": "HALFPENNY, Bronwyn",
    "party": "Australian Labor Party",
-   "votes": 11131,
-   "pct": 26.37
+   "votes": 11261,
+   "pct": 26.29
   },
   {
    "candidate": "TREWELLA, Gavin",
    "party": "The Greens",
-   "votes": 4465,
-   "pct": 10.58
+   "votes": 4574,
+   "pct": 10.68
   }
  ],
  "tcp": [
   {
    "candidate": "STOJCEVSKI, Belinda",
    "party": "Liberal",
-   "votes": 22228,
-   "pct": 53.44
+   "votes": 22572,
+   "pct": 53.46
   },
   {
    "candidate": "HALFPENNY, Bronwyn",
    "party": "Australian Labor Party",
-   "votes": 19366,
-   "pct": 46.56
+   "votes": 19647,
+   "pct": 46.54
   }
  ],
  "links": {
@@ -85,25 +85,25 @@
    {
     "booth": "Total first preference votes",
     "values": {
-     "RANCIE, Rob Family First": 1767.0,
-     "STOJCEVSKI, Belinda Liberal": 11689.0,
-     "ANTHONY, Nadia One Nation Victoria": 8858.0,
-     "REDDY, Priya Victorian Socialists": 4293.0,
-     "HALFPENNY, Bronwyn Australian Labor Party": 11131.0,
-     "TREWELLA, Gavin The Greens": 4465.0,
-     "Informal votes": 2290.0,
-     "Total votes polled": 44493.0
+     "RANCIE, Rob Family First": 1817.0,
+     "STOJCEVSKI, Belinda Liberal": 11821.0,
+     "ANTHONY, Nadia One Nation Victoria": 9020.0,
+     "REDDY, Priya Victorian Socialists": 4335.0,
+     "HALFPENNY, Bronwyn Australian Labor Party": 11261.0,
+     "TREWELLA, Gavin The Greens": 4574.0,
+     "Informal votes": 2332.0,
+     "Total votes polled": 45160.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "RANCIE, Rob Family First": 4.19,
-     "STOJCEVSKI, Belinda Liberal": 27.7,
-     "ANTHONY, Nadia One Nation Victoria": 20.99,
-     "REDDY, Priya Victorian Socialists": 10.17,
-     "HALFPENNY, Bronwyn Australian Labor Party": 26.37,
-     "TREWELLA, Gavin The Greens": 10.58
+     "RANCIE, Rob Family First": 4.24,
+     "STOJCEVSKI, Belinda Liberal": 27.6,
+     "ANTHONY, Nadia One Nation Victoria": 21.06,
+     "REDDY, Priya Victorian Socialists": 10.12,
+     "HALFPENNY, Bronwyn Australian Labor Party": 26.29,
+     "TREWELLA, Gavin The Greens": 10.68
     }
    },
    {
@@ -390,27 +390,27 @@
    {
     "booth": "Other early votes",
     "values": {
-     "RANCIE, Rob Family First": 124.0,
-     "STOJCEVSKI, Belinda Liberal": 829.0,
-     "ANTHONY, Nadia One Nation Victoria": 597.0,
-     "REDDY, Priya Victorian Socialists": 185.0,
-     "HALFPENNY, Bronwyn Australian Labor Party": 634.0,
-     "TREWELLA, Gavin The Greens": 306.0,
-     "Informal votes": 132.0,
-     "Total votes polled": 2807.0
+     "RANCIE, Rob Family First": 174.0,
+     "STOJCEVSKI, Belinda Liberal": 961.0,
+     "ANTHONY, Nadia One Nation Victoria": 759.0,
+     "REDDY, Priya Victorian Socialists": 227.0,
+     "HALFPENNY, Bronwyn Australian Labor Party": 764.0,
+     "TREWELLA, Gavin The Greens": 415.0,
+     "Informal votes": 174.0,
+     "Total votes polled": 3474.0
     }
    },
    {
     "booth": "Early votes total",
     "values": {
-     "RANCIE, Rob Family First": 749.0,
-     "STOJCEVSKI, Belinda Liberal": 5535.0,
-     "ANTHONY, Nadia One Nation Victoria": 3887.0,
-     "REDDY, Priya Victorian Socialists": 1994.0,
-     "HALFPENNY, Bronwyn Australian Labor Party": 4854.0,
-     "TREWELLA, Gavin The Greens": 1910.0,
-     "Informal votes": 966.0,
-     "Total votes polled": 19895.0
+     "RANCIE, Rob Family First": 799.0,
+     "STOJCEVSKI, Belinda Liberal": 5667.0,
+     "ANTHONY, Nadia One Nation Victoria": 4049.0,
+     "REDDY, Priya Victorian Socialists": 2036.0,
+     "HALFPENNY, Bronwyn Australian Labor Party": 4984.0,
+     "TREWELLA, Gavin The Greens": 2019.0,
+     "Informal votes": 1008.0,
+     "Total votes polled": 20562.0
     }
    },
    {
@@ -496,18 +496,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "STOJCEVSKI, Belinda Liberal": 22228.0,
-     "HALFPENNY, Bronwyn Australian Labor Party": 19366.0,
+     "STOJCEVSKI, Belinda Liberal": 22572.0,
+     "HALFPENNY, Bronwyn Australian Labor Party": 19647.0,
      "Miss-sorts": 1.0,
-     "Informal votes": 2253.0,
-     "Total votes polled": 43848.0
+     "Informal votes": 2295.0,
+     "Total votes polled": 44515.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "STOJCEVSKI, Belinda Liberal": 53.44,
-     "HALFPENNY, Bronwyn Australian Labor Party": 46.56
+     "STOJCEVSKI, Belinda Liberal": 53.46,
+     "HALFPENNY, Bronwyn Australian Labor Party": 46.54
     }
    },
    {
@@ -731,21 +731,21 @@
    {
     "booth": "Other early votes",
     "values": {
-     "STOJCEVSKI, Belinda Liberal": 1554.0,
-     "HALFPENNY, Bronwyn Australian Labor Party": 1120.0,
+     "STOJCEVSKI, Belinda Liberal": 1898.0,
+     "HALFPENNY, Bronwyn Australian Labor Party": 1401.0,
      "Miss-sorts": 1.0,
-     "Informal votes": 132.0,
-     "Total votes polled": 2807.0
+     "Informal votes": 174.0,
+     "Total votes polled": 3474.0
     }
    },
    {
     "booth": "Early votes total",
     "values": {
-     "STOJCEVSKI, Belinda Liberal": 10384.0,
-     "HALFPENNY, Bronwyn Australian Labor Party": 8544.0,
+     "STOJCEVSKI, Belinda Liberal": 10728.0,
+     "HALFPENNY, Bronwyn Australian Labor Party": 8825.0,
      "Miss-sorts": 1.0,
-     "Informal votes": 966.0,
-     "Total votes polled": 19895.0
+     "Informal votes": 1008.0,
+     "Total votes polled": 20562.0
     }
    },
    {
