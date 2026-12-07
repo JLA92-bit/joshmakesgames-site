@@ -3,14 +3,14 @@
  "name": "Gippsland East",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/gippsland-east-district-results",
  "status": 200,
- "fetched_at": "2026-12-07T02:43:16+00:00",
+ "fetched_at": "2026-12-07T12:09:50+00:00",
  "title": "Gippsland East election results 2026 | Victorian Electoral Commission",
- "last_updated": "Monday, 7 December 2026 13:30:07",
+ "last_updated": "Monday, 7 December 2026 21:00:06",
  "enrolment": 51687,
- "formal": 44100,
- "informal": 2255,
- "total_votes": 46355,
- "counted_pct": 89.68,
+ "formal": 44233,
+ "informal": 2264,
+ "total_votes": 46497,
+ "counted_pct": 89.96,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,43 +18,43 @@
   {
    "candidate": "ESPESETH, Amy",
    "party": "Victorian Socialists",
-   "votes": 1330,
+   "votes": 1334,
    "pct": 3.02
   },
   {
    "candidate": "STEPHENS, Sonny",
    "party": "Australian Labor Party",
-   "votes": 3496,
+   "votes": 3509,
    "pct": 7.93
   },
   {
    "candidate": "MUNRO, Ash",
    "party": "The Greens",
-   "votes": 4124,
-   "pct": 9.35
+   "votes": 4142,
+   "pct": 9.36
   },
   {
    "candidate": "RENDELL, Gemma",
    "party": "The Nationals",
-   "votes": 17231,
-   "pct": 39.07
+   "votes": 17273,
+   "pct": 39.05
   },
   {
    "candidate": "WATERS, Alison",
    "party": "Family First",
-   "votes": 605,
+   "votes": 608,
    "pct": 1.37
   },
   {
    "candidate": "GOODMAN, Steve",
    "party": "One Nation Victoria",
-   "votes": 16186,
+   "votes": 16234,
    "pct": 36.7
   },
   {
    "candidate": "MUIR, Ricky",
    "party": "Shooters, Fishers and Farmers Party Victoria",
-   "votes": 1128,
+   "votes": 1133,
    "pct": 2.56
   }
  ],
@@ -62,14 +62,14 @@
   {
    "candidate": "RENDELL, Gemma",
    "party": "The Nationals",
-   "votes": 26104,
-   "pct": 59.19
+   "votes": 26185,
+   "pct": 59.2
   },
   {
    "candidate": "GOODMAN, Steve",
    "party": "One Nation Victoria",
-   "votes": 17996,
-   "pct": 40.81
+   "votes": 18048,
+   "pct": 40.8
   }
  ],
  "links": {
@@ -92,15 +92,15 @@
    {
     "booth": "Total first preference votes",
     "values": {
-     "ESPESETH, Amy Victorian Socialists": 1330.0,
-     "STEPHENS, Sonny Australian Labor Party": 3496.0,
-     "MUNRO, Ash The Greens": 4124.0,
-     "RENDELL, Gemma The Nationals": 17231.0,
-     "WATERS, Alison Family First": 605.0,
-     "GOODMAN, Steve One Nation Victoria": 16186.0,
-     "MUIR, Ricky Shooters, Fishers and Farmers Party Victoria": 1128.0,
-     "Informal votes": 2255.0,
-     "Total votes polled": 46355.0
+     "ESPESETH, Amy Victorian Socialists": 1334.0,
+     "STEPHENS, Sonny Australian Labor Party": 3509.0,
+     "MUNRO, Ash The Greens": 4142.0,
+     "RENDELL, Gemma The Nationals": 17273.0,
+     "WATERS, Alison Family First": 608.0,
+     "GOODMAN, Steve One Nation Victoria": 16234.0,
+     "MUIR, Ricky Shooters, Fishers and Farmers Party Victoria": 1133.0,
+     "Informal votes": 2264.0,
+     "Total votes polled": 46497.0
     }
    },
    {
@@ -108,8 +108,8 @@
     "values": {
      "ESPESETH, Amy Victorian Socialists": 3.02,
      "STEPHENS, Sonny Australian Labor Party": 7.93,
-     "MUNRO, Ash The Greens": 9.35,
-     "RENDELL, Gemma The Nationals": 39.07,
+     "MUNRO, Ash The Greens": 9.36,
+     "RENDELL, Gemma The Nationals": 39.05,
      "WATERS, Alison Family First": 1.37,
      "GOODMAN, Steve One Nation Victoria": 36.7,
      "MUIR, Ricky Shooters, Fishers and Farmers Party Victoria": 2.56
@@ -686,29 +686,29 @@
    {
     "booth": "Other early votes",
     "values": {
-     "ESPESETH, Amy Victorian Socialists": 37.0,
-     "STEPHENS, Sonny Australian Labor Party": 121.0,
-     "MUNRO, Ash The Greens": 150.0,
-     "RENDELL, Gemma The Nationals": 328.0,
-     "WATERS, Alison Family First": 25.0,
-     "GOODMAN, Steve One Nation Victoria": 397.0,
-     "MUIR, Ricky Shooters, Fishers and Farmers Party Victoria": 51.0,
-     "Informal votes": 64.0,
-     "Total votes polled": 1173.0
+     "ESPESETH, Amy Victorian Socialists": 41.0,
+     "STEPHENS, Sonny Australian Labor Party": 134.0,
+     "MUNRO, Ash The Greens": 168.0,
+     "RENDELL, Gemma The Nationals": 370.0,
+     "WATERS, Alison Family First": 28.0,
+     "GOODMAN, Steve One Nation Victoria": 445.0,
+     "MUIR, Ricky Shooters, Fishers and Farmers Party Victoria": 56.0,
+     "Informal votes": 73.0,
+     "Total votes polled": 1315.0
     }
    },
    {
     "booth": "Early votes total",
     "values": {
-     "ESPESETH, Amy Victorian Socialists": 654.0,
-     "STEPHENS, Sonny Australian Labor Party": 1883.0,
-     "MUNRO, Ash The Greens": 2046.0,
-     "RENDELL, Gemma The Nationals": 10178.0,
-     "WATERS, Alison Family First": 309.0,
-     "GOODMAN, Steve One Nation Victoria": 8756.0,
-     "MUIR, Ricky Shooters, Fishers and Farmers Party Victoria": 562.0,
-     "Informal votes": 1227.0,
-     "Total votes polled": 25615.0
+     "ESPESETH, Amy Victorian Socialists": 658.0,
+     "STEPHENS, Sonny Australian Labor Party": 1896.0,
+     "MUNRO, Ash The Greens": 2064.0,
+     "RENDELL, Gemma The Nationals": 10220.0,
+     "WATERS, Alison Family First": 312.0,
+     "GOODMAN, Steve One Nation Victoria": 8804.0,
+     "MUIR, Ricky Shooters, Fishers and Farmers Party Victoria": 567.0,
+     "Informal votes": 1236.0,
+     "Total votes polled": 25757.0
     }
    },
    {
@@ -799,18 +799,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "RENDELL, Gemma The Nationals": 26104.0,
-     "GOODMAN, Steve One Nation Victoria": 17996.0,
+     "RENDELL, Gemma The Nationals": 26185.0,
+     "GOODMAN, Steve One Nation Victoria": 18048.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 2255.0,
-     "Total votes polled": 46355.0
+     "Informal votes": 2264.0,
+     "Total votes polled": 46497.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "RENDELL, Gemma The Nationals": 59.19,
-     "GOODMAN, Steve One Nation Victoria": 40.81
+     "RENDELL, Gemma The Nationals": 59.2,
+     "GOODMAN, Steve One Nation Victoria": 40.8
     }
    },
    {
@@ -1224,21 +1224,21 @@
    {
     "booth": "Other early votes",
     "values": {
-     "RENDELL, Gemma The Nationals": 634.0,
-     "GOODMAN, Steve One Nation Victoria": 475.0,
+     "RENDELL, Gemma The Nationals": 715.0,
+     "GOODMAN, Steve One Nation Victoria": 527.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 64.0,
-     "Total votes polled": 1173.0
+     "Informal votes": 73.0,
+     "Total votes polled": 1315.0
     }
    },
    {
     "booth": "Early votes total",
     "values": {
-     "RENDELL, Gemma The Nationals": 14709.0,
-     "GOODMAN, Steve One Nation Victoria": 9679.0,
+     "RENDELL, Gemma The Nationals": 14790.0,
+     "GOODMAN, Steve One Nation Victoria": 9731.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 1227.0,
-     "Total votes polled": 25615.0
+     "Informal votes": 1236.0,
+     "Total votes polled": 25757.0
     }
    },
    {

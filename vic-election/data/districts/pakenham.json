@@ -3,14 +3,14 @@
  "name": "Pakenham",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/pakenham-district-results",
  "status": 200,
- "fetched_at": "2026-12-07T02:43:55+00:00",
+ "fetched_at": "2026-12-07T12:10:30+00:00",
  "title": "Pakenham election results 2026 | Victorian Electoral Commission",
- "last_updated": "Monday, 7 December 2026 13:30:11",
+ "last_updated": "Monday, 7 December 2026 21:00:11",
  "enrolment": 55910,
- "formal": 46729,
- "informal": 3415,
- "total_votes": 50144,
- "counted_pct": 89.69,
+ "formal": 47017,
+ "informal": 3449,
+ "total_votes": 50466,
+ "counted_pct": 90.26,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,61 +18,61 @@
   {
    "candidate": "HAMALAINEN, Jesse",
    "party": "Labour DLP",
-   "votes": 913,
-   "pct": 1.95
+   "votes": 924,
+   "pct": 1.97
   },
   {
    "candidate": "FRENCH, Raymond",
    "party": "",
-   "votes": 407,
+   "votes": 410,
    "pct": 0.87
   },
   {
    "candidate": "HANDS, Kate",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 690,
+   "votes": 694,
    "pct": 1.48
   },
   {
    "candidate": "OGDEN, Lucas",
    "party": "",
-   "votes": 513,
+   "votes": 515,
    "pct": 1.1
   },
   {
    "candidate": "GRIGG, Stephanie",
    "party": "Victorian Socialists",
-   "votes": 1044,
+   "votes": 1049,
    "pct": 2.23
   },
   {
    "candidate": "SOLIVEN, Alessandra",
    "party": "Australian Labor Party",
-   "votes": 6499,
+   "votes": 6538,
    "pct": 13.91
   },
   {
    "candidate": "DYSON, Radmila",
    "party": "Liberal",
-   "votes": 15209,
-   "pct": 32.55
+   "votes": 15285,
+   "pct": 32.51
   },
   {
    "candidate": "YAWARI, Nasser",
    "party": "The Greens",
-   "votes": 5823,
-   "pct": 12.46
+   "votes": 5861,
+   "pct": 12.47
   },
   {
    "candidate": "PICKERING, Warren",
    "party": "One Nation Victoria",
-   "votes": 15103,
-   "pct": 32.32
+   "votes": 15209,
+   "pct": 32.35
   },
   {
    "candidate": "DAVIES, Stephanie",
    "party": "",
-   "votes": 528,
+   "votes": 532,
    "pct": 1.13
   }
  ],
@@ -80,14 +80,14 @@
   {
    "candidate": "DYSON, Radmila",
    "party": "Liberal",
-   "votes": 28793,
-   "pct": 61.7
+   "votes": 28953,
+   "pct": 61.67
   },
   {
    "candidate": "PICKERING, Warren",
    "party": "One Nation Victoria",
-   "votes": 17871,
-   "pct": 38.3
+   "votes": 17999,
+   "pct": 38.33
   }
  ],
  "links": {
@@ -113,32 +113,32 @@
    {
     "booth": "Total first preference votes",
     "values": {
-     "HAMALAINEN, Jesse Labour DLP": 913.0,
-     "FRENCH, Raymond": 407.0,
-     "HANDS, Kate Libertarian (formerly Liberal Democrats)": 690.0,
-     "OGDEN, Lucas": 513.0,
-     "GRIGG, Stephanie Victorian Socialists": 1044.0,
-     "SOLIVEN, Alessandra Australian Labor Party": 6499.0,
-     "DYSON, Radmila Liberal": 15209.0,
-     "YAWARI, Nasser The Greens": 5823.0,
-     "PICKERING, Warren One Nation Victoria": 15103.0,
-     "DAVIES, Stephanie": 528.0,
-     "Informal votes": 3415.0,
-     "Total votes polled": 50144.0
+     "HAMALAINEN, Jesse Labour DLP": 924.0,
+     "FRENCH, Raymond": 410.0,
+     "HANDS, Kate Libertarian (formerly Liberal Democrats)": 694.0,
+     "OGDEN, Lucas": 515.0,
+     "GRIGG, Stephanie Victorian Socialists": 1049.0,
+     "SOLIVEN, Alessandra Australian Labor Party": 6538.0,
+     "DYSON, Radmila Liberal": 15285.0,
+     "YAWARI, Nasser The Greens": 5861.0,
+     "PICKERING, Warren One Nation Victoria": 15209.0,
+     "DAVIES, Stephanie": 532.0,
+     "Informal votes": 3449.0,
+     "Total votes polled": 50466.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "HAMALAINEN, Jesse Labour DLP": 1.95,
+     "HAMALAINEN, Jesse Labour DLP": 1.97,
      "FRENCH, Raymond": 0.87,
      "HANDS, Kate Libertarian (formerly Liberal Democrats)": 1.48,
      "OGDEN, Lucas": 1.1,
      "GRIGG, Stephanie Victorian Socialists": 2.23,
      "SOLIVEN, Alessandra Australian Labor Party": 13.91,
-     "DYSON, Radmila Liberal": 32.55,
-     "YAWARI, Nasser The Greens": 12.46,
-     "PICKERING, Warren One Nation Victoria": 32.32,
+     "DYSON, Radmila Liberal": 32.51,
+     "YAWARI, Nasser The Greens": 12.47,
+     "PICKERING, Warren One Nation Victoria": 32.35,
      "DAVIES, Stephanie": 1.13
     }
    },
@@ -510,35 +510,35 @@
    {
     "booth": "Other early votes",
     "values": {
-     "HAMALAINEN, Jesse Labour DLP": 61.0,
-     "FRENCH, Raymond": 23.0,
-     "HANDS, Kate Libertarian (formerly Liberal Democrats)": 33.0,
-     "OGDEN, Lucas": 18.0,
-     "GRIGG, Stephanie Victorian Socialists": 45.0,
-     "SOLIVEN, Alessandra Australian Labor Party": 230.0,
-     "DYSON, Radmila Liberal": 548.0,
-     "YAWARI, Nasser The Greens": 233.0,
-     "PICKERING, Warren One Nation Victoria": 532.0,
-     "DAVIES, Stephanie": 22.0,
-     "Informal votes": 189.0,
-     "Total votes polled": 1934.0
+     "HAMALAINEN, Jesse Labour DLP": 66.0,
+     "FRENCH, Raymond": 24.0,
+     "HANDS, Kate Libertarian (formerly Liberal Democrats)": 35.0,
+     "OGDEN, Lucas": 19.0,
+     "GRIGG, Stephanie Victorian Socialists": 50.0,
+     "SOLIVEN, Alessandra Australian Labor Party": 261.0,
+     "DYSON, Radmila Liberal": 610.0,
+     "YAWARI, Nasser The Greens": 264.0,
+     "PICKERING, Warren One Nation Victoria": 600.0,
+     "DAVIES, Stephanie": 24.0,
+     "Informal votes": 212.0,
+     "Total votes polled": 2165.0
     }
    },
    {
     "booth": "Early votes total",
     "values": {
-     "HAMALAINEN, Jesse Labour DLP": 548.0,
-     "FRENCH, Raymond": 207.0,
-     "HANDS, Kate Libertarian (formerly Liberal Democrats)": 416.0,
-     "OGDEN, Lucas": 227.0,
-     "GRIGG, Stephanie Victorian Socialists": 506.0,
-     "SOLIVEN, Alessandra Australian Labor Party": 3839.0,
-     "DYSON, Radmila Liberal": 9483.0,
-     "YAWARI, Nasser The Greens": 3306.0,
-     "PICKERING, Warren One Nation Victoria": 8777.0,
-     "DAVIES, Stephanie": 246.0,
-     "Informal votes": 1994.0,
-     "Total votes polled": 29549.0
+     "HAMALAINEN, Jesse Labour DLP": 553.0,
+     "FRENCH, Raymond": 208.0,
+     "HANDS, Kate Libertarian (formerly Liberal Democrats)": 418.0,
+     "OGDEN, Lucas": 228.0,
+     "GRIGG, Stephanie Victorian Socialists": 511.0,
+     "SOLIVEN, Alessandra Australian Labor Party": 3870.0,
+     "DYSON, Radmila Liberal": 9545.0,
+     "YAWARI, Nasser The Greens": 3337.0,
+     "PICKERING, Warren One Nation Victoria": 8845.0,
+     "DAVIES, Stephanie": 248.0,
+     "Informal votes": 2017.0,
+     "Total votes polled": 29780.0
     }
    },
    {
@@ -548,18 +548,18 @@
    {
     "booth": "Absent votes",
     "values": {
-     "HAMALAINEN, Jesse Labour DLP": 30.0,
-     "FRENCH, Raymond": 12.0,
-     "HANDS, Kate Libertarian (formerly Liberal Democrats)": 18.0,
-     "OGDEN, Lucas": 16.0,
+     "HAMALAINEN, Jesse Labour DLP": 36.0,
+     "FRENCH, Raymond": 14.0,
+     "HANDS, Kate Libertarian (formerly Liberal Democrats)": 20.0,
+     "OGDEN, Lucas": 17.0,
      "GRIGG, Stephanie Victorian Socialists": 33.0,
-     "SOLIVEN, Alessandra Australian Labor Party": 119.0,
-     "DYSON, Radmila Liberal": 240.0,
-     "YAWARI, Nasser The Greens": 168.0,
-     "PICKERING, Warren One Nation Victoria": 427.0,
-     "DAVIES, Stephanie": 12.0,
-     "Informal votes": 134.0,
-     "Total votes polled": 1209.0
+     "SOLIVEN, Alessandra Australian Labor Party": 127.0,
+     "DYSON, Radmila Liberal": 254.0,
+     "YAWARI, Nasser The Greens": 175.0,
+     "PICKERING, Warren One Nation Victoria": 465.0,
+     "DAVIES, Stephanie": 14.0,
+     "Informal votes": 145.0,
+     "Total votes polled": 1300.0
     }
    },
    {
@@ -616,18 +616,18 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "HAMALAINEN, Jesse Labour DLP": 141.0,
-     "FRENCH, Raymond": 108.0,
-     "HANDS, Kate Libertarian (formerly Liberal Democrats)": 106.0,
-     "OGDEN, Lucas": 120.0,
+     "HAMALAINEN, Jesse Labour DLP": 147.0,
+     "FRENCH, Raymond": 110.0,
+     "HANDS, Kate Libertarian (formerly Liberal Democrats)": 108.0,
+     "OGDEN, Lucas": 121.0,
      "GRIGG, Stephanie Victorian Socialists": 197.0,
-     "SOLIVEN, Alessandra Australian Labor Party": 1120.0,
-     "DYSON, Radmila Liberal": 2803.0,
-     "YAWARI, Nasser The Greens": 963.0,
-     "PICKERING, Warren One Nation Victoria": 2787.0,
-     "DAVIES, Stephanie": 154.0,
-     "Informal votes": 472.0,
-     "Total votes polled": 8971.0
+     "SOLIVEN, Alessandra Australian Labor Party": 1128.0,
+     "DYSON, Radmila Liberal": 2817.0,
+     "YAWARI, Nasser The Greens": 970.0,
+     "PICKERING, Warren One Nation Victoria": 2825.0,
+     "DAVIES, Stephanie": 156.0,
+     "Informal votes": 483.0,
+     "Total votes polled": 9062.0
     }
    }
   ]
@@ -644,18 +644,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "DYSON, Radmila Liberal": 28793.0,
-     "PICKERING, Warren One Nation Victoria": 17871.0,
+     "DYSON, Radmila Liberal": 28953.0,
+     "PICKERING, Warren One Nation Victoria": 17999.0,
      "Miss-sorts": 3.0,
-     "Informal votes": 3408.0,
-     "Total votes polled": 50075.0
+     "Informal votes": 3442.0,
+     "Total votes polled": 50397.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "DYSON, Radmila Liberal": 61.7,
-     "PICKERING, Warren One Nation Victoria": 38.3
+     "DYSON, Radmila Liberal": 61.67,
+     "PICKERING, Warren One Nation Victoria": 38.33
     }
    },
    {
@@ -879,21 +879,21 @@
    {
     "booth": "Other early votes",
     "values": {
-     "DYSON, Radmila Liberal": 1039.0,
-     "PICKERING, Warren One Nation Victoria": 644.0,
+     "DYSON, Radmila Liberal": 1166.0,
+     "PICKERING, Warren One Nation Victoria": 725.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 182.0,
-     "Total votes polled": 1865.0
+     "Informal votes": 205.0,
+     "Total votes polled": 2096.0
     }
    },
    {
     "booth": "Early votes total",
     "values": {
-     "DYSON, Radmila Liberal": 17266.0,
-     "PICKERING, Warren One Nation Victoria": 10227.0,
+     "DYSON, Radmila Liberal": 17393.0,
+     "PICKERING, Warren One Nation Victoria": 10308.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 1987.0,
-     "Total votes polled": 29480.0
+     "Informal votes": 2010.0,
+     "Total votes polled": 29711.0
     }
    },
    {
@@ -903,11 +903,11 @@
    {
     "booth": "Absent votes",
     "values": {
-     "DYSON, Radmila Liberal": 558.0,
-     "PICKERING, Warren One Nation Victoria": 514.0,
+     "DYSON, Radmila Liberal": 591.0,
+     "PICKERING, Warren One Nation Victoria": 561.0,
      "Miss-sorts": 3.0,
-     "Informal votes": 134.0,
-     "Total votes polled": 1209.0
+     "Informal votes": 145.0,
+     "Total votes polled": 1300.0
     }
    },
    {
@@ -943,11 +943,11 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "DYSON, Radmila Liberal": 5097.0,
-     "PICKERING, Warren One Nation Victoria": 3399.0,
+     "DYSON, Radmila Liberal": 5130.0,
+     "PICKERING, Warren One Nation Victoria": 3446.0,
      "Miss-sorts": 3.0,
-     "Informal votes": 472.0,
-     "Total votes polled": 8971.0
+     "Informal votes": 483.0,
+     "Total votes polled": 9062.0
     }
    }
   ]
