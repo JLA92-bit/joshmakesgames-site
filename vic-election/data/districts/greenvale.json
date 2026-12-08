@@ -3,14 +3,14 @@
  "name": "Greenvale",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/greenvale-district-results",
  "status": 200,
- "fetched_at": "2026-12-08T12:32:18+00:00",
+ "fetched_at": "2026-12-08T23:45:23+00:00",
  "title": "Greenvale election results 2026 | Victorian Electoral Commission",
- "last_updated": "Tuesday, 8 December 2026 21:00:07",
+ "last_updated": "Wednesday, 9 December 2026 10:30:06",
  "enrolment": 55541,
- "formal": 42459,
- "informal": 4534,
- "total_votes": 46993,
- "counted_pct": 84.61,
+ "formal": 44172,
+ "informal": 4749,
+ "total_votes": 48921,
+ "counted_pct": 88.08,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,62 +18,62 @@
   {
    "candidate": "SAID, Hassan",
    "party": "",
-   "votes": 2593,
-   "pct": 6.11
+   "votes": 2715,
+   "pct": 6.15
   },
   {
    "candidate": "SMELOV, Kirill",
    "party": "Victorian Socialists",
-   "votes": 2035,
-   "pct": 4.79
+   "votes": 2113,
+   "pct": 4.78
   },
   {
    "candidate": "MCGINNESS, Declan",
    "party": "The Greens",
-   "votes": 4549,
-   "pct": 10.71
+   "votes": 4760,
+   "pct": 10.78
   },
   {
    "candidate": "MOORE, Chris",
    "party": "One Nation Victoria",
-   "votes": 9908,
-   "pct": 23.34
+   "votes": 10321,
+   "pct": 23.37
   },
   {
    "candidate": "ZOUGHAIB, Yehya",
    "party": "",
-   "votes": 595,
-   "pct": 1.4
+   "votes": 631,
+   "pct": 1.43
   },
   {
    "candidate": "YOHANNA, Mazen",
    "party": "Citizens Party",
-   "votes": 1008,
-   "pct": 2.37
+   "votes": 1035,
+   "pct": 2.34
   },
   {
    "candidate": "TITHERIDGE, Michael",
    "party": "Family First",
-   "votes": 773,
-   "pct": 1.82
+   "votes": 795,
+   "pct": 1.8
   },
   {
    "candidate": "FURINA, Rosanna",
    "party": "Animal Justice Party",
-   "votes": 471,
-   "pct": 1.11
+   "votes": 495,
+   "pct": 1.12
   },
   {
    "candidate": "OVEREND, Jim",
    "party": "Liberal",
-   "votes": 10572,
-   "pct": 24.9
+   "votes": 11020,
+   "pct": 24.95
   },
   {
    "candidate": "WALTERS, Iwan",
    "party": "Australian Labor Party",
-   "votes": 9955,
-   "pct": 23.45
+   "votes": 10287,
+   "pct": 23.29
   }
  ],
  "links": {
@@ -98,33 +98,33 @@
    {
     "booth": "Total first preference votes",
     "values": {
-     "SAID, Hassan": 2593.0,
-     "SMELOV, Kirill Victorian Socialists": 2035.0,
-     "MCGINNESS, Declan The Greens": 4549.0,
-     "MOORE, Chris One Nation Victoria": 9908.0,
-     "ZOUGHAIB, Yehya": 595.0,
-     "YOHANNA, Mazen Citizens Party": 1008.0,
-     "TITHERIDGE, Michael Family First": 773.0,
-     "FURINA, Rosanna Animal Justice Party": 471.0,
-     "OVEREND, Jim Liberal": 10572.0,
-     "WALTERS, Iwan Australian Labor Party": 9955.0,
-     "Informal votes": 4534.0,
-     "Total votes polled": 46993.0
+     "SAID, Hassan": 2715.0,
+     "SMELOV, Kirill Victorian Socialists": 2113.0,
+     "MCGINNESS, Declan The Greens": 4760.0,
+     "MOORE, Chris One Nation Victoria": 10321.0,
+     "ZOUGHAIB, Yehya": 631.0,
+     "YOHANNA, Mazen Citizens Party": 1035.0,
+     "TITHERIDGE, Michael Family First": 795.0,
+     "FURINA, Rosanna Animal Justice Party": 495.0,
+     "OVEREND, Jim Liberal": 11020.0,
+     "WALTERS, Iwan Australian Labor Party": 10287.0,
+     "Informal votes": 4749.0,
+     "Total votes polled": 48921.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "SAID, Hassan": 6.11,
-     "SMELOV, Kirill Victorian Socialists": 4.79,
-     "MCGINNESS, Declan The Greens": 10.71,
-     "MOORE, Chris One Nation Victoria": 23.34,
-     "ZOUGHAIB, Yehya": 1.4,
-     "YOHANNA, Mazen Citizens Party": 2.37,
-     "TITHERIDGE, Michael Family First": 1.82,
-     "FURINA, Rosanna Animal Justice Party": 1.11,
-     "OVEREND, Jim Liberal": 24.9,
-     "WALTERS, Iwan Australian Labor Party": 23.45
+     "SAID, Hassan": 6.15,
+     "SMELOV, Kirill Victorian Socialists": 4.78,
+     "MCGINNESS, Declan The Greens": 10.78,
+     "MOORE, Chris One Nation Victoria": 23.37,
+     "ZOUGHAIB, Yehya": 1.43,
+     "YOHANNA, Mazen Citizens Party": 2.34,
+     "TITHERIDGE, Michael Family First": 1.8,
+     "FURINA, Rosanna Animal Justice Party": 1.12,
+     "OVEREND, Jim Liberal": 24.95,
+     "WALTERS, Iwan Australian Labor Party": 23.29
     }
    },
    {
@@ -478,35 +478,35 @@
    {
     "booth": "Other early votes",
     "values": {
-     "SAID, Hassan": 269.0,
-     "SMELOV, Kirill Victorian Socialists": 150.0,
-     "MCGINNESS, Declan The Greens": 462.0,
-     "MOORE, Chris One Nation Victoria": 920.0,
+     "SAID, Hassan": 270.0,
+     "SMELOV, Kirill Victorian Socialists": 151.0,
+     "MCGINNESS, Declan The Greens": 465.0,
+     "MOORE, Chris One Nation Victoria": 928.0,
      "ZOUGHAIB, Yehya": 55.0,
-     "YOHANNA, Mazen Citizens Party": 126.0,
-     "TITHERIDGE, Michael Family First": 86.0,
-     "FURINA, Rosanna Animal Justice Party": 51.0,
-     "OVEREND, Jim Liberal": 974.0,
-     "WALTERS, Iwan Australian Labor Party": 719.0,
-     "Informal votes": 495.0,
-     "Total votes polled": 4307.0
+     "YOHANNA, Mazen Citizens Party": 127.0,
+     "TITHERIDGE, Michael Family First": 87.0,
+     "FURINA, Rosanna Animal Justice Party": 53.0,
+     "OVEREND, Jim Liberal": 988.0,
+     "WALTERS, Iwan Australian Labor Party": 728.0,
+     "Informal votes": 499.0,
+     "Total votes polled": 4351.0
     }
    },
    {
     "booth": "Early votes total",
     "values": {
-     "SAID, Hassan": 1161.0,
-     "SMELOV, Kirill Victorian Socialists": 1125.0,
-     "MCGINNESS, Declan The Greens": 2112.0,
-     "MOORE, Chris One Nation Victoria": 5250.0,
+     "SAID, Hassan": 1162.0,
+     "SMELOV, Kirill Victorian Socialists": 1126.0,
+     "MCGINNESS, Declan The Greens": 2115.0,
+     "MOORE, Chris One Nation Victoria": 5258.0,
      "ZOUGHAIB, Yehya": 247.0,
-     "YOHANNA, Mazen Citizens Party": 617.0,
-     "TITHERIDGE, Michael Family First": 352.0,
-     "FURINA, Rosanna Animal Justice Party": 200.0,
-     "OVEREND, Jim Liberal": 5798.0,
-     "WALTERS, Iwan Australian Labor Party": 4840.0,
-     "Informal votes": 2513.0,
-     "Total votes polled": 24215.0
+     "YOHANNA, Mazen Citizens Party": 618.0,
+     "TITHERIDGE, Michael Family First": 353.0,
+     "FURINA, Rosanna Animal Justice Party": 202.0,
+     "OVEREND, Jim Liberal": 5812.0,
+     "WALTERS, Iwan Australian Labor Party": 4849.0,
+     "Informal votes": 2517.0,
+     "Total votes polled": 24259.0
     }
    },
    {
@@ -516,18 +516,18 @@
    {
     "booth": "Absent votes",
     "values": {
-     "SAID, Hassan": 68.0,
-     "SMELOV, Kirill Victorian Socialists": 35.0,
-     "MCGINNESS, Declan The Greens": 145.0,
-     "MOORE, Chris One Nation Victoria": 205.0,
-     "ZOUGHAIB, Yehya": 7.0,
-     "YOHANNA, Mazen Citizens Party": 18.0,
-     "TITHERIDGE, Michael Family First": 23.0,
-     "FURINA, Rosanna Animal Justice Party": 10.0,
-     "OVEREND, Jim Liberal": 174.0,
-     "WALTERS, Iwan Australian Labor Party": 145.0,
-     "Informal votes": 184.0,
-     "Total votes polled": 1014.0
+     "SAID, Hassan": 180.0,
+     "SMELOV, Kirill Victorian Socialists": 109.0,
+     "MCGINNESS, Declan The Greens": 342.0,
+     "MOORE, Chris One Nation Victoria": 598.0,
+     "ZOUGHAIB, Yehya": 40.0,
+     "YOHANNA, Mazen Citizens Party": 44.0,
+     "TITHERIDGE, Michael Family First": 42.0,
+     "FURINA, Rosanna Animal Justice Party": 32.0,
+     "OVEREND, Jim Liberal": 598.0,
+     "WALTERS, Iwan Australian Labor Party": 453.0,
+     "Informal votes": 392.0,
+     "Total votes polled": 2830.0
     }
    },
    {
@@ -567,35 +567,35 @@
    {
     "booth": "Provisional votes",
     "values": {
-     "SAID, Hassan": 18.0,
-     "SMELOV, Kirill Victorian Socialists": 8.0,
-     "MCGINNESS, Declan The Greens": 18.0,
-     "MOORE, Chris One Nation Victoria": 31.0,
-     "ZOUGHAIB, Yehya": 3.0,
+     "SAID, Hassan": 27.0,
+     "SMELOV, Kirill Victorian Socialists": 11.0,
+     "MCGINNESS, Declan The Greens": 29.0,
+     "MOORE, Chris One Nation Victoria": 43.0,
+     "ZOUGHAIB, Yehya": 6.0,
      "YOHANNA, Mazen Citizens Party": 15.0,
-     "TITHERIDGE, Michael Family First": 3.0,
+     "TITHERIDGE, Michael Family First": 5.0,
      "FURINA, Rosanna Animal Justice Party": 1.0,
-     "OVEREND, Jim Liberal": 46.0,
-     "WALTERS, Iwan Australian Labor Party": 40.0,
-     "Informal votes": 22.0,
-     "Total votes polled": 205.0
+     "OVEREND, Jim Liberal": 56.0,
+     "WALTERS, Iwan Australian Labor Party": 55.0,
+     "Informal votes": 25.0,
+     "Total votes polled": 273.0
     }
    },
    {
     "booth": "Declaration votes total",
     "values": {
-     "SAID, Hassan": 561.0,
-     "SMELOV, Kirill Victorian Socialists": 258.0,
-     "MCGINNESS, Declan The Greens": 1141.0,
-     "MOORE, Chris One Nation Victoria": 2552.0,
-     "ZOUGHAIB, Yehya": 112.0,
-     "YOHANNA, Mazen Citizens Party": 188.0,
-     "TITHERIDGE, Michael Family First": 241.0,
-     "FURINA, Rosanna Animal Justice Party": 160.0,
-     "OVEREND, Jim Liberal": 2690.0,
-     "WALTERS, Iwan Australian Labor Party": 2385.0,
-     "Informal votes": 636.0,
-     "Total votes polled": 10924.0
+     "SAID, Hassan": 682.0,
+     "SMELOV, Kirill Victorian Socialists": 335.0,
+     "MCGINNESS, Declan The Greens": 1349.0,
+     "MOORE, Chris One Nation Victoria": 2957.0,
+     "ZOUGHAIB, Yehya": 148.0,
+     "YOHANNA, Mazen Citizens Party": 214.0,
+     "TITHERIDGE, Michael Family First": 262.0,
+     "FURINA, Rosanna Animal Justice Party": 182.0,
+     "OVEREND, Jim Liberal": 3124.0,
+     "WALTERS, Iwan Australian Labor Party": 2708.0,
+     "Informal votes": 847.0,
+     "Total votes polled": 12808.0
     }
    }
   ]

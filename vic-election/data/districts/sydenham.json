@@ -3,14 +3,14 @@
  "name": "Sydenham",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/sydenham-district-results",
  "status": 200,
- "fetched_at": "2026-12-08T12:32:57+00:00",
+ "fetched_at": "2026-12-08T23:45:58+00:00",
  "title": "Sydenham election results 2026 | Victorian Electoral Commission",
- "last_updated": "Tuesday, 8 December 2026 21:00:14",
+ "last_updated": "Wednesday, 9 December 2026 10:45:15",
  "enrolment": 64794,
- "formal": 52737,
- "informal": 6133,
- "total_votes": 58870,
- "counted_pct": 90.86,
+ "formal": 52965,
+ "informal": 6186,
+ "total_votes": 59151,
+ "counted_pct": 91.29,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,73 +18,73 @@
   {
    "candidate": "VANDENBERG, Ashleigh",
    "party": "",
-   "votes": 1303,
-   "pct": 2.47
+   "votes": 1314,
+   "pct": 2.48
   },
   {
    "candidate": "CROES, Nancy G",
    "party": "Family First",
-   "votes": 1513,
-   "pct": 2.87
+   "votes": 1524,
+   "pct": 2.88
   },
   {
    "candidate": "LANKALA KENDERLA, Laxmi",
    "party": "The Republican",
-   "votes": 216,
-   "pct": 0.41
+   "votes": 221,
+   "pct": 0.42
   },
   {
    "candidate": "LANCASHIRE, Bruce",
    "party": "The West Party",
-   "votes": 520,
+   "votes": 522,
    "pct": 0.99
   },
   {
    "candidate": "KERR, Maria",
    "party": "",
-   "votes": 1224,
+   "votes": 1227,
    "pct": 2.32
   },
   {
    "candidate": "BAUCH, Joh",
    "party": "One Nation Victoria",
-   "votes": 13802,
-   "pct": 26.17
+   "votes": 13849,
+   "pct": 26.15
   },
   {
    "candidate": "MOUSSI, Nathalie",
    "party": "Liberal",
-   "votes": 15127,
-   "pct": 28.68
+   "votes": 15179,
+   "pct": 28.66
   },
   {
    "candidate": "SINCLAIR, Brandon",
    "party": "Labour DLP",
-   "votes": 694,
-   "pct": 1.32
+   "votes": 705,
+   "pct": 1.33
   },
   {
    "candidate": "POON, Bruce",
    "party": "Animal Justice Party",
-   "votes": 653,
+   "votes": 656,
    "pct": 1.24
   },
   {
    "candidate": "RASIC, Uros",
    "party": "Australian Labor Party",
-   "votes": 10805,
-   "pct": 20.49
+   "votes": 10863,
+   "pct": 20.51
   },
   {
    "candidate": "JANE, Maggie",
    "party": "The Greens",
-   "votes": 5056,
-   "pct": 9.59
+   "votes": 5074,
+   "pct": 9.58
   },
   {
    "candidate": "KHAN, Shania",
    "party": "Victorian Socialists",
-   "votes": 1824,
+   "votes": 1831,
    "pct": 3.46
   }
  ],
@@ -92,14 +92,14 @@
   {
    "candidate": "MOUSSI, Nathalie",
    "party": "Liberal",
-   "votes": 32929,
-   "pct": 62.45
+   "votes": 33050,
+   "pct": 62.41
   },
   {
    "candidate": "RASIC, Uros",
    "party": "Australian Labor Party",
-   "votes": 19797,
-   "pct": 37.55
+   "votes": 19903,
+   "pct": 37.59
   }
  ],
  "links": {
@@ -127,36 +127,36 @@
    {
     "booth": "Total first preference votes",
     "values": {
-     "VANDENBERG, Ashleigh": 1303.0,
-     "CROES, Nancy G Family First": 1513.0,
-     "LANKALA KENDERLA, Laxmi The Republican": 216.0,
-     "LANCASHIRE, Bruce The West Party": 520.0,
-     "KERR, Maria": 1224.0,
-     "BAUCH, Joh One Nation Victoria": 13802.0,
-     "MOUSSI, Nathalie Liberal": 15127.0,
-     "SINCLAIR, Brandon Labour DLP": 694.0,
-     "POON, Bruce Animal Justice Party": 653.0,
-     "RASIC, Uros Australian Labor Party": 10805.0,
-     "JANE, Maggie The Greens": 5056.0,
-     "KHAN, Shania Victorian Socialists": 1824.0,
-     "Informal votes": 6133.0,
-     "Total votes polled": 58870.0
+     "VANDENBERG, Ashleigh": 1314.0,
+     "CROES, Nancy G Family First": 1524.0,
+     "LANKALA KENDERLA, Laxmi The Republican": 221.0,
+     "LANCASHIRE, Bruce The West Party": 522.0,
+     "KERR, Maria": 1227.0,
+     "BAUCH, Joh One Nation Victoria": 13849.0,
+     "MOUSSI, Nathalie Liberal": 15179.0,
+     "SINCLAIR, Brandon Labour DLP": 705.0,
+     "POON, Bruce Animal Justice Party": 656.0,
+     "RASIC, Uros Australian Labor Party": 10863.0,
+     "JANE, Maggie The Greens": 5074.0,
+     "KHAN, Shania Victorian Socialists": 1831.0,
+     "Informal votes": 6186.0,
+     "Total votes polled": 59151.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "VANDENBERG, Ashleigh": 2.47,
-     "CROES, Nancy G Family First": 2.87,
-     "LANKALA KENDERLA, Laxmi The Republican": 0.41,
+     "VANDENBERG, Ashleigh": 2.48,
+     "CROES, Nancy G Family First": 2.88,
+     "LANKALA KENDERLA, Laxmi The Republican": 0.42,
      "LANCASHIRE, Bruce The West Party": 0.99,
      "KERR, Maria": 2.32,
-     "BAUCH, Joh One Nation Victoria": 26.17,
-     "MOUSSI, Nathalie Liberal": 28.68,
-     "SINCLAIR, Brandon Labour DLP": 1.32,
+     "BAUCH, Joh One Nation Victoria": 26.15,
+     "MOUSSI, Nathalie Liberal": 28.66,
+     "SINCLAIR, Brandon Labour DLP": 1.33,
      "POON, Bruce Animal Justice Party": 1.24,
-     "RASIC, Uros Australian Labor Party": 20.49,
-     "JANE, Maggie The Greens": 9.59,
+     "RASIC, Uros Australian Labor Party": 20.51,
+     "JANE, Maggie The Greens": 9.58,
      "KHAN, Shania Victorian Socialists": 3.46
     }
    },
@@ -556,14 +556,14 @@
      "LANKALA KENDERLA, Laxmi The Republican": 19.0,
      "LANCASHIRE, Bruce The West Party": 96.0,
      "KERR, Maria": 176.0,
-     "BAUCH, Joh One Nation Victoria": 2079.0,
-     "MOUSSI, Nathalie Liberal": 2169.0,
+     "BAUCH, Joh One Nation Victoria": 2080.0,
+     "MOUSSI, Nathalie Liberal": 2167.0,
      "SINCLAIR, Brandon Labour DLP": 79.0,
      "POON, Bruce Animal Justice Party": 80.0,
      "RASIC, Uros Australian Labor Party": 1335.0,
      "JANE, Maggie The Greens": 638.0,
      "KHAN, Shania Victorian Socialists": 303.0,
-     "Informal votes": 639.0,
+     "Informal votes": 640.0,
      "Total votes polled": 8031.0
     }
    },
@@ -589,39 +589,39 @@
    {
     "booth": "Other early votes",
     "values": {
-     "VANDENBERG, Ashleigh": 132.0,
-     "CROES, Nancy G Family First": 149.0,
-     "LANKALA KENDERLA, Laxmi The Republican": 29.0,
-     "LANCASHIRE, Bruce The West Party": 49.0,
-     "KERR, Maria": 118.0,
-     "BAUCH, Joh One Nation Victoria": 1528.0,
-     "MOUSSI, Nathalie Liberal": 1740.0,
-     "SINCLAIR, Brandon Labour DLP": 98.0,
-     "POON, Bruce Animal Justice Party": 61.0,
-     "RASIC, Uros Australian Labor Party": 952.0,
-     "JANE, Maggie The Greens": 571.0,
-     "KHAN, Shania Victorian Socialists": 177.0,
-     "Informal votes": 740.0,
-     "Total votes polled": 6344.0
+     "VANDENBERG, Ashleigh": 143.0,
+     "CROES, Nancy G Family First": 160.0,
+     "LANKALA KENDERLA, Laxmi The Republican": 34.0,
+     "LANCASHIRE, Bruce The West Party": 51.0,
+     "KERR, Maria": 121.0,
+     "BAUCH, Joh One Nation Victoria": 1574.0,
+     "MOUSSI, Nathalie Liberal": 1794.0,
+     "SINCLAIR, Brandon Labour DLP": 109.0,
+     "POON, Bruce Animal Justice Party": 64.0,
+     "RASIC, Uros Australian Labor Party": 1010.0,
+     "JANE, Maggie The Greens": 589.0,
+     "KHAN, Shania Victorian Socialists": 184.0,
+     "Informal votes": 792.0,
+     "Total votes polled": 6625.0
     }
    },
    {
     "booth": "Early votes total",
     "values": {
-     "VANDENBERG, Ashleigh": 791.0,
-     "CROES, Nancy G Family First": 865.0,
-     "LANKALA KENDERLA, Laxmi The Republican": 146.0,
-     "LANCASHIRE, Bruce The West Party": 324.0,
-     "KERR, Maria": 679.0,
-     "BAUCH, Joh One Nation Victoria": 7654.0,
-     "MOUSSI, Nathalie Liberal": 8799.0,
-     "SINCLAIR, Brandon Labour DLP": 423.0,
-     "POON, Bruce Animal Justice Party": 297.0,
-     "RASIC, Uros Australian Labor Party": 6295.0,
-     "JANE, Maggie The Greens": 2669.0,
-     "KHAN, Shania Victorian Socialists": 1028.0,
-     "Informal votes": 3903.0,
-     "Total votes polled": 33873.0
+     "VANDENBERG, Ashleigh": 802.0,
+     "CROES, Nancy G Family First": 876.0,
+     "LANKALA KENDERLA, Laxmi The Republican": 151.0,
+     "LANCASHIRE, Bruce The West Party": 326.0,
+     "KERR, Maria": 682.0,
+     "BAUCH, Joh One Nation Victoria": 7701.0,
+     "MOUSSI, Nathalie Liberal": 8851.0,
+     "SINCLAIR, Brandon Labour DLP": 434.0,
+     "POON, Bruce Animal Justice Party": 300.0,
+     "RASIC, Uros Australian Labor Party": 6353.0,
+     "JANE, Maggie The Greens": 2687.0,
+     "KHAN, Shania Victorian Socialists": 1035.0,
+     "Informal votes": 3956.0,
+     "Total votes polled": 34154.0
     }
    },
    {
@@ -737,18 +737,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "MOUSSI, Nathalie Liberal": 32929.0,
-     "RASIC, Uros Australian Labor Party": 19797.0,
-     "Miss-sorts": 11.0,
-     "Informal votes": 6133.0,
-     "Total votes polled": 58870.0
+     "MOUSSI, Nathalie Liberal": 33050.0,
+     "RASIC, Uros Australian Labor Party": 19903.0,
+     "Miss-sorts": 12.0,
+     "Informal votes": 6186.0,
+     "Total votes polled": 59151.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "MOUSSI, Nathalie Liberal": 62.45,
-     "RASIC, Uros Australian Labor Party": 37.55
+     "MOUSSI, Nathalie Liberal": 62.41,
+     "RASIC, Uros Australian Labor Party": 37.59
     }
    },
    {
@@ -962,10 +962,10 @@
    {
     "booth": "Sydenham - EVC 2",
     "values": {
-     "MOUSSI, Nathalie Liberal": 4870.0,
+     "MOUSSI, Nathalie Liberal": 4868.0,
      "RASIC, Uros Australian Labor Party": 2522.0,
-     "Miss-sorts": 0.0,
-     "Informal votes": 639.0,
+     "Miss-sorts": 1.0,
+     "Informal votes": 640.0,
      "Total votes polled": 8031.0
     }
    },
@@ -982,21 +982,21 @@
    {
     "booth": "Other early votes",
     "values": {
-     "MOUSSI, Nathalie Liberal": 3713.0,
-     "RASIC, Uros Australian Labor Party": 1884.0,
+     "MOUSSI, Nathalie Liberal": 3836.0,
+     "RASIC, Uros Australian Labor Party": 1990.0,
      "Miss-sorts": 7.0,
-     "Informal votes": 740.0,
-     "Total votes polled": 6344.0
+     "Informal votes": 792.0,
+     "Total votes polled": 6625.0
     }
    },
    {
     "booth": "Early votes total",
     "values": {
-     "MOUSSI, Nathalie Liberal": 18805.0,
-     "RASIC, Uros Australian Labor Party": 11156.0,
-     "Miss-sorts": 9.0,
-     "Informal votes": 3903.0,
-     "Total votes polled": 33873.0
+     "MOUSSI, Nathalie Liberal": 18926.0,
+     "RASIC, Uros Australian Labor Party": 11262.0,
+     "Miss-sorts": 10.0,
+     "Informal votes": 3956.0,
+     "Total votes polled": 34154.0
     }
    },
    {

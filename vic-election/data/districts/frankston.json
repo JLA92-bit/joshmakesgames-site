@@ -3,14 +3,14 @@
  "name": "Frankston",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/frankston-district-results",
  "status": 200,
- "fetched_at": "2026-12-07T12:11:03+00:00",
+ "fetched_at": "2026-12-08T23:46:13+00:00",
  "title": "Frankston election results 2026 | Victorian Electoral Commission",
- "last_updated": "Monday, 7 December 2026 21:00:04",
+ "last_updated": "Wednesday, 9 December 2026 10:45:06",
  "enrolment": 51237,
- "formal": 41711,
- "informal": 3070,
- "total_votes": 44781,
- "counted_pct": 87.4,
+ "formal": 42415,
+ "informal": 3153,
+ "total_votes": 45568,
+ "counted_pct": 88.94,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,81 +18,81 @@
   {
    "candidate": "KNIPE, Jeff",
    "party": "Legalise Cannabis Victoria",
-   "votes": 1722,
-   "pct": 4.13
+   "votes": 1774,
+   "pct": 4.18
   },
   {
    "candidate": "KELSALL, Henry",
    "party": "",
-   "votes": 272,
+   "votes": 277,
    "pct": 0.65
   },
   {
    "candidate": "BARRY, Nicola",
    "party": "",
-   "votes": 175,
-   "pct": 0.42
+   "votes": 181,
+   "pct": 0.43
   },
   {
    "candidate": "NICHOLES, Peter",
    "party": "Family First",
-   "votes": 643,
+   "votes": 654,
    "pct": 1.54
   },
   {
    "candidate": "EDBROOKE, Paul",
    "party": "Australian Labor Party",
-   "votes": 8046,
-   "pct": 19.29
+   "votes": 8124,
+   "pct": 19.15
   },
   {
    "candidate": "ABRAHAM, Chrysten",
    "party": "",
-   "votes": 862,
-   "pct": 2.07
+   "votes": 868,
+   "pct": 2.05
   },
   {
    "candidate": "AMBRY, Bree",
    "party": "Liberal",
-   "votes": 12823,
-   "pct": 30.74
+   "votes": 12985,
+   "pct": 30.61
   },
   {
    "candidate": "STAFFORD, Paul",
    "party": "One Nation Victoria",
-   "votes": 8751,
-   "pct": 20.98
+   "votes": 8947,
+   "pct": 21.09
   },
   {
    "candidate": "HARMAN, Julie",
    "party": "Animal Justice Party",
-   "votes": 800,
-   "pct": 1.92
+   "votes": 812,
+   "pct": 1.91
   },
   {
    "candidate": "GOULAS, Katie",
    "party": "The Greens",
-   "votes": 6369,
-   "pct": 15.27
+   "votes": 6518,
+   "pct": 15.37
   },
   {
    "candidate": "CHEESEMAN, Andrew",
    "party": "Victorian Socialists",
-   "votes": 1248,
-   "pct": 2.99
+   "votes": 1275,
+   "pct": 3.01
   }
  ],
  "tcp": [
   {
    "candidate": "EDBROOKE, Paul",
    "party": "Australian Labor Party",
-   "votes": 17543,
+   "votes": 17860,
    "pct": 42.06
   },
   {
    "candidate": "AMBRY, Bree",
    "party": "Liberal",
-   "votes": 24168,
+   "votes": 24606,
    "pct": 57.94
   }
  ],
