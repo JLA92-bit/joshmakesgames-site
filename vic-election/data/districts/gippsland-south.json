@@ -3,14 +3,14 @@
  "name": "Gippsland South",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/gippsland-south-district-results",
  "status": 200,
- "fetched_at": "2026-12-07T02:44:28+00:00",
+ "fetched_at": "2026-12-08T12:33:16+00:00",
  "title": "Gippsland South election results 2026 | Victorian Electoral Commission",
- "last_updated": "Monday, 7 December 2026 13:30:07",
+ "last_updated": "Tuesday, 8 December 2026 21:00:07",
  "enrolment": 50953,
- "formal": 44289,
- "informal": 2602,
- "total_votes": 46891,
- "counted_pct": 92.03,
+ "formal": 44198,
+ "informal": 2587,
+ "total_votes": 46785,
+ "counted_pct": 91.82,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,20 +18,20 @@
   {
    "candidate": "BARRY-MACAULAY, Amy",
    "party": "Australian Labor Party",
-   "votes": 4819,
+   "votes": 4808,
    "pct": 10.88
   },
   {
    "candidate": "McAULIFFE, Jessica",
    "party": "Animal Justice Party",
-   "votes": 969,
-   "pct": 2.19
+   "votes": 962,
+   "pct": 2.18
   },
   {
    "candidate": "O'BRIEN, Danny",
    "party": "The Nationals",
-   "votes": 17065,
-   "pct": 38.53
+   "votes": 17021,
+   "pct": 38.51
   },
   {
    "candidate": "SCHUHMANN, Phillip",
@@ -42,34 +42,34 @@
   {
    "candidate": "EVANS, Zave",
    "party": "The Greens",
-   "votes": 4655,
+   "votes": 4646,
    "pct": 10.51
   },
   {
    "candidate": "McGENNISKEN, Lachie",
    "party": "Victorian Socialists",
    "votes": 755,
-   "pct": 1.7
+   "pct": 1.71
   },
   {
    "candidate": "WILKIE, Bianca",
    "party": "One Nation Victoria",
-   "votes": 15512,
-   "pct": 35.02
+   "votes": 15492,
+   "pct": 35.05
   }
  ],
  "tcp": [
   {
    "candidate": "O'BRIEN, Danny",
    "party": "The Nationals",
-   "votes": 27114,
-   "pct": 61.73
+   "votes": 27274,
+   "pct": 61.71
   },
   {
    "candidate": "WILKIE, Bianca",
    "party": "One Nation Victoria",
-   "votes": 16808,
-   "pct": 38.27
+   "votes": 16924,
+   "pct": 38.29
   }
  ],
  "links": {

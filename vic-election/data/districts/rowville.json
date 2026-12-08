@@ -3,14 +3,14 @@
  "name": "Rowville",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/rowville-district-results",
  "status": 200,
- "fetched_at": "2026-12-07T02:44:46+00:00",
+ "fetched_at": "2026-12-08T12:33:30+00:00",
  "title": "Rowville election results 2026 | Victorian Electoral Commission",
- "last_updated": "Monday, 7 December 2026 13:30:11",
+ "last_updated": "Tuesday, 8 December 2026 21:00:13",
  "enrolment": 50564,
- "formal": 44757,
- "informal": 2075,
- "total_votes": 46832,
- "counted_pct": 92.62,
+ "formal": 44937,
+ "informal": 2090,
+ "total_votes": 47027,
+ "counted_pct": 93.0,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,58 +18,58 @@
   {
    "candidate": "MASSEY, David",
    "party": "The Greens",
-   "votes": 5428,
+   "votes": 5452,
    "pct": 12.13
   },
   {
    "candidate": "WILLIAMS, Max",
    "party": "Liberal",
-   "votes": 21913,
-   "pct": 48.96
+   "votes": 21978,
+   "pct": 48.91
   },
   {
    "candidate": "DOBRZYNSKI, Fiona",
    "party": "Family First",
-   "votes": 1200,
-   "pct": 2.68
+   "votes": 1202,
+   "pct": 2.67
   },
   {
    "candidate": "SHAHBAZ, Muhammad",
    "party": "Australian Labor Party",
-   "votes": 6755,
-   "pct": 15.09
+   "votes": 6798,
+   "pct": 15.13
   },
   {
    "candidate": "WATT, Bradley",
    "party": "One Nation Victoria",
-   "votes": 8050,
-   "pct": 17.99
+   "votes": 8087,
+   "pct": 18.0
   },
   {
    "candidate": "ROBSON, Scott",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 359,
+   "votes": 361,
    "pct": 0.8
   },
   {
    "candidate": "HIEMSTRA, Lars",
    "party": "Victorian Socialists",
-   "votes": 1052,
-   "pct": 2.35
+   "votes": 1059,
+   "pct": 2.36
   }
  ],
  "tcp": [
   {
    "candidate": "WILLIAMS, Max",
    "party": "Liberal",
-   "votes": 32425,
-   "pct": 72.45
+   "votes": 32534,
+   "pct": 72.4
   },
   {
    "candidate": "SHAHBAZ, Muhammad",
    "party": "Australian Labor Party",
-   "votes": 12332,
-   "pct": 27.55
+   "votes": 12403,
+   "pct": 27.6
   }
  ],
  "links": {

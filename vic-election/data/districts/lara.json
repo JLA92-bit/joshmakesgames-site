@@ -3,14 +3,14 @@
  "name": "Lara",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/lara-district-results",
  "status": 200,
- "fetched_at": "2026-12-08T01:54:31+00:00",
+ "fetched_at": "2026-12-08T12:32:27+00:00",
  "title": "Lara election results 2026 | Victorian Electoral Commission",
- "last_updated": "Tuesday, 8 December 2026 12:45:07",
+ "last_updated": "Tuesday, 8 December 2026 21:00:07",
  "enrolment": 51659,
- "formal": 42996,
- "informal": 3191,
- "total_votes": 46187,
- "counted_pct": 89.41,
+ "formal": 43081,
+ "informal": 3137,
+ "total_votes": 46218,
+ "counted_pct": 89.47,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,63 +18,63 @@
   {
    "candidate": "HATHWAY, Sarah",
    "party": "Socialist Alliance",
-   "votes": 1261,
+   "votes": 1263,
    "pct": 2.93
   },
   {
    "candidate": "LONG, Samantha",
    "party": "Animal Justice Party",
-   "votes": 946,
+   "votes": 947,
    "pct": 2.2
   },
   {
    "candidate": "UWIZEYIMANA, Tina",
    "party": "Family First",
-   "votes": 1007,
+   "votes": 1009,
    "pct": 2.34
   },
   {
    "candidate": "SLATER, Theresa",
    "party": "The Greens",
-   "votes": 5476,
+   "votes": 5490,
    "pct": 12.74
   },
   {
    "candidate": "SPYROS, Steven",
    "party": "One Nation Victoria",
-   "votes": 13342,
+   "votes": 13368,
    "pct": 31.03
   },
   {
    "candidate": "RANDALL, Oliver",
    "party": "Victorian Socialists",
-   "votes": 736,
+   "votes": 737,
    "pct": 1.71
   },
   {
    "candidate": "GEORGE, Ella",
    "party": "Australian Labor Party",
-   "votes": 11358,
-   "pct": 26.42
+   "votes": 11377,
+   "pct": 26.41
   },
   {
    "candidate": "BEDDOE, Tim",
    "party": "Liberal",
-   "votes": 8870,
-   "pct": 20.63
+   "votes": 8890,
+   "pct": 20.64
   }
  ],
  "tcp": [
   {
    "candidate": "SPYROS, Steven",
    "party": "One Nation Victoria",
-   "votes": 22867,
+   "votes": 22915,
    "pct": 53.18
   },
   {
    "candidate": "GEORGE, Ella",
    "party": "Australian Labor Party",
-   "votes": 20134,
+   "votes": 20171,
    "pct": 46.82
   }
  ],
@@ -99,16 +99,16 @@
    {
     "booth": "Total first preference votes",
     "values": {
-     "HATHWAY, Sarah Socialist Alliance": 1261.0,
-     "LONG, Samantha Animal Justice Party": 946.0,
-     "UWIZEYIMANA, Tina Family First": 1007.0,
-     "SLATER, Theresa The Greens": 5476.0,
-     "SPYROS, Steven One Nation Victoria": 13342.0,
-     "RANDALL, Oliver Victorian Socialists": 736.0,
-     "GEORGE, Ella Australian Labor Party": 11358.0,
-     "BEDDOE, Tim Liberal": 8870.0,
-     "Informal votes": 3191.0,
-     "Total votes polled": 46187.0
+     "HATHWAY, Sarah Socialist Alliance": 1263.0,
+     "LONG, Samantha Animal Justice Party": 947.0,
+     "UWIZEYIMANA, Tina Family First": 1009.0,
+     "SLATER, Theresa The Greens": 5490.0,
+     "SPYROS, Steven One Nation Victoria": 13368.0,
+     "RANDALL, Oliver Victorian Socialists": 737.0,
+     "GEORGE, Ella Australian Labor Party": 11377.0,
+     "BEDDOE, Tim Liberal": 8890.0,
+     "Informal votes": 3137.0,
+     "Total votes polled": 46218.0
     }
    },
    {
@@ -120,8 +120,8 @@
      "SLATER, Theresa The Greens": 12.74,
      "SPYROS, Steven One Nation Victoria": 31.03,
      "RANDALL, Oliver Victorian Socialists": 1.71,
-     "GEORGE, Ella Australian Labor Party": 26.42,
-     "BEDDOE, Tim Liberal": 20.63
+     "GEORGE, Ella Australian Labor Party": 26.41,
+     "BEDDOE, Tim Liberal": 20.64
     }
    },
    {
@@ -149,13 +149,13 @@
      "HATHWAY, Sarah Socialist Alliance": 13.0,
      "LONG, Samantha Animal Justice Party": 4.0,
      "UWIZEYIMANA, Tina Family First": 13.0,
-     "SLATER, Theresa The Greens": 50.0,
+     "SLATER, Theresa The Greens": 51.0,
      "SPYROS, Steven One Nation Victoria": 134.0,
      "RANDALL, Oliver Victorian Socialists": 9.0,
      "GEORGE, Ella Australian Labor Party": 97.0,
      "BEDDOE, Tim Liberal": 84.0,
      "Informal votes": 27.0,
-     "Total votes polled": 431.0
+     "Total votes polled": 432.0
     }
    },
    {
@@ -259,8 +259,8 @@
      "RANDALL, Oliver Victorian Socialists": 10.0,
      "GEORGE, Ella Australian Labor Party": 63.0,
      "BEDDOE, Tim Liberal": 71.0,
-     "Informal votes": 11.0,
-     "Total votes polled": 320.0
+     "Informal votes": 12.0,
+     "Total votes polled": 321.0
     }
    },
    {
@@ -313,12 +313,12 @@
     "values": {
      "HATHWAY, Sarah Socialist Alliance": 7.0,
      "LONG, Samantha Animal Justice Party": 12.0,
-     "UWIZEYIMANA, Tina Family First": 23.0,
+     "UWIZEYIMANA, Tina Family First": 24.0,
      "SLATER, Theresa The Greens": 67.0,
      "SPYROS, Steven One Nation Victoria": 155.0,
      "RANDALL, Oliver Victorian Socialists": 13.0,
      "GEORGE, Ella Australian Labor Party": 148.0,
-     "BEDDOE, Tim Liberal": 79.0,
+     "BEDDOE, Tim Liberal": 78.0,
      "Informal votes": 19.0,
      "Total votes polled": 523.0
     }
@@ -433,14 +433,14 @@
     "values": {
      "HATHWAY, Sarah Socialist Alliance": 415.0,
      "LONG, Samantha Animal Justice Party": 277.0,
-     "UWIZEYIMANA, Tina Family First": 341.0,
-     "SLATER, Theresa The Greens": 1796.0,
+     "UWIZEYIMANA, Tina Family First": 342.0,
+     "SLATER, Theresa The Greens": 1797.0,
      "SPYROS, Steven One Nation Victoria": 3902.0,
      "RANDALL, Oliver Victorian Socialists": 255.0,
      "GEORGE, Ella Australian Labor Party": 3297.0,
-     "BEDDOE, Tim Liberal": 2106.0,
-     "Informal votes": 1040.0,
-     "Total votes polled": 13429.0
+     "BEDDOE, Tim Liberal": 2105.0,
+     "Informal votes": 1041.0,
+     "Total votes polled": 13431.0
     }
    },
    {
@@ -468,13 +468,13 @@
      "HATHWAY, Sarah Socialist Alliance": 146.0,
      "LONG, Samantha Animal Justice Party": 122.0,
      "UWIZEYIMANA, Tina Family First": 134.0,
-     "SLATER, Theresa The Greens": 755.0,
-     "SPYROS, Steven One Nation Victoria": 2819.0,
+     "SLATER, Theresa The Greens": 754.0,
+     "SPYROS, Steven One Nation Victoria": 2820.0,
      "RANDALL, Oliver Victorian Socialists": 92.0,
-     "GEORGE, Ella Australian Labor Party": 1727.0,
-     "BEDDOE, Tim Liberal": 1805.0,
-     "Informal votes": 503.0,
-     "Total votes polled": 8103.0
+     "GEORGE, Ella Australian Labor Party": 1726.0,
+     "BEDDOE, Tim Liberal": 1809.0,
+     "Informal votes": 448.0,
+     "Total votes polled": 8051.0
     }
    },
    {
@@ -543,13 +543,13 @@
      "HATHWAY, Sarah Socialist Alliance": 694.0,
      "LONG, Samantha Animal Justice Party": 457.0,
      "UWIZEYIMANA, Tina Family First": 475.0,
-     "SLATER, Theresa The Greens": 2823.0,
-     "SPYROS, Steven One Nation Victoria": 7673.0,
+     "SLATER, Theresa The Greens": 2822.0,
+     "SPYROS, Steven One Nation Victoria": 7674.0,
      "RANDALL, Oliver Victorian Socialists": 336.0,
-     "GEORGE, Ella Australian Labor Party": 6529.0,
-     "BEDDOE, Tim Liberal": 5443.0,
-     "Informal votes": 1852.0,
-     "Total votes polled": 26282.0
+     "GEORGE, Ella Australian Labor Party": 6528.0,
+     "BEDDOE, Tim Liberal": 5447.0,
+     "Informal votes": 1797.0,
+     "Total votes polled": 26230.0
     }
    },
    {
@@ -559,16 +559,16 @@
    {
     "booth": "Absent votes",
     "values": {
-     "HATHWAY, Sarah Socialist Alliance": 47.0,
-     "LONG, Samantha Animal Justice Party": 34.0,
-     "UWIZEYIMANA, Tina Family First": 37.0,
-     "SLATER, Theresa The Greens": 291.0,
-     "SPYROS, Steven One Nation Victoria": 359.0,
-     "RANDALL, Oliver Victorian Socialists": 35.0,
-     "GEORGE, Ella Australian Labor Party": 258.0,
-     "BEDDOE, Tim Liberal": 229.0,
+     "HATHWAY, Sarah Socialist Alliance": 49.0,
+     "LONG, Samantha Animal Justice Party": 35.0,
+     "UWIZEYIMANA, Tina Family First": 38.0,
+     "SLATER, Theresa The Greens": 304.0,
+     "SPYROS, Steven One Nation Victoria": 376.0,
+     "RANDALL, Oliver Victorian Socialists": 36.0,
+     "GEORGE, Ella Australian Labor Party": 274.0,
+     "BEDDOE, Tim Liberal": 241.0,
      "Informal votes": 121.0,
-     "Total votes polled": 1411.0
+     "Total votes polled": 1474.0
     }
    },
    {
@@ -577,13 +577,13 @@
      "HATHWAY, Sarah Socialist Alliance": 0.0,
      "LONG, Samantha Animal Justice Party": 0.0,
      "UWIZEYIMANA, Tina Family First": 0.0,
-     "SLATER, Theresa The Greens": 0.0,
-     "SPYROS, Steven One Nation Victoria": 0.0,
+     "SLATER, Theresa The Greens": 1.0,
+     "SPYROS, Steven One Nation Victoria": 2.0,
      "RANDALL, Oliver Victorian Socialists": 0.0,
-     "GEORGE, Ella Australian Labor Party": 0.0,
-     "BEDDOE, Tim Liberal": 0.0,
+     "GEORGE, Ella Australian Labor Party": 3.0,
+     "BEDDOE, Tim Liberal": 2.0,
      "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Total votes polled": 8.0
     }
    },
    {
@@ -593,12 +593,12 @@
      "LONG, Samantha Animal Justice Party": 178.0,
      "UWIZEYIMANA, Tina Family First": 154.0,
      "SLATER, Theresa The Greens": 566.0,
-     "SPYROS, Steven One Nation Victoria": 1408.0,
+     "SPYROS, Steven One Nation Victoria": 1414.0,
      "RANDALL, Oliver Victorian Socialists": 110.0,
-     "GEORGE, Ella Australian Labor Party": 1274.0,
-     "BEDDOE, Tim Liberal": 1092.0,
+     "GEORGE, Ella Australian Labor Party": 1275.0,
+     "BEDDOE, Tim Liberal": 1095.0,
      "Informal votes": 178.0,
-     "Total votes polled": 5065.0
+     "Total votes polled": 5075.0
     }
    },
    {
@@ -619,16 +619,16 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "HATHWAY, Sarah Socialist Alliance": 152.0,
-     "LONG, Samantha Animal Justice Party": 212.0,
-     "UWIZEYIMANA, Tina Family First": 191.0,
-     "SLATER, Theresa The Greens": 857.0,
-     "SPYROS, Steven One Nation Victoria": 1767.0,
-     "RANDALL, Oliver Victorian Socialists": 145.0,
-     "GEORGE, Ella Australian Labor Party": 1532.0,
-     "BEDDOE, Tim Liberal": 1321.0,
+     "HATHWAY, Sarah Socialist Alliance": 154.0,
+     "LONG, Samantha Animal Justice Party": 213.0,
+     "UWIZEYIMANA, Tina Family First": 192.0,
+     "SLATER, Theresa The Greens": 871.0,
+     "SPYROS, Steven One Nation Victoria": 1792.0,
+     "RANDALL, Oliver Victorian Socialists": 146.0,
+     "GEORGE, Ella Australian Labor Party": 1552.0,
+     "BEDDOE, Tim Liberal": 1338.0,
      "Informal votes": 299.0,
-     "Total votes polled": 6476.0
+     "Total votes polled": 6557.0
     }
    }
   ]
@@ -645,11 +645,11 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "SPYROS, Steven One Nation Victoria": 22867.0,
-     "GEORGE, Ella Australian Labor Party": 20134.0,
+     "SPYROS, Steven One Nation Victoria": 22915.0,
+     "GEORGE, Ella Australian Labor Party": 20171.0,
      "Miss-sorts": 1.0,
-     "Informal votes": 3184.0,
-     "Total votes polled": 46186.0
+     "Informal votes": 3130.0,
+     "Total votes polled": 46217.0
     }
    },
    {
@@ -677,10 +677,10 @@
     "booth": "Bell Park South",
     "values": {
      "SPYROS, Steven One Nation Victoria": 224.0,
-     "GEORGE, Ella Australian Labor Party": 180.0,
+     "GEORGE, Ella Australian Labor Party": 181.0,
      "Miss-sorts": 0.0,
      "Informal votes": 27.0,
-     "Total votes polled": 431.0
+     "Total votes polled": 432.0
     }
    },
    {
@@ -749,8 +749,8 @@
      "SPYROS, Steven One Nation Victoria": 155.0,
      "GEORGE, Ella Australian Labor Party": 154.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 11.0,
-     "Total votes polled": 320.0
+     "Informal votes": 12.0,
+     "Total votes polled": 321.0
     }
    },
    {
@@ -867,10 +867,10 @@
     "booth": "Ordinary votes total",
     "values": {
      "SPYROS, Steven One Nation Victoria": 6307.0,
-     "GEORGE, Ella Australian Labor Party": 6082.0,
+     "GEORGE, Ella Australian Labor Party": 6083.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 1040.0,
-     "Total votes polled": 13429.0
+     "Informal votes": 1041.0,
+     "Total votes polled": 13431.0
     }
    },
    {
@@ -890,11 +890,11 @@
    {
     "booth": "Lara - EVC 1",
     "values": {
-     "SPYROS, Steven One Nation Victoria": 4612.0,
+     "SPYROS, Steven One Nation Victoria": 4615.0,
      "GEORGE, Ella Australian Labor Party": 2988.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 503.0,
-     "Total votes polled": 8103.0
+     "Informal votes": 448.0,
+     "Total votes polled": 8051.0
     }
    },
    {
@@ -940,11 +940,11 @@
    {
     "booth": "Early votes total",
     "values": {
-     "SPYROS, Steven One Nation Victoria": 13360.0,
+     "SPYROS, Steven One Nation Victoria": 13363.0,
      "GEORGE, Ella Australian Labor Party": 11070.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 1852.0,
-     "Total votes polled": 26282.0
+     "Informal votes": 1797.0,
+     "Total votes polled": 26230.0
     }
    },
    {
@@ -954,31 +954,31 @@
    {
     "booth": "Absent votes",
     "values": {
-     "SPYROS, Steven One Nation Victoria": 639.0,
-     "GEORGE, Ella Australian Labor Party": 651.0,
+     "SPYROS, Steven One Nation Victoria": 672.0,
+     "GEORGE, Ella Australian Labor Party": 681.0,
      "Miss-sorts": 0.0,
      "Informal votes": 121.0,
-     "Total votes polled": 1411.0
+     "Total votes polled": 1474.0
     }
    },
    {
     "booth": "Marked as voted votes",
     "values": {
-     "SPYROS, Steven One Nation Victoria": 0.0,
-     "GEORGE, Ella Australian Labor Party": 0.0,
+     "SPYROS, Steven One Nation Victoria": 3.0,
+     "GEORGE, Ella Australian Labor Party": 5.0,
      "Miss-sorts": 0.0,
      "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Total votes polled": 8.0
     }
    },
    {
     "booth": "Postal votes",
     "values": {
-     "SPYROS, Steven One Nation Victoria": 2561.0,
-     "GEORGE, Ella Australian Labor Party": 2331.0,
+     "SPYROS, Steven One Nation Victoria": 2570.0,
+     "GEORGE, Ella Australian Labor Party": 2332.0,
      "Miss-sorts": 1.0,
      "Informal votes": 171.0,
-     "Total votes polled": 5064.0
+     "Total votes polled": 5074.0
     }
    },
    {
@@ -994,11 +994,11 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "SPYROS, Steven One Nation Victoria": 3200.0,
-     "GEORGE, Ella Australian Labor Party": 2982.0,
+     "SPYROS, Steven One Nation Victoria": 3245.0,
+     "GEORGE, Ella Australian Labor Party": 3018.0,
      "Miss-sorts": 1.0,
      "Informal votes": 292.0,
-     "Total votes polled": 6475.0
+     "Total votes polled": 6556.0
     }
    }
   ]

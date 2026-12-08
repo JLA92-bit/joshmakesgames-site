@@ -3,14 +3,14 @@
  "name": "Eureka",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/eureka-district-results",
  "status": 200,
- "fetched_at": "2026-12-07T02:44:25+00:00",
+ "fetched_at": "2026-12-08T12:33:13+00:00",
  "title": "Eureka election results 2026 | Victorian Electoral Commission",
- "last_updated": "Monday, 7 December 2026 13:30:05",
+ "last_updated": "Tuesday, 8 December 2026 21:00:05",
  "enrolment": 58117,
- "formal": 50360,
- "informal": 3708,
- "total_votes": 54068,
- "counted_pct": 93.03,
+ "formal": 50717,
+ "informal": 3762,
+ "total_votes": 54479,
+ "counted_pct": 93.74,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,74 +18,59 @@
   {
    "candidate": "ZIVKOVIC, Belinda",
    "party": "",
-   "votes": 1261,
-   "pct": 2.5
+   "votes": 1275,
+   "pct": 2.51
   },
   {
    "candidate": "McCOLL, Sam",
    "party": "The Greens",
-   "votes": 7365,
-   "pct": 14.62
+   "votes": 7423,
+   "pct": 14.64
   },
   {
    "candidate": "SETTLE, Michaela",
    "party": "Australian Labor Party",
-   "votes": 8492,
+   "votes": 8553,
    "pct": 16.86
   },
   {
    "candidate": "RAVEN, Andy",
    "party": "Victorian Socialists",
-   "votes": 1184,
+   "votes": 1191,
    "pct": 2.35
   },
   {
    "candidate": "HARKNESS, Ian Maxwell",
    "party": "Family First",
-   "votes": 1023,
-   "pct": 2.03
+   "votes": 1035,
+   "pct": 2.04
   },
   {
    "candidate": "MORRISON, Wendy",
    "party": "Animal Justice Party",
-   "votes": 872,
+   "votes": 879,
    "pct": 1.73
   },
   {
    "candidate": "BALLINGER, Paul",
    "party": "One Nation Victoria",
-   "votes": 15215,
-   "pct": 30.21
+   "votes": 15337,
+   "pct": 30.24
   },
   {
    "candidate": "MUIR, Emma",
    "party": "Liberal",
-   "votes": 13938,
-   "pct": 27.68
+   "votes": 14009,
+   "pct": 27.62
   },
   {
    "candidate": "VENDITTI-TAYLOR, Steven",
    "party": "",
-   "votes": 1010,
-   "pct": 2.01
-  }
- ],
- "tcp": [
-  {
-   "candidate": "SETTLE, Michaela",
-   "party": "Australian Labor Party",
-   "votes": 19039,
-   "pct": 38.34
-  },
-  {
-   "candidate": "MUIR, Emma",
-   "party": "Liberal",
-   "votes": 30624,
-   "pct": 61.66
+   "votes": 1015,
+   "pct": 2.0
   }
  ],
  "links": {
-  "booths_primary": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/eureka-district-results/Eureka-District-results-by-voting-centre",
-  "booths_tcp": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/eureka-district-results/Eureka-2CP-results-by-voting-centre"
+  "booths_primary": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/eureka-district-results/Eureka-District-results-by-voting-centre"
  }
 }

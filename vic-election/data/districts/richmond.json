@@ -3,14 +3,14 @@
  "name": "Richmond",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/richmond-district-results",
  "status": 200,
- "fetched_at": "2026-12-07T02:44:43+00:00",
+ "fetched_at": "2026-12-08T12:33:31+00:00",
  "title": "Richmond election results 2026 | Victorian Electoral Commission",
- "last_updated": "Monday, 7 December 2026 13:30:11",
+ "last_updated": "Tuesday, 8 December 2026 21:00:12",
  "enrolment": 49900,
- "formal": 40960,
- "informal": 2090,
- "total_votes": 43050,
- "counted_pct": 86.27,
+ "formal": 41602,
+ "informal": 2118,
+ "total_votes": 43720,
+ "counted_pct": 87.62,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,70 +18,70 @@
   {
    "candidate": "RINDFLEISH, Harrison",
    "party": "One Nation Victoria",
-   "votes": 2475,
-   "pct": 6.04
+   "votes": 2503,
+   "pct": 6.02
   },
   {
    "candidate": "APONSO, Charles",
    "party": "Liberal",
-   "votes": 9384,
-   "pct": 22.91
+   "votes": 9513,
+   "pct": 22.87
   },
   {
    "candidate": "DITE, Chris",
    "party": "Victorian Socialists",
-   "votes": 4224,
-   "pct": 10.31
+   "votes": 4297,
+   "pct": 10.33
   },
   {
    "candidate": "MCKENZIE, Sarah",
    "party": "Australian Labor Party",
-   "votes": 7524,
-   "pct": 18.37
+   "votes": 7638,
+   "pct": 18.36
   },
   {
    "candidate": "MAYNARD, Christine",
    "party": "",
-   "votes": 211,
+   "votes": 216,
    "pct": 0.52
   },
   {
    "candidate": "GRAY, Bernadette",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 185,
-   "pct": 0.45
+   "votes": 190,
+   "pct": 0.46
   },
   {
    "candidate": "PEAD-PHILIPSON, Jack",
    "party": "Australian Democrats",
-   "votes": 600,
-   "pct": 1.46
+   "votes": 623,
+   "pct": 1.5
   },
   {
    "candidate": "de VIETRI, Gabrielle",
    "party": "The Greens",
-   "votes": 15588,
-   "pct": 38.06
+   "votes": 15842,
+   "pct": 38.08
   },
   {
    "candidate": "MEYER, David",
    "party": "",
-   "votes": 769,
-   "pct": 1.88
+   "votes": 780,
+   "pct": 1.87
   }
  ],
  "tcp": [
   {
    "candidate": "MCKENZIE, Sarah",
    "party": "Australian Labor Party",
-   "votes": 16116,
-   "pct": 39.35
+   "votes": 16339,
+   "pct": 39.27
   },
   {
    "candidate": "de VIETRI, Gabrielle",
    "party": "The Greens",
-   "votes": 24843,
-   "pct": 60.65
+   "votes": 25263,
+   "pct": 60.73
   }
  ],
  "links": {
