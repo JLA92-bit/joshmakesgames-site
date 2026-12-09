@@ -3,14 +3,14 @@
  "name": "Bass",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/bass-district-results",
  "status": 200,
- "fetched_at": "2026-12-08T23:45:16+00:00",
+ "fetched_at": "2026-12-09T07:59:04+00:00",
  "title": "Bass District results | Victorian Electoral Commission",
- "last_updated": "Wednesday, 9 December 2026 10:30:02",
+ "last_updated": "Wednesday, 9 December 2026 18:00:02",
  "enrolment": 57998,
- "formal": 51624,
- "informal": 1577,
- "total_votes": 53201,
- "counted_pct": 91.73,
+ "formal": 52000,
+ "informal": 1582,
+ "total_votes": 53582,
+ "counted_pct": 92.39,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,52 +18,52 @@
   {
    "candidate": "JOBE, Chris",
    "party": "Victorian Socialists",
-   "votes": 1820,
-   "pct": 3.53
+   "votes": 1827,
+   "pct": 3.51
   },
   {
    "candidate": "THORN, Sophie",
    "party": "The Greens",
-   "votes": 6948,
-   "pct": 13.46
+   "votes": 6996,
+   "pct": 13.45
   },
   {
    "candidate": "SCHELLEKENS, Nikole",
    "party": "One Nation Victoria",
-   "votes": 16163,
-   "pct": 31.31
+   "votes": 16260,
+   "pct": 31.27
   },
   {
    "candidate": "HALSTEAD, Rochelle",
    "party": "Liberal",
-   "votes": 18098,
-   "pct": 35.06
+   "votes": 18243,
+   "pct": 35.08
   },
   {
    "candidate": "CAUNEAC, Ben",
    "party": "Family First",
-   "votes": 1051,
-   "pct": 2.04
+   "votes": 1056,
+   "pct": 2.03
   },
   {
    "candidate": "BUCKINGHAM, Chris",
    "party": "Australian Labor Party",
-   "votes": 7544,
-   "pct": 14.61
+   "votes": 7618,
+   "pct": 14.65
   }
  ],
  "tcp": [
   {
    "candidate": "SCHELLEKENS, Nikole",
    "party": "One Nation Victoria",
-   "votes": 19209,
-   "pct": 37.21
+   "votes": 19337,
+   "pct": 37.19
   },
   {
    "candidate": "HALSTEAD, Rochelle",
    "party": "Liberal",
-   "votes": 32415,
-   "pct": 62.79
+   "votes": 32663,
+   "pct": 62.81
   }
  ],
  "links": {
@@ -85,25 +85,25 @@
    {
     "booth": "Total first preference votes",
     "values": {
-     "JOBE, Chris Victorian Socialists": 1820.0,
-     "THORN, Sophie The Greens": 6948.0,
-     "SCHELLEKENS, Nikole One Nation Victoria": 16163.0,
-     "HALSTEAD, Rochelle Liberal": 18098.0,
-     "CAUNEAC, Ben Family First": 1051.0,
-     "BUCKINGHAM, Chris Australian Labor Party": 7544.0,
-     "Informal votes": 1577.0,
-     "Total votes polled": 53201.0
+     "JOBE, Chris Victorian Socialists": 1827.0,
+     "THORN, Sophie The Greens": 6996.0,
+     "SCHELLEKENS, Nikole One Nation Victoria": 16260.0,
+     "HALSTEAD, Rochelle Liberal": 18243.0,
+     "CAUNEAC, Ben Family First": 1056.0,
+     "BUCKINGHAM, Chris Australian Labor Party": 7618.0,
+     "Informal votes": 1582.0,
+     "Total votes polled": 53582.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "JOBE, Chris Victorian Socialists": 3.53,
-     "THORN, Sophie The Greens": 13.46,
-     "SCHELLEKENS, Nikole One Nation Victoria": 31.31,
-     "HALSTEAD, Rochelle Liberal": 35.06,
-     "CAUNEAC, Ben Family First": 2.04,
-     "BUCKINGHAM, Chris Australian Labor Party": 14.61
+     "JOBE, Chris Victorian Socialists": 3.51,
+     "THORN, Sophie The Greens": 13.45,
+     "SCHELLEKENS, Nikole One Nation Victoria": 31.27,
+     "HALSTEAD, Rochelle Liberal": 35.08,
+     "CAUNEAC, Ben Family First": 2.03,
+     "BUCKINGHAM, Chris Australian Labor Party": 14.65
     }
    },
    {
@@ -376,11 +376,11 @@
      "JOBE, Chris Victorian Socialists": 6.0,
      "THORN, Sophie The Greens": 37.0,
      "SCHELLEKENS, Nikole One Nation Victoria": 34.0,
-     "HALSTEAD, Rochelle Liberal": 101.0,
+     "HALSTEAD, Rochelle Liberal": 102.0,
      "CAUNEAC, Ben Family First": 2.0,
      "BUCKINGHAM, Chris Australian Labor Party": 36.0,
      "Informal votes": 5.0,
-     "Total votes polled": 221.0
+     "Total votes polled": 222.0
     }
    },
    {
@@ -441,11 +441,11 @@
      "JOBE, Chris Victorian Socialists": 540.0,
      "THORN, Sophie The Greens": 2205.0,
      "SCHELLEKENS, Nikole One Nation Victoria": 5481.0,
-     "HALSTEAD, Rochelle Liberal": 4294.0,
+     "HALSTEAD, Rochelle Liberal": 4295.0,
      "CAUNEAC, Ben Family First": 309.0,
      "BUCKINGHAM, Chris Australian Labor Party": 1855.0,
      "Informal votes": 644.0,
-     "Total votes polled": 15328.0
+     "Total votes polled": 15329.0
     }
    },
    {
@@ -460,9 +460,9 @@
      "SCHELLEKENS, Nikole One Nation Victoria": 3158.0,
      "HALSTEAD, Rochelle Liberal": 4117.0,
      "CAUNEAC, Ben Family First": 161.0,
-     "BUCKINGHAM, Chris Australian Labor Party": 1882.0,
+     "BUCKINGHAM, Chris Australian Labor Party": 1880.0,
      "Informal votes": 288.0,
-     "Total votes polled": 11637.0
+     "Total votes polled": 11635.0
     }
    },
    {
@@ -494,27 +494,27 @@
    {
     "booth": "Other early votes",
     "values": {
-     "JOBE, Chris Victorian Socialists": 270.0,
-     "THORN, Sophie The Greens": 1077.0,
-     "SCHELLEKENS, Nikole One Nation Victoria": 2836.0,
-     "HALSTEAD, Rochelle Liberal": 3255.0,
-     "CAUNEAC, Ben Family First": 231.0,
-     "BUCKINGHAM, Chris Australian Labor Party": 1363.0,
-     "Informal votes": 258.0,
-     "Total votes polled": 9290.0
+     "JOBE, Chris Victorian Socialists": 274.0,
+     "THORN, Sophie The Greens": 1104.0,
+     "SCHELLEKENS, Nikole One Nation Victoria": 2903.0,
+     "HALSTEAD, Rochelle Liberal": 3343.0,
+     "CAUNEAC, Ben Family First": 234.0,
+     "BUCKINGHAM, Chris Australian Labor Party": 1403.0,
+     "Informal votes": 262.0,
+     "Total votes polled": 9523.0
     }
    },
    {
     "booth": "Early votes total",
     "values": {
-     "JOBE, Chris Victorian Socialists": 997.0,
-     "THORN, Sophie The Greens": 3779.0,
-     "SCHELLEKENS, Nikole One Nation Victoria": 7836.0,
-     "HALSTEAD, Rochelle Liberal": 10285.0,
-     "CAUNEAC, Ben Family First": 492.0,
-     "BUCKINGHAM, Chris Australian Labor Party": 4478.0,
-     "Informal votes": 757.0,
-     "Total votes polled": 28624.0
+     "JOBE, Chris Victorian Socialists": 1001.0,
+     "THORN, Sophie The Greens": 3806.0,
+     "SCHELLEKENS, Nikole One Nation Victoria": 7903.0,
+     "HALSTEAD, Rochelle Liberal": 10373.0,
+     "CAUNEAC, Ben Family First": 495.0,
+     "BUCKINGHAM, Chris Australian Labor Party": 4516.0,
+     "Informal votes": 761.0,
+     "Total votes polled": 28855.0
     }
    },
    {
@@ -524,14 +524,14 @@
    {
     "booth": "Absent votes",
     "values": {
-     "JOBE, Chris Victorian Socialists": 89.0,
-     "THORN, Sophie The Greens": 314.0,
-     "SCHELLEKENS, Nikole One Nation Victoria": 674.0,
-     "HALSTEAD, Rochelle Liberal": 495.0,
+     "JOBE, Chris Victorian Socialists": 90.0,
+     "THORN, Sophie The Greens": 316.0,
+     "SCHELLEKENS, Nikole One Nation Victoria": 677.0,
+     "HALSTEAD, Rochelle Liberal": 496.0,
      "CAUNEAC, Ben Family First": 79.0,
-     "BUCKINGHAM, Chris Australian Labor Party": 257.0,
+     "BUCKINGHAM, Chris Australian Labor Party": 261.0,
      "Informal votes": 79.0,
-     "Total votes polled": 1987.0
+     "Total votes polled": 1998.0
     }
    },
    {
@@ -552,38 +552,38 @@
     "values": {
      "JOBE, Chris Victorian Socialists": 194.0,
      "THORN, Sophie The Greens": 650.0,
-     "SCHELLEKENS, Nikole One Nation Victoria": 2169.0,
-     "HALSTEAD, Rochelle Liberal": 3023.0,
+     "SCHELLEKENS, Nikole One Nation Victoria": 2168.0,
+     "HALSTEAD, Rochelle Liberal": 3028.0,
      "CAUNEAC, Ben Family First": 171.0,
      "BUCKINGHAM, Chris Australian Labor Party": 954.0,
-     "Informal votes": 97.0,
-     "Total votes polled": 7258.0
+     "Informal votes": 96.0,
+     "Total votes polled": 7261.0
     }
    },
    {
     "booth": "Provisional votes",
     "values": {
-     "JOBE, Chris Victorian Socialists": 0.0,
-     "THORN, Sophie The Greens": 0.0,
-     "SCHELLEKENS, Nikole One Nation Victoria": 0.0,
-     "HALSTEAD, Rochelle Liberal": 0.0,
-     "CAUNEAC, Ben Family First": 0.0,
-     "BUCKINGHAM, Chris Australian Labor Party": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "JOBE, Chris Victorian Socialists": 2.0,
+     "THORN, Sophie The Greens": 19.0,
+     "SCHELLEKENS, Nikole One Nation Victoria": 28.0,
+     "HALSTEAD, Rochelle Liberal": 50.0,
+     "CAUNEAC, Ben Family First": 2.0,
+     "BUCKINGHAM, Chris Australian Labor Party": 32.0,
+     "Informal votes": 2.0,
+     "Total votes polled": 135.0
     }
    },
    {
     "booth": "Declaration votes total",
     "values": {
-     "JOBE, Chris Victorian Socialists": 283.0,
-     "THORN, Sophie The Greens": 964.0,
-     "SCHELLEKENS, Nikole One Nation Victoria": 2846.0,
-     "HALSTEAD, Rochelle Liberal": 3519.0,
-     "CAUNEAC, Ben Family First": 250.0,
-     "BUCKINGHAM, Chris Australian Labor Party": 1211.0,
-     "Informal votes": 176.0,
-     "Total votes polled": 9249.0
+     "JOBE, Chris Victorian Socialists": 286.0,
+     "THORN, Sophie The Greens": 985.0,
+     "SCHELLEKENS, Nikole One Nation Victoria": 2876.0,
+     "HALSTEAD, Rochelle Liberal": 3575.0,
+     "CAUNEAC, Ben Family First": 252.0,
+     "BUCKINGHAM, Chris Australian Labor Party": 1247.0,
+     "Informal votes": 177.0,
+     "Total votes polled": 9398.0
     }
    }
   ]
@@ -600,18 +600,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "SCHELLEKENS, Nikole One Nation Victoria": 19209.0,
-     "HALSTEAD, Rochelle Liberal": 32415.0,
+     "SCHELLEKENS, Nikole One Nation Victoria": 19337.0,
+     "HALSTEAD, Rochelle Liberal": 32663.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 1577.0,
-     "Total votes polled": 53201.0
+     "Informal votes": 1582.0,
+     "Total votes polled": 53582.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "SCHELLEKENS, Nikole One Nation Victoria": 37.21,
-     "HALSTEAD, Rochelle Liberal": 62.79
+     "SCHELLEKENS, Nikole One Nation Victoria": 37.19,
+     "HALSTEAD, Rochelle Liberal": 62.81
     }
    },
    {
@@ -822,10 +822,10 @@
     "booth": "Rhyll",
     "values": {
      "SCHELLEKENS, Nikole One Nation Victoria": 44.0,
-     "HALSTEAD, Rochelle Liberal": 172.0,
+     "HALSTEAD, Rochelle Liberal": 173.0,
      "Miss-sorts": 0.0,
      "Informal votes": 5.0,
-     "Total votes polled": 221.0
+     "Total votes polled": 222.0
     }
    },
    {
@@ -872,10 +872,10 @@
     "booth": "Ordinary votes total",
     "values": {
      "SCHELLEKENS, Nikole One Nation Victoria": 6473.0,
-     "HALSTEAD, Rochelle Liberal": 8211.0,
+     "HALSTEAD, Rochelle Liberal": 8212.0,
      "Miss-sorts": 0.0,
      "Informal votes": 644.0,
-     "Total votes polled": 15328.0
+     "Total votes polled": 15329.0
     }
    },
    {
@@ -886,10 +886,10 @@
     "booth": "Bass - EVC 1",
     "values": {
      "SCHELLEKENS, Nikole One Nation Victoria": 3549.0,
-     "HALSTEAD, Rochelle Liberal": 7800.0,
+     "HALSTEAD, Rochelle Liberal": 7798.0,
      "Miss-sorts": 0.0,
      "Informal votes": 288.0,
-     "Total votes polled": 11637.0
+     "Total votes polled": 11635.0
     }
    },
    {
@@ -915,21 +915,21 @@
    {
     "booth": "Other early votes",
     "values": {
-     "SCHELLEKENS, Nikole One Nation Victoria": 3520.0,
-     "HALSTEAD, Rochelle Liberal": 5512.0,
+     "SCHELLEKENS, Nikole One Nation Victoria": 3605.0,
+     "HALSTEAD, Rochelle Liberal": 5656.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 258.0,
-     "Total votes polled": 9290.0
+     "Informal votes": 262.0,
+     "Total votes polled": 9523.0
     }
    },
    {
     "booth": "Early votes total",
     "values": {
-     "SCHELLEKENS, Nikole One Nation Victoria": 9259.0,
-     "HALSTEAD, Rochelle Liberal": 18608.0,
+     "SCHELLEKENS, Nikole One Nation Victoria": 9344.0,
+     "HALSTEAD, Rochelle Liberal": 18750.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 757.0,
-     "Total votes polled": 28624.0
+     "Informal votes": 761.0,
+     "Total votes polled": 28855.0
     }
    },
    {
@@ -939,11 +939,11 @@
    {
     "booth": "Absent votes",
     "values": {
-     "SCHELLEKENS, Nikole One Nation Victoria": 888.0,
-     "HALSTEAD, Rochelle Liberal": 1020.0,
+     "SCHELLEKENS, Nikole One Nation Victoria": 892.0,
+     "HALSTEAD, Rochelle Liberal": 1027.0,
      "Miss-sorts": 0.0,
      "Informal votes": 79.0,
-     "Total votes polled": 1987.0
+     "Total votes polled": 1998.0
     }
    },
    {
@@ -959,31 +959,31 @@
    {
     "booth": "Postal votes",
     "values": {
-     "SCHELLEKENS, Nikole One Nation Victoria": 2586.0,
-     "HALSTEAD, Rochelle Liberal": 4575.0,
+     "SCHELLEKENS, Nikole One Nation Victoria": 2585.0,
+     "HALSTEAD, Rochelle Liberal": 4580.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 97.0,
-     "Total votes polled": 7258.0
+     "Informal votes": 96.0,
+     "Total votes polled": 7261.0
     }
    },
    {
     "booth": "Provisional votes",
     "values": {
-     "SCHELLEKENS, Nikole One Nation Victoria": 0.0,
-     "HALSTEAD, Rochelle Liberal": 0.0,
+     "SCHELLEKENS, Nikole One Nation Victoria": 40.0,
+     "HALSTEAD, Rochelle Liberal": 93.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 2.0,
+     "Total votes polled": 135.0
     }
    },
    {
     "booth": "Declaration votes total",
     "values": {
-     "SCHELLEKENS, Nikole One Nation Victoria": 3477.0,
-     "HALSTEAD, Rochelle Liberal": 5596.0,
+     "SCHELLEKENS, Nikole One Nation Victoria": 3520.0,
+     "HALSTEAD, Rochelle Liberal": 5701.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 176.0,
-     "Total votes polled": 9249.0
+     "Informal votes": 177.0,
+     "Total votes polled": 9398.0
     }
    }
   ]

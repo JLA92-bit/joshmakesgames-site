@@ -3,14 +3,14 @@
  "name": "Kororoit",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/kororoit-district-results",
  "status": 200,
- "fetched_at": "2026-12-08T23:45:29+00:00",
+ "fetched_at": "2026-12-09T07:59:18+00:00",
  "title": "Kororoit election results 2026 | Victorian Electoral Commission",
- "last_updated": "Wednesday, 9 December 2026 10:45:07",
+ "last_updated": "Wednesday, 9 December 2026 18:00:07",
  "enrolment": 61816,
- "formal": 50300,
- "informal": 4516,
- "total_votes": 54816,
- "counted_pct": 88.68,
+ "formal": 50702,
+ "informal": 4551,
+ "total_votes": 55253,
+ "counted_pct": 89.38,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,55 +18,55 @@
   {
    "candidate": "SOUTHERN, Donna",
    "party": "The West Party",
-   "votes": 1380,
+   "votes": 1390,
    "pct": 2.74
   },
   {
    "candidate": "PATTERSON, Nick",
    "party": "Family First",
-   "votes": 1863,
-   "pct": 3.7
+   "votes": 1884,
+   "pct": 3.72
   },
   {
    "candidate": "MCDONALD, Joyce",
    "party": "The Greens",
-   "votes": 5381,
-   "pct": 10.7
+   "votes": 5446,
+   "pct": 10.74
   },
   {
    "candidate": "PIDI, Divya",
    "party": "The Republican",
-   "votes": 462,
+   "votes": 464,
    "pct": 0.92
   },
   {
    "candidate": "HASSAN, Rayan",
    "party": "Victorian Socialists",
-   "votes": 2586,
-   "pct": 5.14
+   "votes": 2613,
+   "pct": 5.15
   },
   {
    "candidate": "CHAKOMA, Jack",
    "party": "Liberal",
-   "votes": 13801,
+   "votes": 13912,
    "pct": 27.44
   },
   {
    "candidate": "GRIGOROVITCH, Luba",
    "party": "Australian Labor Party",
-   "votes": 13143,
-   "pct": 26.13
+   "votes": 13237,
+   "pct": 26.11
   },
   {
    "candidate": "MELNIKOV, Seva",
    "party": "One Nation Victoria",
-   "votes": 10736,
-   "pct": 21.34
+   "votes": 10805,
+   "pct": 21.31
   },
   {
    "candidate": "KANDPAL, Vasundhara",
    "party": "Animal Justice Party",
-   "votes": 948,
+   "votes": 951,
    "pct": 1.88
   }
  ],
@@ -74,14 +74,14 @@
   {
    "candidate": "CHAKOMA, Jack",
    "party": "Liberal",
-   "votes": 27878,
-   "pct": 56.24
+   "votes": 27877,
+   "pct": 56.23
   },
   {
    "candidate": "GRIGOROVITCH, Luba",
    "party": "Australian Labor Party",
    "votes": 21696,
-   "pct": 43.76
+   "pct": 43.77
   }
  ],
  "links": {
@@ -106,30 +106,30 @@
    {
     "booth": "Total first preference votes",
     "values": {
-     "SOUTHERN, Donna The West Party": 1380.0,
-     "PATTERSON, Nick Family First": 1863.0,
-     "MCDONALD, Joyce The Greens": 5381.0,
-     "PIDI, Divya The Republican": 462.0,
-     "HASSAN, Rayan Victorian Socialists": 2586.0,
-     "CHAKOMA, Jack Liberal": 13801.0,
-     "GRIGOROVITCH, Luba Australian Labor Party": 13143.0,
-     "MELNIKOV, Seva One Nation Victoria": 10736.0,
-     "KANDPAL, Vasundhara Animal Justice Party": 948.0,
-     "Informal votes": 4516.0,
-     "Total votes polled": 54816.0
+     "SOUTHERN, Donna The West Party": 1390.0,
+     "PATTERSON, Nick Family First": 1884.0,
+     "MCDONALD, Joyce The Greens": 5446.0,
+     "PIDI, Divya The Republican": 464.0,
+     "HASSAN, Rayan Victorian Socialists": 2613.0,
+     "CHAKOMA, Jack Liberal": 13912.0,
+     "GRIGOROVITCH, Luba Australian Labor Party": 13237.0,
+     "MELNIKOV, Seva One Nation Victoria": 10805.0,
+     "KANDPAL, Vasundhara Animal Justice Party": 951.0,
+     "Informal votes": 4551.0,
+     "Total votes polled": 55253.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
      "SOUTHERN, Donna The West Party": 2.74,
-     "PATTERSON, Nick Family First": 3.7,
-     "MCDONALD, Joyce The Greens": 10.7,
+     "PATTERSON, Nick Family First": 3.72,
+     "MCDONALD, Joyce The Greens": 10.74,
      "PIDI, Divya The Republican": 0.92,
-     "HASSAN, Rayan Victorian Socialists": 5.14,
+     "HASSAN, Rayan Victorian Socialists": 5.15,
      "CHAKOMA, Jack Liberal": 27.44,
-     "GRIGOROVITCH, Luba Australian Labor Party": 26.13,
-     "MELNIKOV, Seva One Nation Victoria": 21.34,
+     "GRIGOROVITCH, Luba Australian Labor Party": 26.11,
+     "MELNIKOV, Seva One Nation Victoria": 21.31,
      "KANDPAL, Vasundhara Animal Justice Party": 1.88
     }
    },
@@ -521,8 +521,8 @@
      "GRIGOROVITCH, Luba Australian Labor Party": 1092.0,
      "MELNIKOV, Seva One Nation Victoria": 1149.0,
      "KANDPAL, Vasundhara Animal Justice Party": 84.0,
-     "Informal votes": 593.0,
-     "Total votes polled": 5699.0
+     "Informal votes": 594.0,
+     "Total votes polled": 5700.0
     }
    },
    {
@@ -537,8 +537,8 @@
      "GRIGOROVITCH, Luba Australian Labor Party": 7871.0,
      "MELNIKOV, Seva One Nation Victoria": 6284.0,
      "KANDPAL, Vasundhara Animal Justice Party": 505.0,
-     "Informal votes": 2859.0,
-     "Total votes polled": 32942.0
+     "Informal votes": 2860.0,
+     "Total votes polled": 32943.0
     }
    },
    {
@@ -585,9 +585,9 @@
      "MCDONALD, Joyce The Greens": 908.0,
      "PIDI, Divya The Republican": 32.0,
      "HASSAN, Rayan Victorian Socialists": 233.0,
-     "CHAKOMA, Jack Liberal": 2256.0,
+     "CHAKOMA, Jack Liberal": 2255.0,
      "GRIGOROVITCH, Luba Australian Labor Party": 1943.0,
-     "MELNIKOV, Seva One Nation Victoria": 1960.0,
+     "MELNIKOV, Seva One Nation Victoria": 1961.0,
      "KANDPAL, Vasundhara Animal Justice Party": 177.0,
      "Informal votes": 312.0,
      "Total votes polled": 8303.0
@@ -596,33 +596,33 @@
    {
     "booth": "Provisional votes",
     "values": {
-     "SOUTHERN, Donna The West Party": 0.0,
-     "PATTERSON, Nick Family First": 0.0,
-     "MCDONALD, Joyce The Greens": 0.0,
-     "PIDI, Divya The Republican": 1.0,
-     "HASSAN, Rayan Victorian Socialists": 1.0,
-     "CHAKOMA, Jack Liberal": 6.0,
-     "GRIGOROVITCH, Luba Australian Labor Party": 2.0,
-     "MELNIKOV, Seva One Nation Victoria": 1.0,
-     "KANDPAL, Vasundhara Animal Justice Party": 0.0,
-     "Informal votes": 1.0,
-     "Total votes polled": 12.0
+     "SOUTHERN, Donna The West Party": 10.0,
+     "PATTERSON, Nick Family First": 21.0,
+     "MCDONALD, Joyce The Greens": 65.0,
+     "PIDI, Divya The Republican": 3.0,
+     "HASSAN, Rayan Victorian Socialists": 28.0,
+     "CHAKOMA, Jack Liberal": 118.0,
+     "GRIGOROVITCH, Luba Australian Labor Party": 96.0,
+     "MELNIKOV, Seva One Nation Victoria": 69.0,
+     "KANDPAL, Vasundhara Animal Justice Party": 3.0,
+     "Informal votes": 35.0,
+     "Total votes polled": 448.0
     }
    },
    {
     "booth": "Declaration votes total",
     "values": {
-     "SOUTHERN, Donna The West Party": 276.0,
-     "PATTERSON, Nick Family First": 349.0,
-     "MCDONALD, Joyce The Greens": 1186.0,
-     "PIDI, Divya The Republican": 69.0,
-     "HASSAN, Rayan Victorian Socialists": 332.0,
-     "CHAKOMA, Jack Liberal": 2635.0,
-     "GRIGOROVITCH, Luba Australian Labor Party": 2310.0,
-     "MELNIKOV, Seva One Nation Victoria": 2329.0,
-     "KANDPAL, Vasundhara Animal Justice Party": 212.0,
-     "Informal votes": 520.0,
-     "Total votes polled": 10218.0
+     "SOUTHERN, Donna The West Party": 286.0,
+     "PATTERSON, Nick Family First": 370.0,
+     "MCDONALD, Joyce The Greens": 1251.0,
+     "PIDI, Divya The Republican": 71.0,
+     "HASSAN, Rayan Victorian Socialists": 359.0,
+     "CHAKOMA, Jack Liberal": 2746.0,
+     "GRIGOROVITCH, Luba Australian Labor Party": 2404.0,
+     "MELNIKOV, Seva One Nation Victoria": 2398.0,
+     "KANDPAL, Vasundhara Animal Justice Party": 215.0,
+     "Informal votes": 554.0,
+     "Total votes polled": 10654.0
     }
    }
   ]
@@ -639,18 +639,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "CHAKOMA, Jack Liberal": 27878.0,
+     "CHAKOMA, Jack Liberal": 27877.0,
      "GRIGOROVITCH, Luba Australian Labor Party": 21696.0,
-     "Miss-sorts": 1.0,
+     "Miss-sorts": 3.0,
      "Informal votes": 4417.0,
-     "Total votes polled": 53992.0
+     "Total votes polled": 53993.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "CHAKOMA, Jack Liberal": 56.24,
-     "GRIGOROVITCH, Luba Australian Labor Party": 43.76
+     "CHAKOMA, Jack Liberal": 56.23,
+     "GRIGOROVITCH, Luba Australian Labor Party": 43.77
     }
    },
    {
@@ -897,8 +897,8 @@
      "CHAKOMA, Jack Liberal": 2627.0,
      "GRIGOROVITCH, Luba Australian Labor Party": 1754.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 494.0,
-     "Total votes polled": 4875.0
+     "Informal votes": 495.0,
+     "Total votes polled": 4876.0
     }
    },
    {
@@ -907,8 +907,8 @@
      "CHAKOMA, Jack Liberal": 16765.0,
      "GRIGOROVITCH, Luba Australian Labor Party": 12592.0,
      "Miss-sorts": 1.0,
-     "Informal votes": 2760.0,
-     "Total votes polled": 32118.0
+     "Informal votes": 2761.0,
+     "Total votes polled": 32119.0
     }
    },
    {
@@ -938,10 +938,10 @@
    {
     "booth": "Postal votes",
     "values": {
-     "CHAKOMA, Jack Liberal": 4678.0,
+     "CHAKOMA, Jack Liberal": 4677.0,
      "GRIGOROVITCH, Luba Australian Labor Party": 3313.0,
-     "Miss-sorts": 0.0,
-     "Informal votes": 312.0,
+     "Miss-sorts": 2.0,
+     "Informal votes": 311.0,
      "Total votes polled": 8303.0
     }
    },
@@ -958,10 +958,10 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "CHAKOMA, Jack Liberal": 5620.0,
+     "CHAKOMA, Jack Liberal": 5619.0,
      "GRIGOROVITCH, Luba Australian Labor Party": 4078.0,
-     "Miss-sorts": 0.0,
-     "Informal votes": 520.0,
+     "Miss-sorts": 2.0,
+     "Informal votes": 519.0,
      "Total votes polled": 10218.0
     }
    }
