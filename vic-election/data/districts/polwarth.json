@@ -3,14 +3,14 @@
  "name": "Polwarth",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/polwarth-district-results",
  "status": 200,
- "fetched_at": "2026-12-08T12:33:29+00:00",
+ "fetched_at": "2026-12-09T23:07:55+00:00",
  "title": "Polwarth election results 2026 | Victorian Electoral Commission",
- "last_updated": "Tuesday, 8 December 2026 21:00:11",
+ "last_updated": "Thursday, 10 December 2026 10:00:12",
  "enrolment": 55081,
- "formal": 48907,
- "informal": 2289,
- "total_votes": 51196,
- "counted_pct": 92.95,
+ "formal": 48974,
+ "informal": 2322,
+ "total_votes": 51296,
+ "counted_pct": 93.13,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,58 +18,58 @@
   {
    "candidate": "TOLLEY, Lula",
    "party": "Victorian Socialists",
-   "votes": 1316,
+   "votes": 1317,
    "pct": 2.69
   },
   {
    "candidate": "RIORDAN, Richard",
    "party": "Liberal",
-   "votes": 20654,
-   "pct": 42.23
+   "votes": 20669,
+   "pct": 42.2
   },
   {
    "candidate": "HUSSEIN, Hutch",
    "party": "Australian Labor Party",
-   "votes": 6557,
+   "votes": 6568,
    "pct": 13.41
   },
   {
    "candidate": "HOLDEN, Jesse",
    "party": "The Greens",
-   "votes": 9252,
-   "pct": 18.92
+   "votes": 9274,
+   "pct": 18.94
   },
   {
    "candidate": "CARBINS, Brenton",
    "party": "Citizens Party",
-   "votes": 284,
+   "votes": 286,
    "pct": 0.58
   },
   {
    "candidate": "MALCOLM, Anna",
    "party": "One Nation Victoria",
-   "votes": 10039,
-   "pct": 20.53
+   "votes": 10068,
+   "pct": 20.56
   },
   {
    "candidate": "COLLA, Vince",
    "party": "Family First",
-   "votes": 805,
-   "pct": 1.65
+   "votes": 792,
+   "pct": 1.62
   }
  ],
  "tcp": [
   {
    "candidate": "RIORDAN, Richard",
    "party": "Liberal",
-   "votes": 29660,
-   "pct": 61.91
+   "votes": 29674,
+   "pct": 61.89
   },
   {
    "candidate": "HOLDEN, Jesse",
    "party": "The Greens",
-   "votes": 18251,
-   "pct": 38.09
+   "votes": 18271,
+   "pct": 38.11
   }
  ],
  "links": {

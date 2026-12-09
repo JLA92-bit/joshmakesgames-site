@@ -3,14 +3,14 @@
  "name": "Malvern",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/malvern-district-results",
  "status": 200,
- "fetched_at": "2026-12-08T12:33:20+00:00",
+ "fetched_at": "2026-12-09T23:07:46+00:00",
  "title": "Malvern election results 2026 | Victorian Electoral Commission",
- "last_updated": "Tuesday, 8 December 2026 21:00:09",
+ "last_updated": "Thursday, 10 December 2026 10:00:09",
  "enrolment": 49058,
- "formal": 43512,
- "informal": 1316,
- "total_votes": 44828,
- "counted_pct": 91.38,
+ "formal": 43847,
+ "informal": 1331,
+ "total_votes": 45178,
+ "counted_pct": 92.09,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,57 +18,57 @@
   {
    "candidate": "SEGAL, David",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 461,
+   "votes": 465,
    "pct": 1.06
   },
   {
    "candidate": "MARTIN, Peter",
    "party": "Australian Labor Party",
-   "votes": 4058,
-   "pct": 9.33
+   "votes": 4086,
+   "pct": 9.32
   },
   {
    "candidate": "BODE, Edward",
    "party": "One Nation Victoria",
-   "votes": 2838,
-   "pct": 6.52
+   "votes": 2864,
+   "pct": 6.53
   },
   {
    "candidate": "LEONARD, Gavin",
    "party": "Victorian Socialists",
-   "votes": 1161,
+   "votes": 1172,
    "pct": 2.67
   },
   {
    "candidate": "KATSIKIS, Georgia",
    "party": "The Greens",
-   "votes": 6384,
-   "pct": 14.67
+   "votes": 6456,
+   "pct": 14.72
   },
   {
    "candidate": "ZIGOURAS, Christina",
    "party": "",
-   "votes": 2544,
-   "pct": 5.85
+   "votes": 2550,
+   "pct": 5.82
   },
   {
    "candidate": "HAMER, Amelia",
    "party": "Liberal",
-   "votes": 26066,
-   "pct": 59.91
+   "votes": 26254,
+   "pct": 59.88
   }
  ],
  "tcp": [
   {
    "candidate": "KATSIKIS, Georgia",
    "party": "The Greens",
-   "votes": 13298,
+   "votes": 13398,
    "pct": 30.56
   },
   {
    "candidate": "HAMER, Amelia",
    "party": "Liberal",
-   "votes": 30214,
+   "votes": 30437,
    "pct": 69.44
   }
  ],
