@@ -3,28 +3,29 @@
  "name": "Narracan",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/narracan-district-results",
  "status": 200,
- "fetched_at": "2026-12-09T23:07:02+00:00",
+ "fetched_at": "2026-12-10T11:14:59+00:00",
  "title": "Narracan election results 2026 | Victorian Electoral Commission",
- "last_updated": "Thursday, 10 December 2026 10:00:11",
+ "last_updated": "Thursday, 10 December 2026 21:00:11",
  "enrolment": 55254,
- "formal": 50238,
- "informal": 1226,
- "total_votes": 51464,
- "counted_pct": 93.14,
+ "formal": 50249,
+ "informal": 1230,
+ "total_votes": 51479,
+ "counted_pct": 93.17,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "65% Latest results by voting centre Primary results for Narracan District (Excel) Preference distribution results We are counting the votes in Narracan District and are updating this page regularly."
  ],
  "primary": [
   {
    "candidate": "DETHLEFS, Geoff",
    "party": "Family First",
-   "votes": 1572,
-   "pct": 3.13
+   "votes": 1570,
+   "pct": 3.12
   },
   {
    "candidate": "FARNHAM, Wayne",
    "party": "Liberal",
-   "votes": 17786,
+   "votes": 17789,
    "pct": 35.4
   },
   {
@@ -42,28 +43,28 @@
   {
    "candidate": "LUCAS, Ben",
    "party": "One Nation Victoria",
-   "votes": 19731,
+   "votes": 19740,
    "pct": 39.28
   },
   {
    "candidate": "LANGLEY, Jannette",
    "party": "Australian Labor Party",
-   "votes": 4849,
+   "votes": 4850,
    "pct": 9.65
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "FARNHAM, Wayne",
    "party": "Liberal",
-   "votes": 28067,
-   "pct": 55.87
+   "votes": 28051,
+   "pct": 55.82
   },
   {
    "candidate": "LUCAS, Ben",
    "party": "One Nation Victoria",
-   "votes": 22167,
-   "pct": 44.13
+   "votes": 22198,
+   "pct": 44.18
   }
  ],
  "links": {
@@ -85,20 +86,20 @@
    {
     "booth": "Total first preference votes",
     "values": {
-     "DETHLEFS, Geoff Family First": 1572.0,
-     "FARNHAM, Wayne Liberal": 17786.0,
+     "DETHLEFS, Geoff Family First": 1570.0,
+     "FARNHAM, Wayne Liberal": 17789.0,
      "WEAVER, Alyssa The Greens": 5090.0,
      "PAGE, Moss Victorian Socialists": 1210.0,
-     "LUCAS, Ben One Nation Victoria": 19731.0,
-     "LANGLEY, Jannette Australian Labor Party": 4849.0,
-     "Informal votes": 1226.0,
-     "Total votes polled": 51464.0
+     "LUCAS, Ben One Nation Victoria": 19740.0,
+     "LANGLEY, Jannette Australian Labor Party": 4850.0,
+     "Informal votes": 1230.0,
+     "Total votes polled": 51479.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "DETHLEFS, Geoff Family First": 3.13,
+     "DETHLEFS, Geoff Family First": 3.12,
      "FARNHAM, Wayne Liberal": 35.4,
      "WEAVER, Alyssa The Greens": 10.13,
      "PAGE, Moss Victorian Socialists": 2.41,
@@ -572,14 +573,14 @@
    {
     "booth": "Narracan - EVC 2",
     "values": {
-     "DETHLEFS, Geoff Family First": 338.0,
-     "FARNHAM, Wayne Liberal": 5837.0,
+     "DETHLEFS, Geoff Family First": 335.0,
+     "FARNHAM, Wayne Liberal": 5838.0,
      "WEAVER, Alyssa The Greens": 1383.0,
      "PAGE, Moss Victorian Socialists": 310.0,
      "LUCAS, Ben One Nation Victoria": 4739.0,
-     "LANGLEY, Jannette Australian Labor Party": 1247.0,
-     "Informal votes": 324.0,
-     "Total votes polled": 14178.0
+     "LANGLEY, Jannette Australian Labor Party": 1244.0,
+     "Informal votes": 327.0,
+     "Total votes polled": 14176.0
     }
    },
    {
@@ -598,27 +599,27 @@
    {
     "booth": "Other early votes",
     "values": {
-     "DETHLEFS, Geoff Family First": 102.0,
-     "FARNHAM, Wayne Liberal": 998.0,
+     "DETHLEFS, Geoff Family First": 103.0,
+     "FARNHAM, Wayne Liberal": 1000.0,
      "WEAVER, Alyssa The Greens": 353.0,
      "PAGE, Moss Victorian Socialists": 81.0,
-     "LUCAS, Ben One Nation Victoria": 1336.0,
-     "LANGLEY, Jannette Australian Labor Party": 329.0,
-     "Informal votes": 78.0,
-     "Total votes polled": 3277.0
+     "LUCAS, Ben One Nation Victoria": 1345.0,
+     "LANGLEY, Jannette Australian Labor Party": 333.0,
+     "Informal votes": 79.0,
+     "Total votes polled": 3294.0
     }
    },
    {
     "booth": "Early votes total",
     "values": {
-     "DETHLEFS, Geoff Family First": 757.0,
-     "FARNHAM, Wayne Liberal": 10148.0,
+     "DETHLEFS, Geoff Family First": 755.0,
+     "FARNHAM, Wayne Liberal": 10151.0,
      "WEAVER, Alyssa The Greens": 2579.0,
      "PAGE, Moss Victorian Socialists": 590.0,
-     "LUCAS, Ben One Nation Victoria": 10348.0,
-     "LANGLEY, Jannette Australian Labor Party": 2576.0,
-     "Informal votes": 657.0,
-     "Total votes polled": 27655.0
+     "LUCAS, Ben One Nation Victoria": 10357.0,
+     "LANGLEY, Jannette Australian Labor Party": 2577.0,
+     "Informal votes": 661.0,
+     "Total votes polled": 27670.0
     }
    },
    {
@@ -704,11 +705,11 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "FARNHAM, Wayne Liberal": 28067.0,
-     "LUCAS, Ben One Nation Victoria": 22167.0,
-     "Miss-sorts": 4.0,
-     "Informal votes": 1226.0,
-     "Total votes polled": 51464.0
+     "FARNHAM, Wayne Liberal": 28074.0,
+     "LUCAS, Ben One Nation Victoria": 22175.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 1230.0,
+     "Total votes polled": 51479.0
     }
    },
    {
@@ -1080,10 +1081,10 @@
     "booth": "Narracan - EVC 2",
     "values": {
      "FARNHAM, Wayne Liberal": 8672.0,
-     "LUCAS, Ben One Nation Victoria": 5178.0,
-     "Miss-sorts": 4.0,
-     "Informal votes": 324.0,
-     "Total votes polled": 14178.0
+     "LUCAS, Ben One Nation Victoria": 5177.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 327.0,
+     "Total votes polled": 14176.0
     }
    },
    {
@@ -1099,21 +1100,21 @@
    {
     "booth": "Other early votes",
     "values": {
-     "FARNHAM, Wayne Liberal": 1666.0,
-     "LUCAS, Ben One Nation Victoria": 1533.0,
+     "FARNHAM, Wayne Liberal": 1673.0,
+     "LUCAS, Ben One Nation Victoria": 1542.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 78.0,
-     "Total votes polled": 3277.0
+     "Informal votes": 79.0,
+     "Total votes polled": 3294.0
     }
    },
    {
     "booth": "Early votes total",
     "values": {
-     "FARNHAM, Wayne Liberal": 15520.0,
-     "LUCAS, Ben One Nation Victoria": 11474.0,
-     "Miss-sorts": 4.0,
-     "Informal votes": 657.0,
-     "Total votes polled": 27655.0
+     "FARNHAM, Wayne Liberal": 15527.0,
+     "LUCAS, Ben One Nation Victoria": 11482.0,
+     "Miss-sorts": 0.0,
+     "Informal votes": 661.0,
+     "Total votes polled": 27670.0
     }
    },
    {

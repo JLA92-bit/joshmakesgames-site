@@ -3,14 +3,14 @@
  "name": "Melton",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/melton-district-results",
  "status": 200,
- "fetched_at": "2026-12-09T23:06:56+00:00",
+ "fetched_at": "2026-12-10T11:14:53+00:00",
  "title": "Melton election results 2026 | Victorian Electoral Commission",
- "last_updated": "Thursday, 10 December 2026 10:00:09",
+ "last_updated": "Thursday, 10 December 2026 21:00:09",
  "enrolment": 60210,
- "formal": 47555,
- "informal": 5067,
- "total_votes": 52622,
- "counted_pct": 87.4,
+ "formal": 47543,
+ "informal": 5068,
+ "total_votes": 52611,
+ "counted_pct": 87.38,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -24,7 +24,7 @@
   {
    "candidate": "KELLY, Daire",
    "party": "Victorian Socialists",
-   "votes": 1098,
+   "votes": 1096,
    "pct": 2.31
   },
   {
@@ -36,8 +36,8 @@
   {
    "candidate": "LEVCHENKOVA, Veronika",
    "party": "The Greens",
-   "votes": 5367,
-   "pct": 11.29
+   "votes": 5363,
+   "pct": 11.28
   },
   {
    "candidate": "ADIN-JAMES, Fiona",
@@ -48,8 +48,8 @@
   {
    "candidate": "BINGHAM, Jarrod",
    "party": "Liberal",
-   "votes": 12671,
-   "pct": 26.64
+   "votes": 12670,
+   "pct": 26.65
   },
   {
    "candidate": "WEST, Marlene",
@@ -60,7 +60,7 @@
   {
    "candidate": "BORG, Broden",
    "party": "Australian Labor Party",
-   "votes": 9358,
+   "votes": 9357,
    "pct": 19.68
   },
   {
@@ -78,7 +78,7 @@
   {
    "candidate": "KATSELIS, Matthew",
    "party": "One Nation Victoria",
-   "votes": 14550,
+   "votes": 14546,
    "pct": 30.6
   }
  ],
@@ -106,18 +106,18 @@
     "booth": "Total first preference votes",
     "values": {
      "LEGRO, Hayden The West Party": 1506.0,
-     "KELLY, Daire Victorian Socialists": 1098.0,
+     "KELLY, Daire Victorian Socialists": 1096.0,
      "FARUQ, M.D. Omor": 575.0,
-     "LEVCHENKOVA, Veronika The Greens": 5367.0,
+     "LEVCHENKOVA, Veronika The Greens": 5363.0,
      "ADIN JAMES, Fiona": 662.0,
-     "BINGHAM, Jarrod Liberal": 12671.0,
+     "BINGHAM, Jarrod Liberal": 12670.0,
      "WEST, Marlene Family First": 1021.0,
-     "BORG, Broden Australian Labor Party": 9358.0,
+     "BORG, Broden Australian Labor Party": 9357.0,
      "PERERA, Jason Spencer": 154.0,
      "FRASER, Jason": 593.0,
-     "KATSELIS, Matthew One Nation Victoria": 14550.0,
-     "Informal votes": 5067.0,
-     "Total votes polled": 52622.0
+     "KATSELIS, Matthew One Nation Victoria": 14546.0,
+     "Informal votes": 5068.0,
+     "Total votes polled": 52611.0
     }
    },
    {
@@ -126,9 +126,9 @@
      "LEGRO, Hayden The West Party": 3.17,
      "KELLY, Daire Victorian Socialists": 2.31,
      "FARUQ, M.D. Omor": 1.21,
-     "LEVCHENKOVA, Veronika The Greens": 11.29,
+     "LEVCHENKOVA, Veronika The Greens": 11.28,
      "ADIN JAMES, Fiona": 1.39,
-     "BINGHAM, Jarrod Liberal": 26.64,
+     "BINGHAM, Jarrod Liberal": 26.65,
      "WEST, Marlene Family First": 2.15,
      "BORG, Broden Australian Labor Party": 19.68,
      "PERERA, Jason Spencer": 0.32,
@@ -474,7 +474,7 @@
      "LEGRO, Hayden The West Party": 107.0,
      "KELLY, Daire Victorian Socialists": 153.0,
      "FARUQ, M.D. Omor": 24.0,
-     "LEVCHENKOVA, Veronika The Greens": 424.0,
+     "LEVCHENKOVA, Veronika The Greens": 423.0,
      "ADIN JAMES, Fiona": 52.0,
      "BINGHAM, Jarrod Liberal": 977.0,
      "WEST, Marlene Family First": 130.0,
@@ -482,7 +482,7 @@
      "PERERA, Jason Spencer": 20.0,
      "FRASER, Jason": 33.0,
      "KATSELIS, Matthew One Nation Victoria": 1231.0,
-     "Informal votes": 495.0,
+     "Informal votes": 496.0,
      "Total votes polled": 4252.0
     }
    },
@@ -492,7 +492,7 @@
      "LEGRO, Hayden The West Party": 935.0,
      "KELLY, Daire Victorian Socialists": 586.0,
      "FARUQ, M.D. Omor": 332.0,
-     "LEVCHENKOVA, Veronika The Greens": 2778.0,
+     "LEVCHENKOVA, Veronika The Greens": 2777.0,
      "ADIN JAMES, Fiona": 275.0,
      "BINGHAM, Jarrod Liberal": 7749.0,
      "WEST, Marlene Family First": 533.0,
@@ -500,7 +500,7 @@
      "PERERA, Jason Spencer": 82.0,
      "FRASER, Jason": 270.0,
      "KATSELIS, Matthew One Nation Victoria": 8204.0,
-     "Informal votes": 3016.0,
+     "Informal votes": 3017.0,
      "Total votes polled": 30386.0
     }
    },
@@ -512,18 +512,18 @@
     "booth": "Absent votes",
     "values": {
      "LEGRO, Hayden The West Party": 43.0,
-     "KELLY, Daire Victorian Socialists": 62.0,
+     "KELLY, Daire Victorian Socialists": 60.0,
      "FARUQ, M.D. Omor": 22.0,
-     "LEVCHENKOVA, Veronika The Greens": 192.0,
+     "LEVCHENKOVA, Veronika The Greens": 189.0,
      "ADIN JAMES, Fiona": 24.0,
-     "BINGHAM, Jarrod Liberal": 216.0,
+     "BINGHAM, Jarrod Liberal": 215.0,
      "WEST, Marlene Family First": 46.0,
-     "BORG, Broden Australian Labor Party": 187.0,
+     "BORG, Broden Australian Labor Party": 186.0,
      "PERERA, Jason Spencer": 5.0,
      "FRASER, Jason": 10.0,
-     "KATSELIS, Matthew One Nation Victoria": 465.0,
+     "KATSELIS, Matthew One Nation Victoria": 461.0,
      "Informal votes": 215.0,
-     "Total votes polled": 1487.0
+     "Total votes polled": 1476.0
     }
    },
    {
@@ -584,18 +584,18 @@
     "booth": "Declaration votes total",
     "values": {
      "LEGRO, Hayden The West Party": 235.0,
-     "KELLY, Daire Victorian Socialists": 232.0,
+     "KELLY, Daire Victorian Socialists": 230.0,
      "FARUQ, M.D. Omor": 103.0,
-     "LEVCHENKOVA, Veronika The Greens": 1028.0,
+     "LEVCHENKOVA, Veronika The Greens": 1025.0,
      "ADIN JAMES, Fiona": 225.0,
-     "BINGHAM, Jarrod Liberal": 2281.0,
+     "BINGHAM, Jarrod Liberal": 2280.0,
      "WEST, Marlene Family First": 230.0,
-     "BORG, Broden Australian Labor Party": 1547.0,
+     "BORG, Broden Australian Labor Party": 1546.0,
      "PERERA, Jason Spencer": 26.0,
      "FRASER, Jason": 154.0,
-     "KATSELIS, Matthew One Nation Victoria": 2946.0,
+     "KATSELIS, Matthew One Nation Victoria": 2942.0,
      "Informal votes": 610.0,
-     "Total votes polled": 9617.0
+     "Total votes polled": 9606.0
     }
    }
   ]

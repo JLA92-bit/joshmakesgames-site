@@ -3,14 +3,14 @@
  "name": "South West Coast",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/south-west-coast-district-results",
  "status": 200,
- "fetched_at": "2026-12-08T23:46:29+00:00",
+ "fetched_at": "2026-12-10T11:15:55+00:00",
  "title": "South-West Coast election results 2026 | Victorian Electoral Commission",
- "last_updated": "Wednesday, 9 December 2026 10:45:13",
+ "last_updated": "Thursday, 10 December 2026 21:00:14",
  "enrolment": 54428,
- "formal": 48968,
- "informal": 1560,
- "total_votes": 50528,
- "counted_pct": 92.83,
+ "formal": 49039,
+ "informal": 1565,
+ "total_votes": 50604,
+ "counted_pct": 92.97,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,52 +18,52 @@
   {
    "candidate": "BUCHAN, Tamhas",
    "party": "Family First",
-   "votes": 1277,
+   "votes": 1281,
    "pct": 2.61
   },
   {
    "candidate": "HUGHES, Richard",
    "party": "One Nation Victoria",
-   "votes": 13645,
+   "votes": 13666,
    "pct": 27.87
   },
   {
    "candidate": "GOVANSTONE, Andrew",
    "party": "Australian Labor Party",
-   "votes": 5839,
-   "pct": 11.92
+   "votes": 5851,
+   "pct": 11.93
   },
   {
    "candidate": "WATTS, Silver Rose",
    "party": "The Greens",
-   "votes": 5706,
-   "pct": 11.65
+   "votes": 5716,
+   "pct": 11.66
   },
   {
    "candidate": "BRITNELL, Roma",
    "party": "Liberal",
-   "votes": 21332,
-   "pct": 43.56
+   "votes": 21356,
+   "pct": 43.55
   },
   {
    "candidate": "SHEPPARD, Hera",
    "party": "Victorian Socialists",
    "votes": 1169,
-   "pct": 2.39
+   "pct": 2.38
   }
  ],
  "tcp": [
   {
    "candidate": "HUGHES, Richard",
    "party": "One Nation Victoria",
-   "votes": 16245,
-   "pct": 33.56
+   "votes": 16517,
+   "pct": 33.68
   },
   {
    "candidate": "BRITNELL, Roma",
    "party": "Liberal",
-   "votes": 32166,
-   "pct": 66.44
+   "votes": 32522,
+   "pct": 66.32
   }
  ],
  "links": {
@@ -85,14 +85,14 @@
    {
     "booth": "Total first preference votes",
     "values": {
-     "BUCHAN, Tamhas Family First": 1277.0,
-     "HUGHES, Richard One Nation Victoria": 13645.0,
-     "GOVANSTONE, Andrew Australian Labor Party": 5839.0,
-     "WATTS, Silver Rose The Greens": 5706.0,
-     "BRITNELL, Roma Liberal": 21332.0,
+     "BUCHAN, Tamhas Family First": 1281.0,
+     "HUGHES, Richard One Nation Victoria": 13666.0,
+     "GOVANSTONE, Andrew Australian Labor Party": 5851.0,
+     "WATTS, Silver Rose The Greens": 5716.0,
+     "BRITNELL, Roma Liberal": 21356.0,
      "SHEPPARD, Hera Victorian Socialists": 1169.0,
-     "Informal votes": 1560.0,
-     "Total votes polled": 50528.0
+     "Informal votes": 1565.0,
+     "Total votes polled": 50604.0
     }
    },
    {
@@ -100,10 +100,10 @@
     "values": {
      "BUCHAN, Tamhas Family First": 2.61,
      "HUGHES, Richard One Nation Victoria": 27.87,
-     "GOVANSTONE, Andrew Australian Labor Party": 11.92,
-     "WATTS, Silver Rose The Greens": 11.65,
-     "BRITNELL, Roma Liberal": 43.56,
-     "SHEPPARD, Hera Victorian Socialists": 2.39
+     "GOVANSTONE, Andrew Australian Labor Party": 11.93,
+     "WATTS, Silver Rose The Greens": 11.66,
+     "BRITNELL, Roma Liberal": 43.55,
+     "SHEPPARD, Hera Victorian Socialists": 2.38
     }
    },
    {
@@ -611,27 +611,27 @@
    {
     "booth": "Other early votes",
     "values": {
-     "BUCHAN, Tamhas Family First": 38.0,
+     "BUCHAN, Tamhas Family First": 39.0,
      "HUGHES, Richard One Nation Victoria": 367.0,
      "GOVANSTONE, Andrew Australian Labor Party": 136.0,
      "WATTS, Silver Rose The Greens": 249.0,
      "BRITNELL, Roma Liberal": 464.0,
      "SHEPPARD, Hera Victorian Socialists": 44.0,
      "Informal votes": 33.0,
-     "Total votes polled": 1331.0
+     "Total votes polled": 1332.0
     }
    },
    {
     "booth": "Early votes total",
     "values": {
-     "BUCHAN, Tamhas Family First": 732.0,
+     "BUCHAN, Tamhas Family First": 733.0,
      "HUGHES, Richard One Nation Victoria": 7642.0,
      "GOVANSTONE, Andrew Australian Labor Party": 3374.0,
      "WATTS, Silver Rose The Greens": 3024.0,
      "BRITNELL, Roma Liberal": 12193.0,
      "SHEPPARD, Hera Victorian Socialists": 613.0,
      "Informal votes": 929.0,
-     "Total votes polled": 28507.0
+     "Total votes polled": 28508.0
     }
    },
    {
@@ -641,14 +641,14 @@
    {
     "booth": "Absent votes",
     "values": {
-     "BUCHAN, Tamhas Family First": 20.0,
-     "HUGHES, Richard One Nation Victoria": 300.0,
-     "GOVANSTONE, Andrew Australian Labor Party": 93.0,
-     "WATTS, Silver Rose The Greens": 157.0,
-     "BRITNELL, Roma Liberal": 334.0,
+     "BUCHAN, Tamhas Family First": 23.0,
+     "HUGHES, Richard One Nation Victoria": 322.0,
+     "GOVANSTONE, Andrew Australian Labor Party": 103.0,
+     "WATTS, Silver Rose The Greens": 167.0,
+     "BRITNELL, Roma Liberal": 360.0,
      "SHEPPARD, Hera Victorian Socialists": 29.0,
-     "Informal votes": 24.0,
-     "Total votes polled": 957.0
+     "Informal votes": 28.0,
+     "Total votes polled": 1032.0
     }
    },
    {
@@ -668,12 +668,12 @@
     "booth": "Postal votes",
     "values": {
      "BUCHAN, Tamhas Family First": 98.0,
-     "HUGHES, Richard One Nation Victoria": 820.0,
-     "GOVANSTONE, Andrew Australian Labor Party": 460.0,
+     "HUGHES, Richard One Nation Victoria": 819.0,
+     "GOVANSTONE, Andrew Australian Labor Party": 462.0,
      "WATTS, Silver Rose The Greens": 326.0,
-     "BRITNELL, Roma Liberal": 1843.0,
+     "BRITNELL, Roma Liberal": 1841.0,
      "SHEPPARD, Hera Victorian Socialists": 89.0,
-     "Informal votes": 44.0,
+     "Informal votes": 45.0,
      "Total votes polled": 3680.0
     }
    },
@@ -693,14 +693,14 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "BUCHAN, Tamhas Family First": 130.0,
-     "HUGHES, Richard One Nation Victoria": 1238.0,
-     "GOVANSTONE, Andrew Australian Labor Party": 581.0,
-     "WATTS, Silver Rose The Greens": 547.0,
-     "BRITNELL, Roma Liberal": 2268.0,
+     "BUCHAN, Tamhas Family First": 133.0,
+     "HUGHES, Richard One Nation Victoria": 1259.0,
+     "GOVANSTONE, Andrew Australian Labor Party": 593.0,
+     "WATTS, Silver Rose The Greens": 557.0,
+     "BRITNELL, Roma Liberal": 2292.0,
      "SHEPPARD, Hera Victorian Socialists": 126.0,
-     "Informal votes": 76.0,
-     "Total votes polled": 4966.0
+     "Informal votes": 81.0,
+     "Total votes polled": 5041.0
     }
    }
   ]
@@ -717,18 +717,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "HUGHES, Richard One Nation Victoria": 16245.0,
-     "BRITNELL, Roma Liberal": 32166.0,
+     "HUGHES, Richard One Nation Victoria": 16517.0,
+     "BRITNELL, Roma Liberal": 32522.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 1542.0,
-     "Total votes polled": 49953.0
+     "Informal votes": 1565.0,
+     "Total votes polled": 50604.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "HUGHES, Richard One Nation Victoria": 33.56,
-     "BRITNELL, Roma Liberal": 66.44
+     "HUGHES, Richard One Nation Victoria": 33.68,
+     "BRITNELL, Roma Liberal": 66.32
     }
    },
    {
@@ -1122,21 +1122,21 @@
    {
     "booth": "Other early votes",
     "values": {
-     "HUGHES, Richard One Nation Victoria": 475.0,
+     "HUGHES, Richard One Nation Victoria": 476.0,
      "BRITNELL, Roma Liberal": 823.0,
      "Miss-sorts": 0.0,
      "Informal votes": 33.0,
-     "Total votes polled": 1331.0
+     "Total votes polled": 1332.0
     }
    },
    {
     "booth": "Early votes total",
     "values": {
-     "HUGHES, Richard One Nation Victoria": 9216.0,
+     "HUGHES, Richard One Nation Victoria": 9217.0,
      "BRITNELL, Roma Liberal": 18362.0,
      "Miss-sorts": 0.0,
      "Informal votes": 929.0,
-     "Total votes polled": 28507.0
+     "Total votes polled": 28508.0
     }
    },
    {
@@ -1146,11 +1146,11 @@
    {
     "booth": "Absent votes",
     "values": {
-     "HUGHES, Richard One Nation Victoria": 122.0,
-     "BRITNELL, Roma Liberal": 254.0,
+     "HUGHES, Richard One Nation Victoria": 394.0,
+     "BRITNELL, Roma Liberal": 610.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 6.0,
-     "Total votes polled": 382.0
+     "Informal votes": 28.0,
+     "Total votes polled": 1032.0
     }
    },
    {
@@ -1166,10 +1166,10 @@
    {
     "booth": "Postal votes",
     "values": {
-     "HUGHES, Richard One Nation Victoria": 1028.0,
+     "HUGHES, Richard One Nation Victoria": 1027.0,
      "BRITNELL, Roma Liberal": 2608.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 44.0,
+     "Informal votes": 45.0,
      "Total votes polled": 3680.0
     }
    },
@@ -1186,11 +1186,11 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "HUGHES, Richard One Nation Victoria": 1289.0,
-     "BRITNELL, Roma Liberal": 3044.0,
+     "HUGHES, Richard One Nation Victoria": 1560.0,
+     "BRITNELL, Roma Liberal": 3400.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 58.0,
-     "Total votes polled": 4391.0
+     "Informal votes": 81.0,
+     "Total votes polled": 5041.0
     }
    }
   ]

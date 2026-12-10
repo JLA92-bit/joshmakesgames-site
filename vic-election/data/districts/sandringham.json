@@ -3,61 +3,61 @@
  "name": "Sandringham",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/sandringham-district-results",
  "status": 200,
- "fetched_at": "2026-12-08T23:46:26+00:00",
+ "fetched_at": "2026-12-10T11:15:53+00:00",
  "title": "Sandringham election results 2026 | Victorian Electoral Commission",
- "last_updated": "Wednesday, 9 December 2026 10:45:13",
+ "elected": "ROWSWELL, Brad",
  "enrolment": 49842,
- "formal": 45643,
- "informal": 756,
- "total_votes": 46399,
- "counted_pct": 93.09,
+ "formal": 45716,
+ "informal": 759,
+ "total_votes": 46475,
+ "counted_pct": 93.24,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "37% Latest results by voting centre Primary results for Sandringham District (Excel) Preference distribution results We are counting the votes in Sandringham District and are updating this page regularly."
  ],
  "primary": [
   {
    "candidate": "STEVENSON, Lauren",
    "party": "Victorian Socialists",
-   "votes": 1668,
-   "pct": 3.65
+   "votes": 1674,
+   "pct": 3.66
   },
   {
    "candidate": "FOTAKIS, Timon",
    "party": "The Greens",
-   "votes": 7755,
-   "pct": 16.99
+   "votes": 7772,
+   "pct": 17.0
   },
   {
    "candidate": "ROWSWELL, Brad",
    "party": "Liberal",
-   "votes": 24965,
-   "pct": 54.7
+   "votes": 25003,
+   "pct": 54.69
   },
   {
    "candidate": "SAGRIS-DESMOND, Anastasia",
    "party": "Australian Labor Party",
-   "votes": 6521,
-   "pct": 14.29
+   "votes": 6527,
+   "pct": 14.28
   },
   {
    "candidate": "BLIGHT, Anthony",
    "party": "One Nation Victoria",
-   "votes": 4734,
+   "votes": 4740,
    "pct": 10.37
   }
  ],
- "tcp": [
+ "final": [
+  {
+   "candidate": "FOTAKIS, Timon",
+   "party": "The Greens",
+   "votes": 15257,
+   "pct": 33.37
+  },
   {
    "candidate": "ROWSWELL, Brad",
    "party": "Liberal",
-   "votes": 31480,
-   "pct": 68.97
-  },
-  {
-   "candidate": "SAGRIS-DESMOND, Anastasia",
-   "party": "Australian Labor Party",
-   "votes": 14163,
-   "pct": 31.03
+   "votes": 30459,
+   "pct": 66.63
   }
  ],
  "links": {
