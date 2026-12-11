@@ -3,40 +3,41 @@
  "name": "Polwarth",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/polwarth-district-results",
  "status": 200,
- "fetched_at": "2026-12-09T23:07:55+00:00",
+ "fetched_at": "2026-12-11T21:12:18+00:00",
  "title": "Polwarth election results 2026 | Victorian Electoral Commission",
- "last_updated": "Thursday, 10 December 2026 10:00:12",
+ "last_updated": "Friday, 11 December 2026 23:42:15",
  "enrolment": 55081,
- "formal": 48974,
- "informal": 2322,
- "total_votes": 51296,
- "counted_pct": 93.13,
+ "formal": 48975,
+ "informal": 2325,
+ "total_votes": 51300,
+ "counted_pct": 93.14,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "62% Latest results by voting centre Primary results for Polwarth District (Excel) Preference distribution results We are counting the votes in Polwarth District and are updating this page regularly."
  ],
  "primary": [
   {
    "candidate": "TOLLEY, Lula",
    "party": "Victorian Socialists",
-   "votes": 1317,
+   "votes": 1315,
    "pct": 2.69
   },
   {
    "candidate": "RIORDAN, Richard",
    "party": "Liberal",
-   "votes": 20669,
-   "pct": 42.2
+   "votes": 20672,
+   "pct": 42.21
   },
   {
    "candidate": "HUSSEIN, Hutch",
    "party": "Australian Labor Party",
-   "votes": 6568,
+   "votes": 6567,
    "pct": 13.41
   },
   {
    "candidate": "HOLDEN, Jesse",
    "party": "The Greens",
-   "votes": 9274,
+   "votes": 9275,
    "pct": 18.94
   },
   {
@@ -48,28 +49,28 @@
   {
    "candidate": "MALCOLM, Anna",
    "party": "One Nation Victoria",
-   "votes": 10068,
+   "votes": 10069,
    "pct": 20.56
   },
   {
    "candidate": "COLLA, Vince",
    "party": "Family First",
-   "votes": 792,
+   "votes": 791,
    "pct": 1.62
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "RIORDAN, Richard",
    "party": "Liberal",
-   "votes": 29674,
-   "pct": 61.89
+   "votes": 31035,
+   "pct": 63.37
   },
   {
    "candidate": "HOLDEN, Jesse",
    "party": "The Greens",
-   "votes": 18271,
-   "pct": 38.11
+   "votes": 17940,
+   "pct": 36.63
   }
  ],
  "links": {

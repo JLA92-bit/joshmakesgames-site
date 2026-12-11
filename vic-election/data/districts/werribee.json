@@ -3,16 +3,17 @@
  "name": "Werribee",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/werribee-district-results",
  "status": 200,
- "fetched_at": "2026-12-09T23:08:03+00:00",
+ "fetched_at": "2026-12-11T21:12:27+00:00",
  "title": "Werribee election results 2026 | Victorian Electoral Commission",
- "last_updated": "Thursday, 10 December 2026 10:00:16",
+ "last_updated": "Friday, 11 December 2026 23:42:18",
  "enrolment": 62801,
- "formal": 52197,
+ "formal": 52201,
  "informal": 4070,
- "total_votes": 56267,
+ "total_votes": 56271,
  "counted_pct": 89.6,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "32% Latest results by voting centre Primary results for Werribee District (Excel) Preference distribution results We are counting the votes in Werribee District and are updating this page regularly."
  ],
  "primary": [
   {
@@ -24,7 +25,7 @@
   {
    "candidate": "KUMAR, Tushar",
    "party": "The Greens",
-   "votes": 5536,
+   "votes": 5538,
    "pct": 10.61
   },
   {
@@ -36,7 +37,7 @@
   {
    "candidate": "CLARK, Reece",
    "party": "Liberal",
-   "votes": 13533,
+   "votes": 13534,
    "pct": 25.93
   },
   {
@@ -48,7 +49,7 @@
   {
    "candidate": "LISTER, John",
    "party": "Australian Labor Party",
-   "votes": 11485,
+   "votes": 11486,
    "pct": 22.0
   },
   {
@@ -76,18 +77,18 @@
    "pct": 0.32
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "CLARK, Reece",
    "party": "Liberal",
-   "votes": 29999,
-   "pct": 57.5
+   "votes": 30004,
+   "pct": 57.48
   },
   {
    "candidate": "LISTER, John",
    "party": "Australian Labor Party",
-   "votes": 22172,
-   "pct": 42.5
+   "votes": 22197,
+   "pct": 42.52
   }
  ],
  "links": {
@@ -114,17 +115,17 @@
     "booth": "Total first preference votes",
     "values": {
      "HOPPER, Paul The West Party": 4190.0,
-     "KUMAR, Tushar The Greens": 5536.0,
+     "KUMAR, Tushar The Greens": 5538.0,
      "PATERAS, Paul One Nation Victoria": 12261.0,
-     "CLARK, Reece Liberal": 13533.0,
+     "CLARK, Reece Liberal": 13534.0,
      "EMERSON, Matt Family First": 1515.0,
-     "LISTER, John Australian Labor Party": 11485.0,
+     "LISTER, John Australian Labor Party": 11486.0,
      "ORCHARD, Jeremy Labour DLP": 388.0,
      "MUNRO, Sue Victorian Socialists": 2784.0,
      "RAIZADA, Monica Sharma": 336.0,
      "KAYAGURLA, Sandhya The Republican": 169.0,
      "Informal votes": 4070.0,
-     "Total votes polled": 56267.0
+     "Total votes polled": 56271.0
     }
    },
    {
@@ -528,34 +529,34 @@
     "booth": "Other early votes",
     "values": {
      "HOPPER, Paul The West Party": 147.0,
-     "KUMAR, Tushar The Greens": 383.0,
+     "KUMAR, Tushar The Greens": 385.0,
      "PATERAS, Paul One Nation Victoria": 636.0,
-     "CLARK, Reece Liberal": 667.0,
+     "CLARK, Reece Liberal": 668.0,
      "EMERSON, Matt Family First": 91.0,
-     "LISTER, John Australian Labor Party": 476.0,
+     "LISTER, John Australian Labor Party": 477.0,
      "ORCHARD, Jeremy Labour DLP": 43.0,
      "MUNRO, Sue Victorian Socialists": 106.0,
      "RAIZADA, Monica Sharma": 26.0,
      "KAYAGURLA, Sandhya The Republican": 14.0,
      "Informal votes": 236.0,
-     "Total votes polled": 2825.0
+     "Total votes polled": 2829.0
     }
    },
    {
     "booth": "Early votes total",
     "values": {
      "HOPPER, Paul The West Party": 2483.0,
-     "KUMAR, Tushar The Greens": 2889.0,
+     "KUMAR, Tushar The Greens": 2891.0,
      "PATERAS, Paul One Nation Victoria": 7208.0,
-     "CLARK, Reece Liberal": 8482.0,
+     "CLARK, Reece Liberal": 8483.0,
      "EMERSON, Matt Family First": 884.0,
-     "LISTER, John Australian Labor Party": 6851.0,
+     "LISTER, John Australian Labor Party": 6852.0,
      "ORCHARD, Jeremy Labour DLP": 209.0,
      "MUNRO, Sue Victorian Socialists": 1547.0,
      "RAIZADA, Monica Sharma": 190.0,
      "KAYAGURLA, Sandhya The Republican": 94.0,
      "Informal votes": 2419.0,
-     "Total votes polled": 33256.0
+     "Total votes polled": 33260.0
     }
    },
    {

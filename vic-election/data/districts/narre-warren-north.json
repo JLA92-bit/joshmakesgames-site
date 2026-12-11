@@ -3,58 +3,59 @@
  "name": "Narre Warren North",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/narre-warren-north-district-results",
  "status": 200,
- "fetched_at": "2026-12-09T23:07:51+00:00",
+ "fetched_at": "2026-12-11T21:12:14+00:00",
  "title": "Narre Warren North election results 2026 | Victorian Electoral Commission",
- "last_updated": "Thursday, 10 December 2026 10:00:11",
+ "last_updated": "Friday, 11 December 2026 23:42:13",
  "enrolment": 53493,
- "formal": 45179,
- "informal": 3216,
- "total_votes": 48395,
+ "formal": 45165,
+ "informal": 3232,
+ "total_votes": 48397,
  "counted_pct": 90.47,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "19% Latest results by voting centre Primary results for Narre Warren North District (Excel) Preference distribution results We are counting the votes in Narre Warren North District and are updating this page regularly."
  ],
  "primary": [
   {
    "candidate": "NATHANIELSZ, Shemane",
    "party": "Liberal",
    "votes": 13301,
-   "pct": 29.44
+   "pct": 29.45
   },
   {
    "candidate": "CRUTCHFIELD, Sebastian",
    "party": "One Nation Victoria",
-   "votes": 10760,
-   "pct": 23.82
+   "votes": 10750,
+   "pct": 23.8
   },
   {
    "candidate": "UTOYO, Joshua",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 374,
+   "votes": 373,
    "pct": 0.83
   },
   {
    "candidate": "EMMANUEL, Cristina",
    "party": "Family First",
-   "votes": 1152,
+   "votes": 1153,
    "pct": 2.55
   },
   {
    "candidate": "LEAHY, Martin",
    "party": "Legalise Cannabis Victoria",
-   "votes": 1156,
-   "pct": 2.56
+   "votes": 1153,
+   "pct": 2.55
   },
   {
    "candidate": "WILSON, Belinda",
    "party": "Australian Labor Party",
    "votes": 11362,
-   "pct": 25.15
+   "pct": 25.16
   },
   {
    "candidate": "PERRY, Hayley",
    "party": "The Greens",
-   "votes": 6085,
+   "votes": 6084,
    "pct": 13.47
   },
   {
@@ -64,18 +65,18 @@
    "pct": 2.19
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "NATHANIELSZ, Shemane",
    "party": "Liberal",
-   "votes": 26228,
-   "pct": 58.05
+   "votes": 26174,
+   "pct": 57.95
   },
   {
    "candidate": "WILSON, Belinda",
    "party": "Australian Labor Party",
-   "votes": 18951,
-   "pct": 41.95
+   "votes": 18991,
+   "pct": 42.05
   }
  ],
  "links": {

@@ -3,47 +3,48 @@
  "name": "Albert Park",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/albert-park-district-results",
  "status": 200,
- "fetched_at": "2026-12-09T23:07:24+00:00",
+ "fetched_at": "2026-12-11T21:11:41+00:00",
  "title": "Albert Park election results 2026 | Victorian Electoral Commission",
- "last_updated": "Thursday, 10 December 2026 10:00:03",
+ "last_updated": "Friday, 11 December 2026 23:42:04",
  "enrolment": 51117,
- "formal": 42605,
+ "formal": 42607,
  "informal": 2012,
- "total_votes": 44617,
- "counted_pct": 87.28,
+ "total_votes": 44619,
+ "counted_pct": 87.29,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "22% Latest results by voting centre Primary results for Albert Park District (Excel) Preference distribution results We are counting the votes in Albert Park District and are updating this page regularly."
  ],
  "primary": [
   {
    "candidate": "DRAGWIDGE, Georgie",
    "party": "",
-   "votes": 2334,
-   "pct": 5.48
+   "votes": 2332,
+   "pct": 5.47
   },
   {
    "candidate": "SEMMENS, Sonya",
    "party": "The Greens",
-   "votes": 9807,
+   "votes": 9810,
    "pct": 23.02
   },
   {
    "candidate": "COOK, Andrew",
    "party": "Liberal",
-   "votes": 16047,
-   "pct": 37.66
+   "votes": 16049,
+   "pct": 37.67
   },
   {
    "candidate": "TAYLOR, Nina",
    "party": "Australian Labor Party",
-   "votes": 7495,
-   "pct": 17.59
+   "votes": 7497,
+   "pct": 17.6
   },
   {
    "candidate": "KING, Adrian William",
    "party": "",
-   "votes": 812,
-   "pct": 1.91
+   "votes": 811,
+   "pct": 1.9
   },
   {
    "candidate": "LINDRUM, Tam",
@@ -54,22 +55,22 @@
   {
    "candidate": "BOLGER, Colleen",
    "party": "Victorian Socialists",
-   "votes": 1798,
+   "votes": 1796,
    "pct": 4.22
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "SEMMENS, Sonya",
    "party": "The Greens",
-   "votes": 20302,
-   "pct": 47.65
+   "votes": 20417,
+   "pct": 47.92
   },
   {
    "candidate": "COOK, Andrew",
    "party": "Liberal",
-   "votes": 22303,
-   "pct": 52.35
+   "votes": 22190,
+   "pct": 52.08
   }
  ],
  "links": {

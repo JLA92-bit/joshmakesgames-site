@@ -3,28 +3,29 @@
  "name": "Rowville",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/rowville-district-results",
  "status": 200,
- "fetched_at": "2026-12-09T23:07:57+00:00",
+ "fetched_at": "2026-12-11T21:12:21+00:00",
  "title": "Rowville election results 2026 | Victorian Electoral Commission",
- "last_updated": "Thursday, 10 December 2026 10:00:14",
+ "last_updated": "Friday, 11 December 2026 23:42:16",
  "enrolment": 50564,
- "formal": 45065,
- "informal": 2133,
- "total_votes": 47198,
- "counted_pct": 93.34,
+ "formal": 45067,
+ "informal": 2134,
+ "total_votes": 47201,
+ "counted_pct": 93.35,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "37% Latest results by voting centre Primary results for Rowville District (Excel) Preference distribution results We are counting the votes in Rowville District and are updating this page regularly."
  ],
  "primary": [
   {
    "candidate": "MASSEY, David",
    "party": "The Greens",
-   "votes": 5484,
-   "pct": 12.17
+   "votes": 5482,
+   "pct": 12.16
   },
   {
    "candidate": "WILLIAMS, Max",
    "party": "Liberal",
-   "votes": 21986,
+   "votes": 21988,
    "pct": 48.79
   },
   {
@@ -36,13 +37,13 @@
   {
    "candidate": "SHAHBAZ, Muhammad",
    "party": "Australian Labor Party",
-   "votes": 6819,
+   "votes": 6820,
    "pct": 15.13
   },
   {
    "candidate": "WATT, Bradley",
    "party": "One Nation Victoria",
-   "votes": 8142,
+   "votes": 8143,
    "pct": 18.07
   },
   {
@@ -58,18 +59,18 @@
    "pct": 2.37
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "WILLIAMS, Max",
    "party": "Liberal",
-   "votes": 32599,
-   "pct": 72.34
+   "votes": 32587,
+   "pct": 72.31
   },
   {
    "candidate": "SHAHBAZ, Muhammad",
    "party": "Australian Labor Party",
-   "votes": 12466,
-   "pct": 27.66
+   "votes": 12480,
+   "pct": 27.69
   }
  ],
  "links": {

@@ -3,79 +3,80 @@
  "name": "Lara",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/lara-district-results",
  "status": 200,
- "fetched_at": "2026-12-11T04:26:20+00:00",
+ "fetched_at": "2026-12-11T21:11:09+00:00",
  "title": "Lara election results 2026 | Victorian Electoral Commission",
- "last_updated": "Friday, 11 December 2026 15:00:08",
+ "last_updated": "Friday, 11 December 2026 23:42:11",
  "enrolment": 51659,
- "formal": 43467,
- "informal": 3161,
- "total_votes": 46628,
- "counted_pct": 90.26,
+ "formal": 43440,
+ "informal": 3191,
+ "total_votes": 46631,
+ "counted_pct": 90.27,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "55% Latest results by voting centre Primary results for Lara District (Excel) Preference distribution results We are counting the votes in Lara District and are updating this page regularly."
  ],
  "primary": [
   {
    "candidate": "HATHWAY, Sarah",
    "party": "Socialist Alliance",
-   "votes": 1282,
-   "pct": 2.95
+   "votes": 1273,
+   "pct": 2.93
   },
   {
    "candidate": "LONG, Samantha",
    "party": "Animal Justice Party",
-   "votes": 952,
+   "votes": 950,
    "pct": 2.19
   },
   {
    "candidate": "UWIZEYIMANA, Tina",
    "party": "Family First",
-   "votes": 1018,
-   "pct": 2.34
+   "votes": 1014,
+   "pct": 2.33
   },
   {
    "candidate": "SLATER, Theresa",
    "party": "The Greens",
-   "votes": 5537,
-   "pct": 12.74
+   "votes": 5529,
+   "pct": 12.73
   },
   {
    "candidate": "SPYROS, Steven",
    "party": "One Nation Victoria",
-   "votes": 13471,
-   "pct": 30.99
+   "votes": 13474,
+   "pct": 31.02
   },
   {
    "candidate": "RANDALL, Oliver",
    "party": "Victorian Socialists",
-   "votes": 746,
-   "pct": 1.72
+   "votes": 744,
+   "pct": 1.71
   },
   {
    "candidate": "GEORGE, Ella",
    "party": "Australian Labor Party",
-   "votes": 11523,
-   "pct": 26.51
+   "votes": 11527,
+   "pct": 26.54
   },
   {
    "candidate": "BEDDOE, Tim",
    "party": "Liberal",
-   "votes": 8938,
-   "pct": 20.56
+   "votes": 8929,
+   "pct": 20.55
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "SPYROS, Steven",
    "party": "One Nation Victoria",
-   "votes": 22953,
-   "pct": 52.9
+   "votes": 23026,
+   "pct": 53.01
   },
   {
    "candidate": "GEORGE, Ella",
    "party": "Australian Labor Party",
-   "votes": 20437,
-   "pct": 47.1
+   "votes": 20414,
+   "pct": 46.99
   }
  ],
  "links": {
@@ -99,29 +100,29 @@
    {
     "booth": "Total first preference votes",
     "values": {
-     "HATHWAY, Sarah Socialist Alliance": 1282.0,
-     "LONG, Samantha Animal Justice Party": 952.0,
-     "UWIZEYIMANA, Tina Family First": 1018.0,
-     "SLATER, Theresa The Greens": 5537.0,
-     "SPYROS, Steven One Nation Victoria": 13471.0,
-     "RANDALL, Oliver Victorian Socialists": 746.0,
-     "GEORGE, Ella Australian Labor Party": 11523.0,
-     "BEDDOE, Tim Liberal": 8938.0,
-     "Informal votes": 3161.0,
-     "Total votes polled": 46628.0
+     "HATHWAY, Sarah Socialist Alliance": 1273.0,
+     "LONG, Samantha Animal Justice Party": 950.0,
+     "UWIZEYIMANA, Tina Family First": 1014.0,
+     "SLATER, Theresa The Greens": 5529.0,
+     "SPYROS, Steven One Nation Victoria": 13474.0,
+     "RANDALL, Oliver Victorian Socialists": 744.0,
+     "GEORGE, Ella Australian Labor Party": 11527.0,
+     "BEDDOE, Tim Liberal": 8929.0,
+     "Informal votes": 3191.0,
+     "Total votes polled": 46631.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "HATHWAY, Sarah Socialist Alliance": 2.95,
+     "HATHWAY, Sarah Socialist Alliance": 2.93,
      "LONG, Samantha Animal Justice Party": 2.19,
-     "UWIZEYIMANA, Tina Family First": 2.34,
-     "SLATER, Theresa The Greens": 12.74,
-     "SPYROS, Steven One Nation Victoria": 30.99,
-     "RANDALL, Oliver Victorian Socialists": 1.72,
-     "GEORGE, Ella Australian Labor Party": 26.51,
-     "BEDDOE, Tim Liberal": 20.56
+     "UWIZEYIMANA, Tina Family First": 2.33,
+     "SLATER, Theresa The Greens": 12.73,
+     "SPYROS, Steven One Nation Victoria": 31.02,
+     "RANDALL, Oliver Victorian Socialists": 1.71,
+     "GEORGE, Ella Australian Labor Party": 26.54,
+     "BEDDOE, Tim Liberal": 20.55
     }
    },
    {
@@ -480,15 +481,15 @@
    {
     "booth": "Lara - EVC 2",
     "values": {
-     "HATHWAY, Sarah Socialist Alliance": 351.0,
-     "LONG, Samantha Animal Justice Party": 167.0,
-     "UWIZEYIMANA, Tina Family First": 167.0,
-     "SLATER, Theresa The Greens": 854.0,
-     "SPYROS, Steven One Nation Victoria": 2866.0,
-     "RANDALL, Oliver Victorian Socialists": 84.0,
-     "GEORGE, Ella Australian Labor Party": 2978.0,
-     "BEDDOE, Tim Liberal": 1562.0,
-     "Informal votes": 850.0,
+     "HATHWAY, Sarah Socialist Alliance": 342.0,
+     "LONG, Samantha Animal Justice Party": 165.0,
+     "UWIZEYIMANA, Tina Family First": 163.0,
+     "SLATER, Theresa The Greens": 846.0,
+     "SPYROS, Steven One Nation Victoria": 2868.0,
+     "RANDALL, Oliver Victorian Socialists": 82.0,
+     "GEORGE, Ella Australian Labor Party": 2980.0,
+     "BEDDOE, Tim Liberal": 1553.0,
+     "Informal votes": 880.0,
      "Total votes polled": 9879.0
     }
    },
@@ -529,27 +530,27 @@
      "LONG, Samantha Animal Justice Party": 91.0,
      "UWIZEYIMANA, Tina Family First": 95.0,
      "SLATER, Theresa The Greens": 602.0,
-     "SPYROS, Steven One Nation Victoria": 983.0,
+     "SPYROS, Steven One Nation Victoria": 984.0,
      "RANDALL, Oliver Victorian Socialists": 73.0,
-     "GEORGE, Ella Australian Labor Party": 816.0,
+     "GEORGE, Ella Australian Labor Party": 818.0,
      "BEDDOE, Tim Liberal": 994.0,
      "Informal votes": 245.0,
-     "Total votes polled": 4000.0
+     "Total votes polled": 4003.0
     }
    },
    {
     "booth": "Early votes total",
     "values": {
-     "HATHWAY, Sarah Socialist Alliance": 696.0,
-     "LONG, Samantha Animal Justice Party": 458.0,
-     "UWIZEYIMANA, Tina Family First": 476.0,
-     "SLATER, Theresa The Greens": 2826.0,
-     "SPYROS, Steven One Nation Victoria": 7674.0,
-     "RANDALL, Oliver Victorian Socialists": 338.0,
-     "GEORGE, Ella Australian Labor Party": 6529.0,
-     "BEDDOE, Tim Liberal": 5451.0,
-     "Informal votes": 1798.0,
-     "Total votes polled": 26246.0
+     "HATHWAY, Sarah Socialist Alliance": 687.0,
+     "LONG, Samantha Animal Justice Party": 456.0,
+     "UWIZEYIMANA, Tina Family First": 472.0,
+     "SLATER, Theresa The Greens": 2818.0,
+     "SPYROS, Steven One Nation Victoria": 7677.0,
+     "RANDALL, Oliver Victorian Socialists": 336.0,
+     "GEORGE, Ella Australian Labor Party": 6533.0,
+     "BEDDOE, Tim Liberal": 5442.0,
+     "Informal votes": 1828.0,
+     "Total votes polled": 26249.0
     }
    },
    {
@@ -645,11 +646,11 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "SPYROS, Steven One Nation Victoria": 22953.0,
-     "GEORGE, Ella Australian Labor Party": 20437.0,
+     "SPYROS, Steven One Nation Victoria": 22954.0,
+     "GEORGE, Ella Australian Labor Party": 20439.0,
      "Miss-sorts": 0.0,
      "Informal votes": 3141.0,
-     "Total votes polled": 46531.0
+     "Total votes polled": 46534.0
     }
    },
    {
@@ -930,21 +931,21 @@
    {
     "booth": "Other early votes",
     "values": {
-     "SPYROS, Steven One Nation Victoria": 1958.0,
-     "GEORGE, Ella Australian Labor Party": 1797.0,
+     "SPYROS, Steven One Nation Victoria": 1959.0,
+     "GEORGE, Ella Australian Labor Party": 1799.0,
      "Miss-sorts": 0.0,
      "Informal votes": 245.0,
-     "Total votes polled": 4000.0
+     "Total votes polled": 4003.0
     }
    },
    {
     "booth": "Early votes total",
     "values": {
-     "SPYROS, Steven One Nation Victoria": 13259.0,
-     "GEORGE, Ella Australian Labor Party": 11108.0,
+     "SPYROS, Steven One Nation Victoria": 13260.0,
+     "GEORGE, Ella Australian Labor Party": 11110.0,
      "Miss-sorts": 0.0,
      "Informal votes": 1783.0,
-     "Total votes polled": 26150.0
+     "Total votes polled": 26153.0
     }
    },
    {

@@ -3,76 +3,77 @@
  "name": "Niddrie",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/niddrie-district-results",
  "status": 200,
- "fetched_at": "2026-12-09T23:07:52+00:00",
+ "fetched_at": "2026-12-11T21:12:14+00:00",
  "title": "Niddrie election results 2026 | Victorian Electoral Commission",
- "last_updated": "Thursday, 10 December 2026 10:00:11",
+ "last_updated": "Friday, 11 December 2026 23:42:14",
  "enrolment": 52610,
- "formal": 44706,
- "informal": 3859,
- "total_votes": 48565,
- "counted_pct": 92.31,
+ "formal": 44689,
+ "informal": 3884,
+ "total_votes": 48573,
+ "counted_pct": 92.33,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "73% Latest results by voting centre Primary results for Niddrie District (Excel) Preference distribution results We are counting the votes in Niddrie District and are updating this page regularly."
  ],
  "primary": [
   {
    "candidate": "SFAMENI, Sam",
    "party": "",
-   "votes": 436,
-   "pct": 0.98
+   "votes": 434,
+   "pct": 0.97
   },
   {
    "candidate": "CARROLL, Ben",
    "party": "Australian Labor Party",
-   "votes": 9924,
-   "pct": 22.2
+   "votes": 9926,
+   "pct": 22.21
   },
   {
    "candidate": "THEODOROU, George",
    "party": "Family First",
-   "votes": 658,
+   "votes": 655,
    "pct": 1.47
   },
   {
    "candidate": "BYRNE, Samantha",
    "party": "Liberal",
-   "votes": 17324,
-   "pct": 38.75
+   "votes": 17326,
+   "pct": 38.77
   },
   {
    "candidate": "METE, Domenic",
    "party": "Labour DLP",
-   "votes": 189,
-   "pct": 0.42
+   "votes": 184,
+   "pct": 0.41
   },
   {
    "candidate": "LAWS, Brendan",
    "party": "Victorian Socialists",
-   "votes": 1515,
-   "pct": 3.39
+   "votes": 1510,
+   "pct": 3.38
   },
   {
    "candidate": "HASELGROVE, Salomae",
    "party": "Animal Justice Party",
-   "votes": 513,
-   "pct": 1.15
+   "votes": 511,
+   "pct": 1.14
   },
   {
    "candidate": "TAVERNA, Jason",
    "party": "One Nation Victoria",
-   "votes": 9547,
-   "pct": 21.36
+   "votes": 9556,
+   "pct": 21.38
   },
   {
    "candidate": "NGUYEN, Lana",
    "party": "The Greens",
-   "votes": 4216,
-   "pct": 9.43
+   "votes": 4204,
+   "pct": 9.41
   },
   {
    "candidate": "CHITTEDI, Karthik Reddy",
    "party": "The Republican",
-   "votes": 58,
+   "votes": 57,
    "pct": 0.13
   },
   {
@@ -82,18 +83,18 @@
    "pct": 0.73
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "CARROLL, Ben",
    "party": "Australian Labor Party",
-   "votes": 16052,
-   "pct": 35.91
+   "votes": 16216,
+   "pct": 36.29
   },
   {
    "candidate": "BYRNE, Samantha",
    "party": "Liberal",
-   "votes": 28654,
-   "pct": 64.09
+   "votes": 28473,
+   "pct": 63.71
   }
  ],
  "links": {

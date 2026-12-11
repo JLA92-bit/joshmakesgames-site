@@ -3,23 +3,24 @@
  "name": "Box Hill",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/box-hill-district-results",
  "status": 200,
- "fetched_at": "2026-12-09T23:07:32+00:00",
+ "fetched_at": "2026-12-11T21:11:51+00:00",
  "title": "Box Hill election results 2026 | Victorian Electoral Commission",
- "last_updated": "Thursday, 10 December 2026 10:00:03",
+ "last_updated": "Friday, 11 December 2026 23:42:07",
  "enrolment": 52758,
- "formal": 47037,
- "informal": 1801,
- "total_votes": 48838,
- "counted_pct": 92.57,
+ "formal": 47031,
+ "informal": 1813,
+ "total_votes": 48844,
+ "counted_pct": 92.58,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "78% Latest results by voting centre Primary results for Box Hill District (Excel) Preference distribution results We are counting the votes in Box Hill District and are updating this page regularly."
  ],
  "primary": [
   {
    "candidate": "QIN, Aaron",
    "party": "The Greens",
-   "votes": 8080,
-   "pct": 17.18
+   "votes": 8083,
+   "pct": 17.19
   },
   {
    "candidate": "CHEUNG, Heena",
@@ -30,14 +31,14 @@
   {
    "candidate": "BAKER, Jamie",
    "party": "One Nation Victoria",
-   "votes": 3976,
-   "pct": 8.45
+   "votes": 3971,
+   "pct": 8.44
   },
   {
    "candidate": "HOUGUET, Sally",
    "party": "Liberal",
-   "votes": 20373,
-   "pct": 43.31
+   "votes": 20375,
+   "pct": 43.32
   },
   {
    "candidate": "McGRATH, Sue-Ellen",
@@ -48,8 +49,8 @@
   {
    "candidate": "HAMER, Paul",
    "party": "Australian Labor Party",
-   "votes": 9883,
-   "pct": 21.01
+   "votes": 9877,
+   "pct": 21.0
   },
   {
    "candidate": "AFAJ, Saravina",
@@ -64,18 +65,18 @@
    "pct": 1.78
   }
  ],
- "tcp": [
+ "final": [
+  {
+   "candidate": "QIN, Aaron",
+   "party": "The Greens",
+   "votes": 19989,
+   "pct": 42.5
+  },
   {
    "candidate": "HOUGUET, Sally",
    "party": "Liberal",
-   "votes": 27444,
-   "pct": 58.35
-  },
-  {
-   "candidate": "HAMER, Paul",
-   "party": "Australian Labor Party",
-   "votes": 19586,
-   "pct": 41.65
+   "votes": 27042,
+   "pct": 57.5
   }
  ],
  "links": {

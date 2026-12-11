@@ -3,34 +3,35 @@
  "name": "Carrum",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/carrum-district-results",
  "status": 200,
- "fetched_at": "2026-12-09T23:07:34+00:00",
+ "fetched_at": "2026-12-11T21:11:54+00:00",
  "title": "Carrum election results 2026 | Victorian Electoral Commission",
- "last_updated": "Thursday, 10 December 2026 10:00:05",
+ "last_updated": "Friday, 11 December 2026 23:42:06",
  "enrolment": 54535,
- "formal": 47311,
- "informal": 2542,
- "total_votes": 49853,
- "counted_pct": 91.41,
+ "formal": 47289,
+ "informal": 2557,
+ "total_votes": 49846,
+ "counted_pct": 91.4,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "44% Latest results by voting centre Primary results for Carrum District (Excel) Preference distribution results We are counting the votes in Carrum District and are updating this page regularly."
  ],
  "primary": [
   {
    "candidate": "MATHEWS, Joshua",
    "party": "One Nation Victoria",
-   "votes": 11709,
+   "votes": 11704,
    "pct": 24.75
   },
   {
    "candidate": "ABABNEH, Reema",
    "party": "Victorian Socialists",
-   "votes": 1168,
+   "votes": 1166,
    "pct": 2.47
   },
   {
    "candidate": "MOORE, Carolyn",
    "party": "Animal Justice Party",
-   "votes": 905,
+   "votes": 901,
    "pct": 1.91
   },
   {
@@ -42,40 +43,40 @@
   {
    "candidate": "SMITH, Trevor",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 483,
+   "votes": 480,
    "pct": 1.02
   },
   {
    "candidate": "KILKENNY, Sonya",
    "party": "Australian Labor Party",
-   "votes": 10048,
+   "votes": 10046,
    "pct": 21.24
   },
   {
    "candidate": "PEGRUM, Zoe",
    "party": "The Greens",
-   "votes": 5787,
-   "pct": 12.23
+   "votes": 5781,
+   "pct": 12.22
   },
   {
    "candidate": "SHELLEY, Jeff",
    "party": "Liberal",
    "votes": 15812,
-   "pct": 33.42
+   "pct": 33.44
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "KILKENNY, Sonya",
    "party": "Australian Labor Party",
-   "votes": 18667,
-   "pct": 39.46
+   "votes": 18645,
+   "pct": 39.43
   },
   {
    "candidate": "SHELLEY, Jeff",
    "party": "Liberal",
-   "votes": 28637,
-   "pct": 60.54
+   "votes": 28644,
+   "pct": 60.57
   }
  ],
  "links": {

@@ -3,46 +3,47 @@
  "name": "Gippsland South",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/gippsland-south-district-results",
  "status": 200,
- "fetched_at": "2026-12-09T23:07:42+00:00",
+ "fetched_at": "2026-12-11T21:12:04+00:00",
  "title": "Gippsland South election results 2026 | Victorian Electoral Commission",
- "last_updated": "Thursday, 10 December 2026 10:00:07",
+ "last_updated": "Friday, 11 December 2026 23:42:09",
  "enrolment": 50953,
- "formal": 44462,
- "informal": 2611,
- "total_votes": 47073,
+ "formal": 44442,
+ "informal": 2635,
+ "total_votes": 47077,
  "counted_pct": 92.39,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "12% Latest results by voting centre Primary results for Gippsland South District (Excel) Preference distribution results We are counting the votes in Gippsland South District and are updating this page regularly."
  ],
  "primary": [
   {
    "candidate": "BARRY-MACAULAY, Amy",
    "party": "Australian Labor Party",
-   "votes": 4833,
-   "pct": 10.87
+   "votes": 4820,
+   "pct": 10.85
   },
   {
    "candidate": "McAULIFFE, Jessica",
    "party": "Animal Justice Party",
    "votes": 980,
-   "pct": 2.2
+   "pct": 2.21
   },
   {
    "candidate": "O'BRIEN, Danny",
    "party": "The Nationals",
-   "votes": 17073,
-   "pct": 38.4
+   "votes": 17074,
+   "pct": 38.42
   },
   {
    "candidate": "SCHUHMANN, Phillip",
    "party": "",
-   "votes": 519,
+   "votes": 518,
    "pct": 1.17
   },
   {
    "candidate": "EVANS, Zave",
    "party": "The Greens",
-   "votes": 4687,
+   "votes": 4683,
    "pct": 10.54
   },
   {
@@ -54,22 +55,22 @@
   {
    "candidate": "WILKIE, Bianca",
    "party": "One Nation Victoria",
-   "votes": 15609,
-   "pct": 35.11
+   "votes": 15606,
+   "pct": 35.12
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "O'BRIEN, Danny",
    "party": "The Nationals",
-   "votes": 27407,
-   "pct": 61.64
+   "votes": 27414,
+   "pct": 61.68
   },
   {
    "candidate": "WILKIE, Bianca",
    "party": "One Nation Victoria",
-   "votes": 17055,
-   "pct": 38.36
+   "votes": 17028,
+   "pct": 38.32
   }
  ],
  "links": {

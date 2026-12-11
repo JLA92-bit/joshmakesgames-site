@@ -3,65 +3,80 @@
  "name": "Ivanhoe",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ivanhoe-district-results",
  "status": 200,
- "fetched_at": "2026-12-09T23:07:43+00:00",
+ "fetched_at": "2026-12-11T21:12:05+00:00",
  "title": "Ivanhoe election results 2026 | Victorian Electoral Commission",
- "last_updated": "Thursday, 10 December 2026 10:00:07",
+ "last_updated": "Friday, 11 December 2026 23:42:10",
  "enrolment": 50245,
- "formal": 43620,
- "informal": 2727,
- "total_votes": 46347,
- "counted_pct": 92.24,
+ "formal": 43632,
+ "informal": 2735,
+ "total_votes": 46367,
+ "counted_pct": 92.28,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "54% Latest results by voting centre Primary results for Ivanhoe District (Excel) Preference distribution results We are counting the votes in Ivanhoe District and are updating this page regularly."
  ],
  "primary": [
   {
    "candidate": "KENNEDY, Michelle",
    "party": "",
-   "votes": 2417,
+   "votes": 2418,
    "pct": 5.54
   },
   {
    "candidate": "MILNE, Ben",
    "party": "Victorian Socialists",
-   "votes": 2600,
+   "votes": 2601,
    "pct": 5.96
   },
   {
    "candidate": "CARBINES, Anthony",
    "party": "Australian Labor Party",
-   "votes": 9209,
-   "pct": 21.11
+   "votes": 9206,
+   "pct": 21.1
   },
   {
    "candidate": "LOPEZ RIOS, Oscar",
    "party": "Liberal",
-   "votes": 15617,
+   "votes": 15622,
    "pct": 35.8
   },
   {
    "candidate": "HUTCHINSON, Wayne",
    "party": "One Nation Victoria",
-   "votes": 4570,
+   "votes": 4571,
    "pct": 10.48
   },
   {
    "candidate": "CASONATO, Ren",
    "party": "Family First",
-   "votes": 484,
+   "votes": 483,
    "pct": 1.11
   },
   {
    "candidate": "CRAWLEY, Nina",
    "party": "The Greens",
-   "votes": 8486,
-   "pct": 19.45
+   "votes": 8494,
+   "pct": 19.47
   },
   {
    "candidate": "BERGMAN, Dora",
    "party": "",
    "votes": 237,
    "pct": 0.54
+  }
+ ],
+ "final": [
+  {
+   "candidate": "LOPEZ RIOS, Oscar",
+   "party": "Liberal",
+   "votes": 22345,
+   "pct": 51.21
+  },
+  {
+   "candidate": "CRAWLEY, Nina",
+   "party": "The Greens",
+   "votes": 21287,
+   "pct": 48.79
   }
  ],
  "links": {

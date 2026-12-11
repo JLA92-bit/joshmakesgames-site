@@ -3,28 +3,29 @@
  "name": "South Barwon",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/south-barwon-district-results",
  "status": 200,
- "fetched_at": "2026-12-09T23:08:00+00:00",
+ "fetched_at": "2026-12-11T21:12:24+00:00",
  "title": "South Barwon election results 2026 | Victorian Electoral Commission",
- "last_updated": "Thursday, 10 December 2026 10:00:14",
+ "last_updated": "Friday, 11 December 2026 23:42:16",
  "enrolment": 61036,
- "formal": 54325,
- "informal": 2707,
- "total_votes": 57032,
+ "formal": 54318,
+ "informal": 2716,
+ "total_votes": 57034,
  "counted_pct": 93.44,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "01% Latest results by voting centre Primary results for South Barwon District (Excel) Preference distribution results We are counting the votes in South Barwon District and are updating this page regularly."
  ],
  "primary": [
   {
    "candidate": "THISTLETON, Rebecca",
    "party": "Australian Labor Party",
-   "votes": 9362,
+   "votes": 9358,
    "pct": 17.23
   },
   {
    "candidate": "NELSON, Ron",
    "party": "",
-   "votes": 2936,
+   "votes": 2933,
    "pct": 5.4
   },
   {
@@ -42,40 +43,40 @@
   {
    "candidate": "GORMAN, Madilyn",
    "party": "Victorian Socialists",
-   "votes": 1285,
-   "pct": 2.37
+   "votes": 1283,
+   "pct": 2.36
   },
   {
    "candidate": "GEARD, Josh",
    "party": "One Nation Victoria",
-   "votes": 10617,
-   "pct": 19.54
+   "votes": 10618,
+   "pct": 19.55
   },
   {
    "candidate": "SCHERRER, Izzy",
    "party": "The Greens",
-   "votes": 10138,
-   "pct": 18.66
+   "votes": 10139,
+   "pct": 18.67
   },
   {
    "candidate": "PETTIT, Libby",
    "party": "Liberal",
    "votes": 18473,
-   "pct": 34.0
+   "pct": 34.01
   }
  ],
- "tcp": [
+ "final": [
   {
-   "candidate": "THISTLETON, Rebecca",
-   "party": "Australian Labor Party",
-   "votes": 20743,
-   "pct": 39.34
+   "candidate": "SCHERRER, Izzy",
+   "party": "The Greens",
+   "votes": 22889,
+   "pct": 42.14
   },
   {
    "candidate": "PETTIT, Libby",
    "party": "Liberal",
-   "votes": 31988,
-   "pct": 60.66
+   "votes": 31429,
+   "pct": 57.86
   }
  ],
  "links": {

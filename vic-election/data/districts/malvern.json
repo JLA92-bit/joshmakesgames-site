@@ -3,34 +3,34 @@
  "name": "Malvern",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/malvern-district-results",
  "status": 200,
- "fetched_at": "2026-12-09T23:07:46+00:00",
+ "fetched_at": "2026-12-11T21:12:08+00:00",
  "title": "Malvern election results 2026 | Victorian Electoral Commission",
- "last_updated": "Thursday, 10 December 2026 10:00:09",
+ "elected": "HAMER, Amelia",
  "enrolment": 49058,
- "formal": 43847,
- "informal": 1331,
+ "formal": 43845,
+ "informal": 1333,
  "total_votes": 45178,
  "counted_pct": 92.09,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "87% Latest results by voting centre Primary results for Malvern District (Excel) Preference distribution results We are counting the votes in Malvern District and are updating this page regularly."
  ],
  "primary": [
   {
    "candidate": "SEGAL, David",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 465,
+   "votes": 464,
    "pct": 1.06
   },
   {
    "candidate": "MARTIN, Peter",
    "party": "Australian Labor Party",
-   "votes": 4086,
+   "votes": 4088,
    "pct": 9.32
   },
   {
    "candidate": "BODE, Edward",
    "party": "One Nation Victoria",
-   "votes": 2864,
+   "votes": 2862,
    "pct": 6.53
   },
   {
@@ -42,34 +42,34 @@
   {
    "candidate": "KATSIKIS, Georgia",
    "party": "The Greens",
-   "votes": 6456,
-   "pct": 14.72
+   "votes": 6459,
+   "pct": 14.73
   },
   {
    "candidate": "ZIGOURAS, Christina",
    "party": "",
-   "votes": 2550,
-   "pct": 5.82
+   "votes": 2548,
+   "pct": 5.81
   },
   {
    "candidate": "HAMER, Amelia",
    "party": "Liberal",
-   "votes": 26254,
-   "pct": 59.88
+   "votes": 26252,
+   "pct": 59.87
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "KATSIKIS, Georgia",
    "party": "The Greens",
-   "votes": 13398,
-   "pct": 30.56
+   "votes": 13366,
+   "pct": 30.48
   },
   {
    "candidate": "HAMER, Amelia",
    "party": "Liberal",
-   "votes": 30437,
-   "pct": 69.44
+   "votes": 30479,
+   "pct": 69.52
   }
  ],
  "links": {
