@@ -3,14 +3,14 @@
  "name": "Hawthorn",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/hawthorn-district-results",
  "status": 200,
- "fetched_at": "2026-12-09T08:00:07+00:00",
+ "fetched_at": "2026-12-11T04:27:07+00:00",
  "title": "Hawthorn District results | Victorian Electoral Commission",
- "last_updated": "Wednesday, 9 December 2026 18:00:07",
+ "last_updated": "Friday, 11 December 2026 15:00:07",
  "enrolment": 51920,
- "formal": 46715,
- "informal": 1250,
- "total_votes": 47965,
- "counted_pct": 92.38,
+ "formal": 46890,
+ "informal": 1266,
+ "total_votes": 48156,
+ "counted_pct": 92.75,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,26 +18,26 @@
   {
    "candidate": "CROSBY, Clive",
    "party": "Australian Labor Party",
-   "votes": 3502,
-   "pct": 7.5
+   "votes": 3520,
+   "pct": 7.51
   },
   {
    "candidate": "ROCHA, Kylie",
    "party": "The Greens",
-   "votes": 5150,
-   "pct": 11.02
+   "votes": 5184,
+   "pct": 11.06
   },
   {
    "candidate": "IBUKI, Shima",
    "party": "",
-   "votes": 11145,
-   "pct": 23.86
+   "votes": 11176,
+   "pct": 23.83
   },
   {
    "candidate": "PRIBILOVICS, Paul",
    "party": "One Nation Victoria",
-   "votes": 2592,
-   "pct": 5.55
+   "votes": 2597,
+   "pct": 5.54
   },
   {
    "candidate": "NICOLL, Adam",
@@ -48,28 +48,28 @@
   {
    "candidate": "McENEARNEY, Tess",
    "party": "Victorian Socialists",
-   "votes": 1455,
-   "pct": 3.11
+   "votes": 1465,
+   "pct": 3.12
   },
   {
    "candidate": "PESUTTO, John",
    "party": "Liberal",
-   "votes": 22520,
-   "pct": 48.21
+   "votes": 22597,
+   "pct": 48.19
   }
  ],
  "tcp": [
   {
    "candidate": "IBUKI, Shima",
    "party": "",
-   "votes": 19963,
-   "pct": 42.74
+   "votes": 20035,
+   "pct": 42.73
   },
   {
    "candidate": "PESUTTO, John",
    "party": "Liberal",
-   "votes": 26747,
-   "pct": 57.26
+   "votes": 26850,
+   "pct": 57.27
   }
  ],
  "links": {

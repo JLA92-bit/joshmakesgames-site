@@ -3,14 +3,14 @@
  "name": "Point Cook",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/point-cook-district-results",
  "status": 200,
- "fetched_at": "2026-12-09T08:00:18+00:00",
+ "fetched_at": "2026-12-11T04:27:19+00:00",
  "title": "Point Cook election results 2026 | Victorian Electoral Commission",
- "last_updated": "Wednesday, 9 December 2026 18:00:11",
+ "last_updated": "Friday, 11 December 2026 15:00:12",
  "enrolment": 55756,
- "formal": 47696,
- "informal": 3122,
- "total_votes": 50818,
- "counted_pct": 91.14,
+ "formal": 47761,
+ "informal": 3126,
+ "total_votes": 50887,
+ "counted_pct": 91.27,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,8 +18,8 @@
   {
    "candidate": "LAINE, Taylor",
    "party": "Victorian Socialists",
-   "votes": 2338,
-   "pct": 4.9
+   "votes": 2346,
+   "pct": 4.91
   },
   {
    "candidate": "GRECH, Mark",
@@ -30,26 +30,26 @@
   {
    "candidate": "KELLY, Paul",
    "party": "Labour DLP",
-   "votes": 610,
+   "votes": 612,
    "pct": 1.28
   },
   {
    "candidate": "HILAKARI, Mathew",
    "party": "Australian Labor Party",
-   "votes": 12129,
+   "votes": 12144,
    "pct": 25.43
   },
   {
    "candidate": "ALLE, Kirti",
    "party": "The Republican",
-   "votes": 123,
+   "votes": 124,
    "pct": 0.26
   },
   {
    "candidate": "KRISHNA PANDI, Ponraj",
    "party": "The Greens",
-   "votes": 5258,
-   "pct": 11.02
+   "votes": 5267,
+   "pct": 11.03
   },
   {
    "candidate": "MEURE, Keith",
@@ -60,28 +60,28 @@
   {
    "candidate": "REDDY, Raja",
    "party": "Liberal",
-   "votes": 14910,
-   "pct": 31.26
+   "votes": 14922,
+   "pct": 31.24
   },
   {
    "candidate": "REID, Cameron",
    "party": "One Nation Victoria",
-   "votes": 10082,
-   "pct": 21.14
+   "votes": 10100,
+   "pct": 21.15
   }
  ],
  "tcp": [
   {
    "candidate": "HILAKARI, Mathew",
    "party": "Australian Labor Party",
-   "votes": 20632,
-   "pct": 43.26
+   "votes": 20666,
+   "pct": 43.27
   },
   {
    "candidate": "REDDY, Raja",
    "party": "Liberal",
-   "votes": 27064,
-   "pct": 56.74
+   "votes": 27095,
+   "pct": 56.73
   }
  ],
  "links": {

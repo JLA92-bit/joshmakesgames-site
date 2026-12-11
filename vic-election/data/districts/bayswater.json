@@ -3,40 +3,41 @@
  "name": "Bayswater",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/bayswater-district-results",
  "status": 200,
- "fetched_at": "2026-12-09T07:59:53+00:00",
+ "fetched_at": "2026-12-11T04:26:53+00:00",
  "title": "Bayswater election results 2026 | Victorian Electoral Commission",
- "last_updated": "Wednesday, 9 December 2026 18:00:02",
+ "last_updated": "Friday, 11 December 2026 15:00:02",
  "enrolment": 51511,
- "formal": 44933,
+ "formal": 44944,
  "informal": 2861,
- "total_votes": 47794,
- "counted_pct": 92.78,
+ "total_votes": 47805,
+ "counted_pct": 92.81,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "87% Latest results by voting centre Primary results for Bayswater District (Excel) Preference distribution results We are counting the votes in Bayswater District and are updating this page regularly."
  ],
  "primary": [
   {
    "candidate": "BLEAKNEY, Kayte",
    "party": "One Nation Victoria",
-   "votes": 9099,
+   "votes": 9100,
    "pct": 20.25
   },
   {
    "candidate": "KENNEDY, Jess",
    "party": "The Greens",
-   "votes": 6652,
-   "pct": 14.8
+   "votes": 6655,
+   "pct": 14.81
   },
   {
    "candidate": "BUXTON, Julie",
    "party": "Australian Labor Party",
-   "votes": 8305,
+   "votes": 8306,
    "pct": 18.48
   },
   {
    "candidate": "KITCHEN, David",
    "party": "Liberal",
-   "votes": 17044,
+   "votes": 17049,
    "pct": 37.93
   },
   {
@@ -54,7 +55,7 @@
   {
    "candidate": "FERGUSON, Alec",
    "party": "Victorian Socialists",
-   "votes": 1584,
+   "votes": 1585,
    "pct": 3.53
   },
   {
@@ -64,18 +65,18 @@
    "pct": 2.87
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "BUXTON, Julie",
    "party": "Australian Labor Party",
-   "votes": 17074,
-   "pct": 38.0
+   "votes": 16760,
+   "pct": 37.29
   },
   {
    "candidate": "KITCHEN, David",
    "party": "Liberal",
-   "votes": 27859,
-   "pct": 62.0
+   "votes": 28184,
+   "pct": 62.71
   }
  ],
  "links": {

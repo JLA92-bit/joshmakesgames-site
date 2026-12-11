@@ -3,23 +3,24 @@
  "name": "Shepparton",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/shepparton-district-results",
  "status": 200,
- "fetched_at": "2026-12-09T08:00:22+00:00",
+ "fetched_at": "2026-12-11T04:27:22+00:00",
  "title": "Shepparton election results 2026 | Victorian Electoral Commission",
- "last_updated": "Wednesday, 9 December 2026 18:00:13",
+ "last_updated": "Friday, 11 December 2026 15:00:13",
  "enrolment": 52626,
- "formal": 43547,
- "informal": 3410,
- "total_votes": 46957,
- "counted_pct": 89.23,
+ "formal": 43546,
+ "informal": 3416,
+ "total_votes": 46962,
+ "counted_pct": 89.24,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "59% Latest results by voting centre Primary results for Shepparton District (Excel) Preference distribution results We are counting the votes in Shepparton District and are updating this page regularly."
  ],
  "primary": [
   {
    "candidate": "SALI, Shane",
    "party": "The Nationals",
-   "votes": 19006,
-   "pct": 43.64
+   "votes": 19008,
+   "pct": 43.65
   },
   {
    "candidate": "WHITE, Alison",
@@ -30,7 +31,7 @@
   {
    "candidate": "VERNEY, Grace",
    "party": "The Greens",
-   "votes": 1903,
+   "votes": 1902,
    "pct": 4.37
   },
   {
@@ -42,13 +43,13 @@
   {
    "candidate": "COSTA, Lou",
    "party": "",
-   "votes": 4724,
+   "votes": 4723,
    "pct": 10.85
   },
   {
    "candidate": "FIN, Cayla",
    "party": "Australian Labor Party",
-   "votes": 2571,
+   "votes": 2570,
    "pct": 5.9
   },
   {
@@ -70,18 +71,18 @@
    "pct": 0.59
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "SALI, Shane",
    "party": "The Nationals",
-   "votes": 27990,
-   "pct": 64.32
+   "votes": 28034,
+   "pct": 64.38
   },
   {
    "candidate": "BRYANT, Phillip",
    "party": "One Nation Victoria",
-   "votes": 15527,
-   "pct": 35.68
+   "votes": 15512,
+   "pct": 35.62
   }
  ],
  "links": {

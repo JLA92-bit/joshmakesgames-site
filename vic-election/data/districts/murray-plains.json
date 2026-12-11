@@ -3,73 +3,74 @@
  "name": "Murray Plains",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/murray-plains-district-results",
  "status": 200,
- "fetched_at": "2026-12-09T08:00:14+00:00",
+ "fetched_at": "2026-12-11T04:27:13+00:00",
  "title": "Murray Plains election results 2026 | Victorian Electoral Commission",
- "last_updated": "Wednesday, 9 December 2026 18:00:09",
+ "last_updated": "Friday, 11 December 2026 15:00:10",
  "enrolment": 48371,
- "formal": 41665,
- "informal": 2145,
- "total_votes": 43810,
- "counted_pct": 90.57,
+ "formal": 41833,
+ "informal": 2170,
+ "total_votes": 44003,
+ "counted_pct": 90.97,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "76% Latest results by voting centre Primary results for Murray Plains District (Excel) Preference distribution results We are counting the votes in Murray Plains District and are updating this page regularly."
  ],
  "primary": [
   {
    "candidate": "COLLARD, Peita",
    "party": "Animal Justice Party",
-   "votes": 946,
-   "pct": 2.27
+   "votes": 947,
+   "pct": 2.26
   },
   {
    "candidate": "HOSKING, Brett",
    "party": "The Nationals",
-   "votes": 16021,
-   "pct": 38.45
+   "votes": 16062,
+   "pct": 38.4
   },
   {
    "candidate": "MCDONALD, Ewan",
    "party": "Family First",
-   "votes": 883,
+   "votes": 886,
    "pct": 2.12
   },
   {
    "candidate": "SMITH, Garner",
    "party": "One Nation Victoria",
-   "votes": 18402,
-   "pct": 44.17
+   "votes": 18487,
+   "pct": 44.19
   },
   {
    "candidate": "GRUNDY, Christine",
    "party": "Australian Labor Party",
-   "votes": 2625,
-   "pct": 6.3
+   "votes": 2640,
+   "pct": 6.31
   },
   {
    "candidate": "SANIF, Asyiqin",
    "party": "Victorian Socialists",
-   "votes": 399,
+   "votes": 401,
    "pct": 0.96
   },
   {
    "candidate": "COOK, Zoe",
    "party": "The Greens",
-   "votes": 2389,
-   "pct": 5.73
+   "votes": 2410,
+   "pct": 5.76
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "HOSKING, Brett",
    "party": "The Nationals",
-   "votes": 21727,
-   "pct": 52.15
+   "votes": 21983,
+   "pct": 52.55
   },
   {
    "candidate": "SMITH, Garner",
    "party": "One Nation Victoria",
-   "votes": 19938,
-   "pct": 47.85
+   "votes": 19850,
+   "pct": 47.45
   }
  ],
  "links": {

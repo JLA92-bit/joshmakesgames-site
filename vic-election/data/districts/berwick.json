@@ -3,47 +3,48 @@
  "name": "Berwick",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/berwick-district-results",
  "status": 200,
- "fetched_at": "2026-12-09T07:59:57+00:00",
+ "fetched_at": "2026-12-11T04:26:57+00:00",
  "title": "Berwick election results 2026 | Victorian Electoral Commission",
- "last_updated": "Wednesday, 9 December 2026 18:00:02",
+ "last_updated": "Friday, 11 December 2026 15:00:02",
  "enrolment": 67010,
- "formal": 58412,
- "informal": 3528,
- "total_votes": 61940,
- "counted_pct": 92.43,
+ "formal": 58405,
+ "informal": 3543,
+ "total_votes": 61948,
+ "counted_pct": 92.45,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "81% Latest results by voting centre Primary results for Berwick District (Excel) Preference distribution results We are counting the votes in Berwick District and are updating this page regularly."
  ],
  "primary": [
   {
    "candidate": "KHAN, Rana",
    "party": "Australian Labor Party",
-   "votes": 8726,
+   "votes": 8728,
    "pct": 14.94
   },
   {
    "candidate": "DE SILVA, Roshan",
    "party": "The Greens",
-   "votes": 7636,
+   "votes": 7631,
    "pct": 13.07
   },
   {
    "candidate": "DE PAOLIS, Vincenzo",
    "party": "Family First",
-   "votes": 1147,
-   "pct": 1.96
+   "votes": 1149,
+   "pct": 1.97
   },
   {
    "candidate": "PIASTRINO, Michael",
    "party": "One Nation Victoria",
-   "votes": 11275,
-   "pct": 19.3
+   "votes": 11269,
+   "pct": 19.29
   },
   {
    "candidate": "BATTIN, Brad",
    "party": "Liberal",
-   "votes": 27655,
-   "pct": 47.34
+   "votes": 27656,
+   "pct": 47.35
   },
   {
    "candidate": "DOWLING, Scott",
@@ -66,22 +67,22 @@
   {
    "candidate": "KING, Ethelyn",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 472,
+   "votes": 471,
    "pct": 0.81
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "KHAN, Rana",
    "party": "Australian Labor Party",
-   "votes": 16785,
-   "pct": 28.74
+   "votes": 16664,
+   "pct": 28.53
   },
   {
    "candidate": "BATTIN, Brad",
    "party": "Liberal",
-   "votes": 41627,
-   "pct": 71.26
+   "votes": 41741,
+   "pct": 71.47
   }
  ],
  "links": {

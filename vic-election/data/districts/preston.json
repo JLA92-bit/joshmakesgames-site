@@ -3,14 +3,14 @@
  "name": "Preston",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/preston-district-results",
  "status": 200,
- "fetched_at": "2026-12-09T08:00:20+00:00",
+ "fetched_at": "2026-12-11T04:27:18+00:00",
  "title": "Preston election results 2026 | Victorian Electoral Commission",
- "last_updated": "Wednesday, 9 December 2026 18:00:12",
+ "last_updated": "Friday, 11 December 2026 15:00:13",
  "enrolment": 53545,
- "formal": 43839,
- "informal": 4076,
- "total_votes": 47915,
- "counted_pct": 89.49,
+ "formal": 43861,
+ "informal": 4078,
+ "total_votes": 47939,
+ "counted_pct": 89.53,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,19 +18,19 @@
   {
    "candidate": "DATE, Tim",
    "party": "I'm Voting to Avoid the Fine",
-   "votes": 728,
+   "votes": 730,
    "pct": 1.66
   },
   {
    "candidate": "CHIN, Zheng",
    "party": "",
-   "votes": 2227,
+   "votes": 2228,
    "pct": 5.08
   },
   {
    "candidate": "AL KATRANJI, Hamza",
    "party": "Liberal",
-   "votes": 8827,
+   "votes": 8832,
    "pct": 20.14
   },
   {
@@ -48,13 +48,13 @@
   {
    "candidate": "SANGARYA, Loki",
    "party": "The Greens",
-   "votes": 9046,
+   "votes": 9050,
    "pct": 20.63
   },
   {
    "candidate": "ASHMORE, Serena",
    "party": "Victorian Socialists",
-   "votes": 6096,
+   "votes": 6099,
    "pct": 13.91
   },
   {
@@ -66,8 +66,8 @@
   {
    "candidate": "GUARDIANI, Franco",
    "party": "One Nation Victoria",
-   "votes": 5780,
-   "pct": 13.18
+   "votes": 5784,
+   "pct": 13.19
   },
   {
    "candidate": "DOWER, Simon",
@@ -78,21 +78,21 @@
   {
    "candidate": "LAMBERT, Nathan",
    "party": "Australian Labor Party",
-   "votes": 9964,
-   "pct": 22.73
+   "votes": 9967,
+   "pct": 22.72
   }
  ],
  "tcp": [
   {
    "candidate": "SANGARYA, Loki",
    "party": "The Greens",
-   "votes": 25246,
+   "votes": 25260,
    "pct": 57.59
   },
   {
    "candidate": "LAMBERT, Nathan",
    "party": "Australian Labor Party",
-   "votes": 18593,
+   "votes": 18601,
    "pct": 42.41
   }
  ],

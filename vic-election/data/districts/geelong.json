@@ -3,14 +3,14 @@
  "name": "Geelong",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/geelong-district-results",
  "status": 200,
- "fetched_at": "2026-12-09T08:00:07+00:00",
+ "fetched_at": "2026-12-11T04:27:05+00:00",
  "title": "Geelong election results 2026 | Victorian Electoral Commission",
- "last_updated": "Wednesday, 9 December 2026 18:00:05",
+ "last_updated": "Friday, 11 December 2026 15:00:06",
  "enrolment": 53903,
- "formal": 46913,
- "informal": 2393,
- "total_votes": 49306,
- "counted_pct": 91.47,
+ "formal": 46935,
+ "informal": 2384,
+ "total_votes": 49319,
+ "counted_pct": 91.5,
  "notes": [
   "We have started rechecking the votes for this district election."
  ],
@@ -18,32 +18,32 @@
   {
    "candidate": "FLYNN, Emilie",
    "party": "The Greens",
-   "votes": 9964,
-   "pct": 21.24
+   "votes": 9966,
+   "pct": 21.23
   },
   {
    "candidate": "POBJOY, Andy",
    "party": "Liberal",
-   "votes": 15356,
+   "votes": 15362,
    "pct": 32.73
   },
   {
    "candidate": "BENGTSSON, Maria",
    "party": "Family First",
-   "votes": 832,
+   "votes": 831,
    "pct": 1.77
   },
   {
    "candidate": "MACPHERSON, Pippa",
    "party": "Animal Justice Party",
    "votes": 786,
-   "pct": 1.68
+   "pct": 1.67
   },
   {
    "candidate": "DE LORENZO, John",
    "party": "One Nation Victoria",
-   "votes": 9460,
-   "pct": 20.16
+   "votes": 9466,
+   "pct": 20.17
   },
   {
    "candidate": "GRULL, Brenden",
@@ -54,27 +54,27 @@
   {
    "candidate": "COUZENS, Christine",
    "party": "Australian Labor Party",
-   "votes": 8980,
-   "pct": 19.14
+   "votes": 8987,
+   "pct": 19.15
   },
   {
    "candidate": "VANDERPOL, Bree",
    "party": "Victorian Socialists",
-   "votes": 1076,
-   "pct": 2.29
+   "votes": 1078,
+   "pct": 2.3
   }
  ],
  "tcp": [
   {
    "candidate": "POBJOY, Andy",
    "party": "Liberal",
-   "votes": 27032,
+   "votes": 27043,
    "pct": 57.63
   },
   {
    "candidate": "COUZENS, Christine",
    "party": "Australian Labor Party",
-   "votes": 19874,
+   "votes": 19885,
    "pct": 42.37
   }
  ],
