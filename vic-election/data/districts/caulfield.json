@@ -3,41 +3,41 @@
  "name": "Caulfield",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/caulfield-district-results",
  "status": 200,
- "fetched_at": "2026-12-10T11:15:29+00:00",
+ "fetched_at": "2026-12-12T11:10:00+00:00",
  "title": "Caulfield election results 2026 | Victorian Electoral Commission",
  "elected": "SOUTHWICK, David",
  "enrolment": 51087,
- "formal": 44129,
- "informal": 1702,
- "total_votes": 45831,
- "counted_pct": 89.71,
+ "formal": 44130,
+ "informal": 1708,
+ "total_votes": 45838,
+ "counted_pct": 89.73,
  "notes": [
-  "Vote totals will update as we recheck the votes from Monday 30 November."
+  "28% Latest results by voting centre Primary results for Caulfield District (Excel) Preference distribution results We are counting the votes in Caulfield District and are updating this page regularly."
  ],
  "primary": [
   {
    "candidate": "DOLEJŠÍ, Angel",
    "party": "The Greens",
-   "votes": 8517,
+   "votes": 8519,
    "pct": 19.3
   },
   {
    "candidate": "SHROOT, Yaakov Ziv",
    "party": "",
-   "votes": 590,
-   "pct": 1.34
+   "votes": 589,
+   "pct": 1.33
   },
   {
    "candidate": "ABABNEH, Malak",
    "party": "Victorian Socialists",
-   "votes": 1792,
+   "votes": 1793,
    "pct": 4.06
   },
   {
    "candidate": "STAFRACE, Mikaela",
    "party": "Australian Labor Party",
-   "votes": 6119,
-   "pct": 13.87
+   "votes": 6118,
+   "pct": 13.86
   },
   {
    "candidate": "GILBERT, Geneviève",
@@ -48,28 +48,28 @@
   {
    "candidate": "SOUTHWICK, David",
    "party": "Liberal",
-   "votes": 23133,
-   "pct": 52.42
+   "votes": 23136,
+   "pct": 52.43
   },
   {
    "candidate": "ABELMAN, Michael",
    "party": "One Nation Victoria",
-   "votes": 3659,
-   "pct": 8.29
+   "votes": 3656,
+   "pct": 8.28
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "DOLEJŠÍ, Angel",
    "party": "The Greens",
-   "votes": 15540,
-   "pct": 35.21
+   "votes": 15601,
+   "pct": 35.35
   },
   {
    "candidate": "SOUTHWICK, David",
    "party": "Liberal",
-   "votes": 28589,
-   "pct": 64.79
+   "votes": 28529,
+   "pct": 64.65
   }
  ],
  "links": {

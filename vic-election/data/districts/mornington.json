@@ -3,7 +3,7 @@
  "name": "Mornington",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/mornington-district-results",
  "status": 200,
- "fetched_at": "2026-12-11T21:12:11+00:00",
+ "fetched_at": "2026-12-12T11:10:13+00:00",
  "title": "Mornington election results 2026 | Victorian Electoral Commission",
  "elected": "CREWTHER, Chris",
  "enrolment": 50151,
@@ -11,7 +11,9 @@
  "informal": 2640,
  "total_votes": 46588,
  "counted_pct": 92.9,
- "notes": [],
+ "notes": [
+  "12% Latest results by voting centre Primary results for Mornington District (Excel) Preference distribution results We are counting the votes in Mornington District and are updating this page regularly."
+ ],
  "primary": [
   {
    "candidate": "BROWNLIE, Gene",
@@ -56,18 +58,18 @@
    "pct": 2.12
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "CREWTHER, Chris",
    "party": "Liberal",
-   "votes": 31597,
-   "pct": 71.9
+   "votes": 31391,
+   "pct": 71.43
   },
   {
-   "candidate": "GOFFIN, Melissa",
-   "party": "",
-   "votes": 12351,
-   "pct": 28.1
+   "candidate": "TITCHER, Kai",
+   "party": "The Greens",
+   "votes": 12557,
+   "pct": 28.57
   }
  ],
  "links": {

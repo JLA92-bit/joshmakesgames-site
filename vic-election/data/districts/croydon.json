@@ -3,28 +3,29 @@
  "name": "Croydon",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/croydon-district-results",
  "status": 200,
- "fetched_at": "2026-12-10T11:15:32+00:00",
+ "fetched_at": "2026-12-12T11:10:00+00:00",
  "title": "Croydon election results 2026 | Victorian Electoral Commission",
- "last_updated": "Thursday, 10 December 2026 21:00:05",
+ "last_updated": "Saturday, 12 December 2026 21:36:19",
  "enrolment": 55612,
- "formal": 49157,
- "informal": 2750,
- "total_votes": 51907,
- "counted_pct": 93.34,
+ "formal": 49151,
+ "informal": 2761,
+ "total_votes": 51912,
+ "counted_pct": 93.35,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "25% Latest results by voting centre Primary results for Croydon District (Excel) Preference distribution results We are counting the votes in Croydon District and are updating this page regularly."
  ],
  "primary": [
   {
    "candidate": "FARR, Richard",
    "party": "Australian Labor Party",
-   "votes": 7703,
-   "pct": 15.67
+   "votes": 7697,
+   "pct": 15.66
   },
   {
    "candidate": "VANDERWOLF, David",
    "party": "",
-   "votes": 2026,
+   "votes": 2025,
    "pct": 4.12
   },
   {
@@ -36,46 +37,46 @@
   {
    "candidate": "THOMAS, Nofoao",
    "party": "Family First",
-   "votes": 1223,
+   "votes": 1222,
    "pct": 2.49
   },
   {
    "candidate": "WOOLDRIDGE, Toby",
    "party": "Liberal",
-   "votes": 19678,
-   "pct": 40.03
+   "votes": 19681,
+   "pct": 40.04
   },
   {
    "candidate": "GRIMSHAW, Beth",
    "party": "Victorian Socialists",
-   "votes": 1465,
+   "votes": 1464,
    "pct": 2.98
   },
   {
    "candidate": "BRINDLEY, Glenn",
    "party": "One Nation Victoria",
-   "votes": 9113,
-   "pct": 18.54
+   "votes": 9108,
+   "pct": 18.53
   },
   {
    "candidate": "FERNANDO, Lini",
    "party": "The Greens",
-   "votes": 7489,
-   "pct": 15.23
+   "votes": 7494,
+   "pct": 15.25
   }
  ],
- "tcp": [
-  {
-   "candidate": "FARR, Richard",
-   "party": "Australian Labor Party",
-   "votes": 17806,
-   "pct": 36.22
-  },
+ "final": [
   {
    "candidate": "WOOLDRIDGE, Toby",
    "party": "Liberal",
-   "votes": 31351,
-   "pct": 63.78
+   "votes": 31640,
+   "pct": 64.37
+  },
+  {
+   "candidate": "FERNANDO, Lini",
+   "party": "The Greens",
+   "votes": 17511,
+   "pct": 35.63
   }
  ],
  "links": {

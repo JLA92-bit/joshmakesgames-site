@@ -3,23 +3,24 @@
  "name": "Ovens Valley",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/ovens-valley-district-results",
  "status": 200,
- "fetched_at": "2026-12-11T21:12:17+00:00",
+ "fetched_at": "2026-12-12T11:10:19+00:00",
  "title": "Ovens Valley election results 2026 | Victorian Electoral Commission",
- "last_updated": "Friday, 11 December 2026 23:42:14",
+ "last_updated": "Saturday, 12 December 2026 21:36:25",
  "enrolment": 49586,
- "formal": 42083,
- "informal": 2779,
- "total_votes": 44862,
- "counted_pct": 90.47,
+ "formal": 42082,
+ "informal": 2781,
+ "total_votes": 44863,
+ "counted_pct": 90.48,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "19% Latest results by voting centre Primary results for Ovens Valley District (Excel) Preference distribution results We are counting the votes in Ovens Valley District and are updating this page regularly."
  ],
  "primary": [
   {
    "candidate": "McCURDY, Tim",
    "party": "The Nationals",
-   "votes": 14569,
-   "pct": 34.62
+   "votes": 14572,
+   "pct": 34.63
   },
   {
    "candidate": "FIDGE, Julian",
@@ -30,7 +31,7 @@
   {
    "candidate": "MURPHY, Bronwyn",
    "party": "Victorian Socialists",
-   "votes": 418,
+   "votes": 415,
    "pct": 0.99
   },
   {
@@ -42,7 +43,7 @@
   {
    "candidate": "MANNING, Steve",
    "party": "",
-   "votes": 8552,
+   "votes": 8553,
    "pct": 20.32
   },
   {
@@ -60,8 +61,8 @@
   {
    "candidate": "GILBERT, Benjamin",
    "party": "The Greens",
-   "votes": 2039,
-   "pct": 4.85
+   "votes": 2037,
+   "pct": 4.84
   },
   {
    "candidate": "LITCHFIELD, Sue",
@@ -70,18 +71,18 @@
    "pct": 1.19
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "McCURDY, Tim",
    "party": "The Nationals",
-   "votes": 25979,
-   "pct": 63.59
+   "votes": 26798,
+   "pct": 63.68
   },
   {
    "candidate": "ROUEL, James",
    "party": "One Nation Victoria",
-   "votes": 14876,
-   "pct": 36.41
+   "votes": 15284,
+   "pct": 36.32
   }
  ],
  "links": {

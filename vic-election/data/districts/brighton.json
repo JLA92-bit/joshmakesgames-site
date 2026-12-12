@@ -3,53 +3,53 @@
  "name": "Brighton",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/brighton-district-results",
  "status": 200,
- "fetched_at": "2026-12-10T11:15:26+00:00",
+ "fetched_at": "2026-12-12T11:09:56+00:00",
  "title": "Brighton election results 2026 | Victorian Electoral Commission",
  "elected": "NEWBURY, James",
  "enrolment": 50950,
- "formal": 44955,
- "informal": 1855,
- "total_votes": 46810,
- "counted_pct": 91.87,
+ "formal": 44950,
+ "informal": 1864,
+ "total_votes": 46814,
+ "counted_pct": 91.88,
  "notes": [
-  "Vote totals will update as we recheck the votes from Monday 30 November."
+  "95% Latest results by voting centre Primary results for Brighton District (Excel) Preference distribution results We are counting the votes in Brighton District and are updating this page regularly."
  ],
  "primary": [
   {
    "candidate": "FAGAN, Alexander",
    "party": "One Nation Victoria",
-   "votes": 3755,
-   "pct": 8.35
+   "votes": 3747,
+   "pct": 8.34
   },
   {
    "candidate": "CASLEY, John",
    "party": "",
-   "votes": 239,
+   "votes": 237,
    "pct": 0.53
   },
   {
    "candidate": "HAIN, Anthony",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 344,
-   "pct": 0.77
+   "votes": 343,
+   "pct": 0.76
   },
   {
    "candidate": "MULLAHY, Bridget",
    "party": "Australian Labor Party",
-   "votes": 5475,
+   "votes": 5474,
    "pct": 12.18
   },
   {
    "candidate": "SMITH, Jessica",
    "party": "Victorian Socialists",
-   "votes": 1163,
+   "votes": 1165,
    "pct": 2.59
   },
   {
    "candidate": "NEWBURY, James",
    "party": "Liberal",
-   "votes": 25657,
-   "pct": 57.07
+   "votes": 25661,
+   "pct": 57.09
   },
   {
    "candidate": "VINCENT, Barry",
@@ -60,22 +60,22 @@
   {
    "candidate": "BAIN, Ebony",
    "party": "The Greens",
-   "votes": 8068,
+   "votes": 8069,
    "pct": 17.95
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "NEWBURY, James",
    "party": "Liberal",
-   "votes": 30841,
-   "pct": 68.6
+   "votes": 30698,
+   "pct": 68.29
   },
   {
    "candidate": "BAIN, Ebony",
    "party": "The Greens",
-   "votes": 14114,
-   "pct": 31.4
+   "votes": 14252,
+   "pct": 31.71
   }
  ],
  "links": {

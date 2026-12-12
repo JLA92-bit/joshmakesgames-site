@@ -3,28 +3,29 @@
  "name": "Euroa",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/euroa-district-results",
  "status": 200,
- "fetched_at": "2026-12-10T11:15:34+00:00",
+ "fetched_at": "2026-12-12T11:10:04+00:00",
  "title": "Euroa election results 2026 | Victorian Electoral Commission",
- "last_updated": "Thursday, 10 December 2026 21:00:06",
+ "last_updated": "Saturday, 12 December 2026 21:36:20",
  "enrolment": 53147,
- "formal": 46301,
- "informal": 2291,
- "total_votes": 48592,
- "counted_pct": 91.43,
+ "formal": 46300,
+ "informal": 2306,
+ "total_votes": 48606,
+ "counted_pct": 91.46,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "94% Latest results by voting centre Primary results for Euroa District (Excel) Preference distribution results We are counting the votes in Euroa District and are updating this page regularly."
  ],
  "primary": [
   {
    "candidate": "CLEELAND, Annabelle",
    "party": "The Nationals",
-   "votes": 20101,
-   "pct": 43.41
+   "votes": 20103,
+   "pct": 43.42
   },
   {
    "candidate": "TAOUK, Moussa",
    "party": "Family First",
-   "votes": 766,
+   "votes": 763,
    "pct": 1.65
   },
   {
@@ -42,7 +43,7 @@
   {
    "candidate": "KELLY, Julian",
    "party": "Australian Labor Party",
-   "votes": 4461,
+   "votes": 4460,
    "pct": 9.63
   },
   {
@@ -54,22 +55,22 @@
   {
    "candidate": "LYLE, Zoe",
    "party": "Victorian Socialists",
-   "votes": 896,
+   "votes": 897,
    "pct": 1.94
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "CLEELAND, Annabelle",
    "party": "The Nationals",
-   "votes": 28995,
-   "pct": 62.63
+   "votes": 29002,
+   "pct": 62.64
   },
   {
    "candidate": "CAMPBELL, Steve",
    "party": "One Nation Victoria",
-   "votes": 17304,
-   "pct": 37.37
+   "votes": 17298,
+   "pct": 37.36
   }
  ],
  "links": {

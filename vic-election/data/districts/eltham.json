@@ -3,16 +3,17 @@
  "name": "Eltham",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/eltham-district-results",
  "status": 200,
- "fetched_at": "2026-12-10T11:15:35+00:00",
+ "fetched_at": "2026-12-12T11:10:03+00:00",
  "title": "Eltham election results 2026 | Victorian Electoral Commission",
- "last_updated": "Thursday, 10 December 2026 21:00:05",
+ "last_updated": "Saturday, 12 December 2026 21:36:19",
  "enrolment": 50567,
- "formal": 46145,
- "informal": 1637,
- "total_votes": 47782,
- "counted_pct": 94.49,
+ "formal": 46131,
+ "informal": 1657,
+ "total_votes": 47788,
+ "counted_pct": 94.5,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "08% Latest results by voting centre Primary results for Eltham District (Excel) Preference distribution results We are counting the votes in Eltham District and are updating this page regularly."
  ],
  "primary": [
   {
@@ -24,13 +25,13 @@
   {
    "candidate": "BYRNES, Paul",
    "party": "Liberal",
-   "votes": 18055,
-   "pct": 39.13
+   "votes": 18059,
+   "pct": 39.15
   },
   {
    "candidate": "BROOKSBY, Louise",
    "party": "Animal Justice Party",
-   "votes": 881,
+   "votes": 880,
    "pct": 1.91
   },
   {
@@ -42,34 +43,34 @@
   {
    "candidate": "WARD, Vicki",
    "party": "Australian Labor Party",
-   "votes": 9731,
-   "pct": 21.09
+   "votes": 9723,
+   "pct": 21.08
   },
   {
    "candidate": "WEATHERLEY, Jessie",
    "party": "One Nation Victoria",
-   "votes": 7483,
-   "pct": 16.22
+   "votes": 7471,
+   "pct": 16.2
   },
   {
    "candidate": "BUSBRIDGE, Rachel",
    "party": "The Greens",
-   "votes": 7878,
-   "pct": 17.07
+   "votes": 7881,
+   "pct": 17.08
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "BYRNES, Paul",
    "party": "Liberal",
-   "votes": 27329,
-   "pct": 59.24
+   "votes": 26796,
+   "pct": 58.09
   },
   {
    "candidate": "BUSBRIDGE, Rachel",
    "party": "The Greens",
-   "votes": 18804,
-   "pct": 40.76
+   "votes": 19335,
+   "pct": 41.91
   }
  ],
  "links": {
