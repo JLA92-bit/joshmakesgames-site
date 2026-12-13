@@ -3,35 +3,36 @@
  "name": "Bellarine",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/bellarine-district-results",
  "status": 200,
- "fetched_at": "2026-12-11T21:11:45+00:00",
+ "fetched_at": "2026-12-13T16:44:25+00:00",
  "title": "Bellarine election results 2026 | Victorian Electoral Commission",
- "last_updated": "Friday, 11 December 2026 23:42:05",
+ "last_updated": "Sunday, 13 December 2026 21:00:03",
  "enrolment": 59824,
- "formal": 53050,
+ "formal": 53035,
  "informal": 2807,
- "total_votes": 55857,
- "counted_pct": 93.37,
+ "total_votes": 55842,
+ "counted_pct": 93.34,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "20% Latest results by voting centre Primary results for Bellarine District (Excel) Preference distribution results We are counting the votes in Bellarine District and are updating this page regularly."
  ],
  "primary": [
   {
    "candidate": "WHITEHEAD, Callum",
    "party": "Liberal",
-   "votes": 19286,
-   "pct": 36.35
+   "votes": 19290,
+   "pct": 36.37
   },
   {
    "candidate": "MARCHANT, Alison",
    "party": "Australian Labor Party",
-   "votes": 11791,
+   "votes": 11792,
    "pct": 22.23
   },
   {
    "candidate": "MCRAE, Ross",
    "party": "One Nation Victoria",
-   "votes": 10090,
-   "pct": 19.02
+   "votes": 10068,
+   "pct": 18.98
   },
   {
    "candidate": "KEOGH, Ronan",
@@ -48,8 +49,8 @@
   {
    "candidate": "MANUELL, Guy",
    "party": "Family First",
-   "votes": 681,
-   "pct": 1.28
+   "votes": 682,
+   "pct": 1.29
   },
   {
    "candidate": "WILLIAMS, Dom",
@@ -60,22 +61,22 @@
   {
    "candidate": "POPE, Mitch",
    "party": "The Greens",
-   "votes": 9120,
-   "pct": 17.19
+   "votes": 9121,
+   "pct": 17.2
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "WHITEHEAD, Callum",
    "party": "Liberal",
-   "votes": 30970,
-   "pct": 59.16
+   "votes": 31399,
+   "pct": 59.2
   },
   {
    "candidate": "MARCHANT, Alison",
    "party": "Australian Labor Party",
-   "votes": 21381,
-   "pct": 40.84
+   "votes": 21636,
+   "pct": 40.8
   }
  ],
  "links": {

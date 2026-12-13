@@ -3,40 +3,41 @@
  "name": "Eureka",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/eureka-district-results",
  "status": 200,
- "fetched_at": "2026-12-11T21:12:00+00:00",
+ "fetched_at": "2026-12-13T16:44:36+00:00",
  "title": "Eureka election results 2026 | Victorian Electoral Commission",
- "last_updated": "Friday, 11 December 2026 23:42:09",
+ "last_updated": "Sunday, 13 December 2026 21:00:07",
  "enrolment": 58117,
- "formal": 50249,
- "informal": 3718,
+ "formal": 50242,
+ "informal": 3725,
  "total_votes": 53967,
  "counted_pct": 92.86,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "02% Latest results by voting centre Primary results for Eureka District (Excel) Preference distribution results We are counting the votes in Eureka District and are updating this page regularly."
  ],
  "primary": [
   {
    "candidate": "ZIVKOVIC, Belinda",
    "party": "",
-   "votes": 1261,
+   "votes": 1259,
    "pct": 2.51
   },
   {
    "candidate": "McCOLL, Sam",
    "party": "The Greens",
-   "votes": 7388,
-   "pct": 14.7
+   "votes": 7394,
+   "pct": 14.72
   },
   {
    "candidate": "SETTLE, Michaela",
    "party": "Australian Labor Party",
-   "votes": 8428,
-   "pct": 16.77
+   "votes": 8419,
+   "pct": 16.76
   },
   {
    "candidate": "RAVEN, Andy",
    "party": "Victorian Socialists",
-   "votes": 1176,
+   "votes": 1177,
    "pct": 2.34
   },
   {
@@ -48,26 +49,40 @@
   {
    "candidate": "MORRISON, Wendy",
    "party": "Animal Justice Party",
-   "votes": 870,
+   "votes": 869,
    "pct": 1.73
   },
   {
    "candidate": "BALLINGER, Paul",
    "party": "One Nation Victoria",
-   "votes": 15248,
-   "pct": 30.34
+   "votes": 15257,
+   "pct": 30.37
   },
   {
    "candidate": "MUIR, Emma",
    "party": "Liberal",
-   "votes": 13837,
-   "pct": 27.54
+   "votes": 13827,
+   "pct": 27.52
   },
   {
    "candidate": "VENDITTI-TAYLOR, Steven",
    "party": "",
-   "votes": 1014,
+   "votes": 1013,
    "pct": 2.02
+  }
+ ],
+ "final": [
+  {
+   "candidate": "McCOLL, Sam",
+   "party": "The Greens",
+   "votes": 21509,
+   "pct": 42.81
+  },
+  {
+   "candidate": "BALLINGER, Paul",
+   "party": "One Nation Victoria",
+   "votes": 28733,
+   "pct": 57.19
   }
  ],
  "links": {
