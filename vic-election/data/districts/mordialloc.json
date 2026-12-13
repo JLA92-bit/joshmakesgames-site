@@ -3,79 +3,80 @@
  "name": "Mordialloc",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/mordialloc-district-results",
  "status": 200,
- "fetched_at": "2026-12-11T04:27:14+00:00",
+ "fetched_at": "2026-12-13T02:50:38+00:00",
  "title": "Mordialloc election results 2026 | Victorian Electoral Commission",
- "last_updated": "Friday, 11 December 2026 15:00:10",
+ "last_updated": "Sunday, 13 December 2026 13:00:10",
  "enrolment": 54102,
- "formal": 48449,
- "informal": 2166,
- "total_votes": 50615,
- "counted_pct": 93.55,
+ "formal": 48417,
+ "informal": 2185,
+ "total_votes": 50602,
+ "counted_pct": 93.53,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "19% Latest results by voting centre Primary results for Mordialloc District (Excel) Preference distribution results We are counting the votes in Mordialloc District and are updating this page regularly."
  ],
  "primary": [
   {
    "candidate": "O'HALLORAN, Paul",
    "party": "Liberal",
-   "votes": 20776,
-   "pct": 42.88
+   "votes": 20771,
+   "pct": 42.9
   },
   {
    "candidate": "HOSSAIN, Mahee",
    "party": "Victorian Socialists",
-   "votes": 1536,
-   "pct": 3.17
+   "votes": 1532,
+   "pct": 3.16
   },
   {
    "candidate": "POTUCEK, Lily",
    "party": "Family First",
-   "votes": 694,
+   "votes": 692,
    "pct": 1.43
   },
   {
    "candidate": "VERSTEEGEN, Rachel",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 369,
+   "votes": 368,
    "pct": 0.76
   },
   {
    "candidate": "TICEHURST, Nadia",
    "party": "One Nation Victoria",
-   "votes": 6755,
-   "pct": 13.94
+   "votes": 6746,
+   "pct": 13.93
   },
   {
    "candidate": "BRESKIN, Alex",
    "party": "The Greens",
-   "votes": 7020,
+   "votes": 7017,
    "pct": 14.49
   },
   {
    "candidate": "RICHARDSON, Tim",
    "party": "Australian Labor Party",
-   "votes": 10234,
-   "pct": 21.12
+   "votes": 10229,
+   "pct": 21.13
   },
   {
    "candidate": "THOMPSON, Renee",
    "party": "Legalise Cannabis Victoria",
-   "votes": 1065,
-   "pct": 2.2
+   "votes": 1062,
+   "pct": 2.19
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "O'HALLORAN, Paul",
    "party": "Liberal",
-   "votes": 29842,
-   "pct": 61.59
+   "votes": 29894,
+   "pct": 61.74
   },
   {
    "candidate": "RICHARDSON, Tim",
    "party": "Australian Labor Party",
-   "votes": 18607,
-   "pct": 38.41
+   "votes": 18523,
+   "pct": 38.26
   }
  ],
  "links": {

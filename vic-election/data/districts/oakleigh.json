@@ -3,16 +3,17 @@
  "name": "Oakleigh",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/oakleigh-district-results",
  "status": 200,
- "fetched_at": "2026-12-11T04:27:16+00:00",
+ "fetched_at": "2026-12-13T02:50:43+00:00",
  "title": "Oakleigh election results 2026 | Victorian Electoral Commission",
- "last_updated": "Friday, 11 December 2026 15:00:11",
+ "last_updated": "Sunday, 13 December 2026 13:00:12",
  "enrolment": 54228,
  "formal": 48321,
  "informal": 1261,
  "total_votes": 49582,
  "counted_pct": 91.43,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "12% Latest results by voting centre Primary results for Oakleigh District (Excel) Preference distribution results We are counting the votes in Oakleigh District and are updating this page regularly."
  ],
  "primary": [
   {
@@ -52,18 +53,18 @@
    "pct": 4.12
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "DIMOPOULOS, Steve",
    "party": "Australian Labor Party",
-   "votes": 22931,
-   "pct": 47.85
+   "votes": 23075,
+   "pct": 47.75
   },
   {
    "candidate": "JUNG, Martin",
    "party": "Liberal",
-   "votes": 24993,
-   "pct": 52.15
+   "votes": 25246,
+   "pct": 52.25
   }
  ],
  "links": {

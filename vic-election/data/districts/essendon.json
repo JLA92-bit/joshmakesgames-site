@@ -3,16 +3,17 @@
  "name": "Essendon",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/essendon-district-results",
  "status": 200,
- "fetched_at": "2026-12-11T04:27:02+00:00",
+ "fetched_at": "2026-12-13T02:50:28+00:00",
  "title": "Essendon election results 2026 | Victorian Electoral Commission",
- "last_updated": "Friday, 11 December 2026 15:00:06",
+ "last_updated": "Sunday, 13 December 2026 13:00:05",
  "enrolment": 53729,
- "formal": 46490,
- "informal": 2760,
- "total_votes": 49250,
- "counted_pct": 91.66,
+ "formal": 46486,
+ "informal": 2767,
+ "total_votes": 49253,
+ "counted_pct": 91.67,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "02% Latest results by voting centre Primary results for Essendon District (Excel) Preference distribution results We are counting the votes in Essendon District and are updating this page regularly."
  ],
  "primary": [
   {
@@ -30,8 +31,8 @@
   {
    "candidate": "LE DEUX, Tommy",
    "party": "Liberal",
-   "votes": 13913,
-   "pct": 29.93
+   "votes": 13916,
+   "pct": 29.94
   },
   {
    "candidate": "MOHAMUD, Anab",
@@ -42,40 +43,40 @@
   {
    "candidate": "THEODOSIS, Kat",
    "party": "Australian Labor Party",
-   "votes": 8497,
-   "pct": 18.28
+   "votes": 8490,
+   "pct": 18.26
   },
   {
    "candidate": "WILLIAMS, James",
    "party": "The Greens",
-   "votes": 7912,
+   "votes": 7914,
    "pct": 17.02
   },
   {
    "candidate": "YILDIZ, Oscar",
    "party": "",
-   "votes": 4267,
+   "votes": 4266,
    "pct": 9.18
   },
   {
    "candidate": "KEDEM, Michal",
    "party": "Victorian Socialists",
-   "votes": 3728,
+   "votes": 3727,
    "pct": 8.02
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "LE DEUX, Tommy",
    "party": "Liberal",
-   "votes": 24282,
-   "pct": 52.23
+   "votes": 24057,
+   "pct": 51.75
   },
   {
-   "candidate": "THEODOSIS, Kat",
-   "party": "Australian Labor Party",
-   "votes": 22208,
-   "pct": 47.77
+   "candidate": "WILLIAMS, James",
+   "party": "The Greens",
+   "votes": 22429,
+   "pct": 48.25
   }
  ],
  "links": {

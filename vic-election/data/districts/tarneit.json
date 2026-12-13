@@ -3,16 +3,17 @@
  "name": "Tarneit",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/tarneit-district-results",
  "status": 200,
- "fetched_at": "2026-12-11T04:27:23+00:00",
+ "fetched_at": "2026-12-13T02:50:53+00:00",
  "title": "Tarneit election results 2026 | Victorian Electoral Commission",
- "last_updated": "Friday, 11 December 2026 15:00:15",
+ "last_updated": "Sunday, 13 December 2026 13:00:16",
  "enrolment": 60755,
  "formal": 49258,
  "informal": 5167,
  "total_votes": 54425,
  "counted_pct": 89.58,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "70% Latest results by voting centre Primary results for Tarneit District (Excel) Preference distribution results We are counting the votes in Tarneit District and are updating this page regularly."
  ],
  "primary": [
   {
@@ -88,18 +89,18 @@
    "pct": 0.7
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "WIGHT, Dylan",
    "party": "Australian Labor Party",
-   "votes": 22313,
-   "pct": 45.3
+   "votes": 22353,
+   "pct": 45.38
   },
   {
    "candidate": "UPPARLAPALLE, Venkat Ram",
    "party": "Liberal",
-   "votes": 26945,
-   "pct": 54.7
+   "votes": 26905,
+   "pct": 54.62
   }
  ],
  "links": {

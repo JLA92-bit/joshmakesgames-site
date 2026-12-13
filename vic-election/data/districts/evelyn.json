@@ -3,16 +3,17 @@
  "name": "Evelyn",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/evelyn-district-results",
  "status": 200,
- "fetched_at": "2026-12-11T04:27:06+00:00",
+ "fetched_at": "2026-12-13T02:50:29+00:00",
  "title": "Evelyn election results 2026 | Victorian Electoral Commission",
- "last_updated": "Friday, 11 December 2026 15:00:06",
+ "last_updated": "Sunday, 13 December 2026 13:00:05",
  "enrolment": 53163,
- "formal": 47730,
- "informal": 2083,
+ "formal": 47711,
+ "informal": 2102,
  "total_votes": 49813,
  "counted_pct": 93.7,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "85% Latest results by voting centre Primary results for Evelyn District (Excel) Preference distribution results We are counting the votes in Evelyn District and are updating this page regularly."
  ],
  "primary": [
   {
@@ -24,20 +25,20 @@
   {
    "candidate": "O'BRIEN, Michelle",
    "party": "Family First",
-   "votes": 1303,
+   "votes": 1301,
    "pct": 2.73
   },
   {
    "candidate": "HENLEY, Andrew",
    "party": "The Greens",
-   "votes": 6091,
-   "pct": 12.76
+   "votes": 6085,
+   "pct": 12.75
   },
   {
    "candidate": "VALLENCE, Bridget",
    "party": "Liberal",
-   "votes": 20003,
-   "pct": 41.91
+   "votes": 19992,
+   "pct": 41.9
   },
   {
    "candidate": "HEALD, Jan",
@@ -49,7 +50,7 @@
    "candidate": "KILLEY, Daniel",
    "party": "One Nation Victoria",
    "votes": 12120,
-   "pct": 25.39
+   "pct": 25.4
   },
   {
    "candidate": "SCANLON, James",
@@ -58,18 +59,18 @@
    "pct": 2.85
   }
  ],
- "tcp": [
-  {
-   "candidate": "HENLEY, Andrew",
-   "party": "The Greens",
-   "votes": 14646,
-   "pct": 30.69
-  },
+ "final": [
   {
    "candidate": "VALLENCE, Bridget",
    "party": "Liberal",
-   "votes": 33084,
-   "pct": 69.31
+   "votes": 33260,
+   "pct": 69.71
+  },
+  {
+   "candidate": "KILLEY, Daniel",
+   "party": "One Nation Victoria",
+   "votes": 14451,
+   "pct": 30.29
   }
  ],
  "links": {

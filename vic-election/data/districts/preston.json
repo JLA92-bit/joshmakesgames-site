@@ -3,16 +3,17 @@
  "name": "Preston",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/preston-district-results",
  "status": 200,
- "fetched_at": "2026-12-11T04:27:18+00:00",
+ "fetched_at": "2026-12-13T02:50:48+00:00",
  "title": "Preston election results 2026 | Victorian Electoral Commission",
- "last_updated": "Friday, 11 December 2026 15:00:13",
+ "last_updated": "Sunday, 13 December 2026 13:00:13",
  "enrolment": 53545,
- "formal": 43861,
- "informal": 4078,
- "total_votes": 47939,
- "counted_pct": 89.53,
+ "formal": 43846,
+ "informal": 4089,
+ "total_votes": 47935,
+ "counted_pct": 89.52,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "72% Latest results by voting centre Primary results for Preston District (Excel) Preference distribution results We are counting the votes in Preston District and are updating this page regularly."
  ],
  "primary": [
   {
@@ -30,31 +31,31 @@
   {
    "candidate": "AL KATRANJI, Hamza",
    "party": "Liberal",
-   "votes": 8832,
-   "pct": 20.14
+   "votes": 8833,
+   "pct": 20.15
   },
   {
    "candidate": "VALENCIA, Julio",
    "party": "Family First",
-   "votes": 619,
+   "votes": 618,
    "pct": 1.41
   },
   {
    "candidate": "FOWLES, William",
    "party": "",
-   "votes": 123,
+   "votes": 122,
    "pct": 0.28
   },
   {
    "candidate": "SANGARYA, Loki",
    "party": "The Greens",
    "votes": 9050,
-   "pct": 20.63
+   "pct": 20.64
   },
   {
    "candidate": "ASHMORE, Serena",
    "party": "Victorian Socialists",
-   "votes": 6099,
+   "votes": 6098,
    "pct": 13.91
   },
   {
@@ -66,34 +67,34 @@
   {
    "candidate": "GUARDIANI, Franco",
    "party": "One Nation Victoria",
-   "votes": 5784,
-   "pct": 13.19
+   "votes": 5780,
+   "pct": 13.18
   },
   {
    "candidate": "DOWER, Simon",
    "party": "Climate Action Now",
-   "votes": 158,
+   "votes": 156,
    "pct": 0.36
   },
   {
    "candidate": "LAMBERT, Nathan",
    "party": "Australian Labor Party",
-   "votes": 9967,
+   "votes": 9960,
    "pct": 22.72
   }
  ],
- "tcp": [
+ "final": [
+  {
+   "candidate": "AL KATRANJI, Hamza",
+   "party": "Liberal",
+   "votes": 16953,
+   "pct": 38.66
+  },
   {
    "candidate": "SANGARYA, Loki",
    "party": "The Greens",
-   "votes": 25260,
-   "pct": 57.59
-  },
-  {
-   "candidate": "LAMBERT, Nathan",
-   "party": "Australian Labor Party",
-   "votes": 18601,
-   "pct": 42.41
+   "votes": 26893,
+   "pct": 61.34
   }
  ],
  "links": {

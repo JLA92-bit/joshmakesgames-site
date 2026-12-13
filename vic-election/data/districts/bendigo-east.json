@@ -3,16 +3,17 @@
  "name": "Bendigo East",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/bendigo-east-district-results",
  "status": 200,
- "fetched_at": "2026-12-11T04:26:55+00:00",
+ "fetched_at": "2026-12-13T02:50:18+00:00",
  "title": "Bendigo East election results 2026 | Victorian Electoral Commission",
- "last_updated": "Friday, 11 December 2026 15:00:02",
+ "last_updated": "Sunday, 13 December 2026 13:00:03",
  "enrolment": 56152,
- "formal": 48784,
- "informal": 3336,
+ "formal": 48773,
+ "informal": 3347,
  "total_votes": 52120,
  "counted_pct": 92.82,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "19% Latest results by voting centre Primary results for Bendigo East District (Excel) Preference distribution results We are counting the votes in Bendigo East District and are updating this page regularly."
  ],
  "primary": [
   {
@@ -36,14 +37,14 @@
   {
    "candidate": "HAWKEN, Cheryl",
    "party": "One Nation Victoria",
-   "votes": 10814,
-   "pct": 22.17
+   "votes": 10803,
+   "pct": 22.15
   },
   {
    "candidate": "LETHLEAN, Andrew",
    "party": "The Nationals",
    "votes": 18704,
-   "pct": 38.34
+   "pct": 38.35
   },
   {
    "candidate": "WRIGHT, Liz",
@@ -61,27 +62,27 @@
    "candidate": "RICKWOOD, Tim",
    "party": "Australian Labor Party",
    "votes": 8216,
-   "pct": 16.84
+   "pct": 16.85
   },
   {
    "candidate": "TOLHURST, Michael",
    "party": "The Greens",
    "votes": 5943,
-   "pct": 12.18
+   "pct": 12.19
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "LETHLEAN, Andrew",
    "party": "The Nationals",
-   "votes": 32560,
-   "pct": 66.74
+   "votes": 32514,
+   "pct": 66.66
   },
   {
    "candidate": "RICKWOOD, Tim",
    "party": "Australian Labor Party",
-   "votes": 16224,
-   "pct": 33.26
+   "votes": 16259,
+   "pct": 33.34
   }
  ],
  "links": {
