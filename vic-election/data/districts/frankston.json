@@ -3,16 +3,17 @@
  "name": "Frankston",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/frankston-district-results",
  "status": 200,
- "fetched_at": "2026-12-12T11:10:06+00:00",
+ "fetched_at": "2026-12-14T06:48:38+00:00",
  "title": "Frankston election results 2026 | Victorian Electoral Commission",
- "last_updated": "Saturday, 12 December 2026 21:36:20",
+ "last_updated": "Monday, 14 December 2026 16:39:38",
  "enrolment": 51237,
  "formal": 42676,
  "informal": 3203,
  "total_votes": 45879,
  "counted_pct": 89.54,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "03% Latest results by voting centre Primary results for Frankston District (Excel) Preference distribution results We are counting the votes in Frankston District and are updating this page regularly."
  ],
  "primary": [
   {
@@ -82,18 +83,18 @@
    "pct": 3.03
   }
  ],
- "tcp": [
-  {
-   "candidate": "EDBROOKE, Paul",
-   "party": "Australian Labor Party",
-   "votes": 17958,
-   "pct": 42.08
-  },
+ "final": [
   {
    "candidate": "AMBRY, Bree",
    "party": "Liberal",
-   "votes": 24718,
-   "pct": 57.92
+   "votes": 23722,
+   "pct": 55.59
+  },
+  {
+   "candidate": "GOULAS, Katie",
+   "party": "The Greens",
+   "votes": 18954,
+   "pct": 44.41
   }
  ],
  "links": {

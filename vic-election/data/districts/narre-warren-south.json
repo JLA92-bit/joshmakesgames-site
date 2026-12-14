@@ -3,46 +3,47 @@
  "name": "Narre Warren South",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/narre-warren-south-district-results",
  "status": 200,
- "fetched_at": "2026-12-10T11:15:46+00:00",
+ "fetched_at": "2026-12-14T06:48:48+00:00",
  "title": "Narre Warren South election results 2026 | Victorian Electoral Commission",
- "last_updated": "Thursday, 10 December 2026 21:00:11",
+ "last_updated": "Monday, 14 December 2026 16:39:48",
  "enrolment": 57195,
- "formal": 48327,
- "informal": 3656,
+ "formal": 48319,
+ "informal": 3664,
  "total_votes": 51983,
  "counted_pct": 90.89,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "15% Latest results by voting centre Primary results for Narre Warren South District (Excel) Preference distribution results We are counting the votes in Narre Warren South District and are updating this page regularly."
  ],
  "primary": [
   {
    "candidate": "McCRACKEN, Bailey",
    "party": "Victorian Socialists",
-   "votes": 1221,
-   "pct": 2.53
+   "votes": 1219,
+   "pct": 2.52
   },
   {
    "candidate": "CURRIE, Alan",
    "party": "Family First",
-   "votes": 1362,
-   "pct": 2.82
+   "votes": 1360,
+   "pct": 2.81
   },
   {
    "candidate": "HAMMOND, Trevor",
    "party": "One Nation Victoria",
-   "votes": 10727,
+   "votes": 10726,
    "pct": 22.2
   },
   {
    "candidate": "DENKER, Lydia",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 524,
+   "votes": 521,
    "pct": 1.08
   },
   {
    "candidate": "WATSON, Scott",
    "party": "",
-   "votes": 1763,
+   "votes": 1762,
    "pct": 3.65
   },
   {
@@ -55,27 +56,27 @@
    "candidate": "KOOMEN, Stefan",
    "party": "Australian Labor Party",
    "votes": 13195,
-   "pct": 27.3
+   "pct": 27.31
   },
   {
    "candidate": "PETERSON, Norliah",
    "party": "Liberal",
-   "votes": 12633,
-   "pct": 26.14
+   "votes": 12634,
+   "pct": 26.15
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "KOOMEN, Stefan",
    "party": "Australian Labor Party",
-   "votes": 23058,
-   "pct": 47.71
+   "votes": 23021,
+   "pct": 47.64
   },
   {
    "candidate": "PETERSON, Norliah",
    "party": "Liberal",
-   "votes": 25268,
-   "pct": 52.29
+   "votes": 25298,
+   "pct": 52.36
   }
  ],
  "links": {

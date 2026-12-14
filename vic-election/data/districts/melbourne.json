@@ -3,85 +3,86 @@
  "name": "Melbourne",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/melbourne-district-results",
  "status": 200,
- "fetched_at": "2026-12-10T11:15:44+00:00",
+ "fetched_at": "2026-12-14T06:48:44+00:00",
  "title": "Melbourne election results 2026 | Victorian Electoral Commission",
- "last_updated": "Thursday, 10 December 2026 21:00:09",
+ "last_updated": "Monday, 14 December 2026 16:39:44",
  "enrolment": 57336,
- "formal": 47201,
- "informal": 2179,
- "total_votes": 49380,
- "counted_pct": 86.12,
+ "formal": 47176,
+ "informal": 2236,
+ "total_votes": 49412,
+ "counted_pct": 86.18,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "85% Latest results by voting centre Primary results for Melbourne District (Excel) Preference distribution results We are counting the votes in Melbourne District and are updating this page regularly."
  ],
  "primary": [
   {
    "candidate": "TUCKFIELD, Rowan",
    "party": "",
-   "votes": 523,
-   "pct": 1.11
+   "votes": 518,
+   "pct": 1.1
   },
   {
    "candidate": "SANDELL, Ellen",
    "party": "The Greens",
-   "votes": 17961,
-   "pct": 38.05
+   "votes": 17969,
+   "pct": 38.09
   },
   {
    "candidate": "MCCATHIE, Rob",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 367,
-   "pct": 0.78
+   "votes": 364,
+   "pct": 0.77
   },
   {
    "candidate": "GRIFFITHS, Davydd",
    "party": "Australian Labor Party",
-   "votes": 7770,
-   "pct": 16.46
+   "votes": 7733,
+   "pct": 16.39
   },
   {
    "candidate": "YUSUF, Mohamed",
    "party": "",
-   "votes": 613,
+   "votes": 611,
    "pct": 1.3
   },
   {
    "candidate": "JONES, Naomi",
    "party": "Animal Justice Party",
-   "votes": 779,
+   "votes": 780,
    "pct": 1.65
   },
   {
    "candidate": "CAMILLO, Rafael",
    "party": "Liberal",
-   "votes": 10376,
-   "pct": 21.98
+   "votes": 10390,
+   "pct": 22.02
   },
   {
    "candidate": "VAN DEN LAMB, Jordan",
    "party": "Victorian Socialists",
-   "votes": 5578,
-   "pct": 11.82
+   "votes": 5580,
+   "pct": 11.83
   },
   {
    "candidate": "COURTIS, Phillip",
    "party": "One Nation Victoria",
-   "votes": 3234,
+   "votes": 3231,
    "pct": 6.85
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "SANDELL, Ellen",
    "party": "The Greens",
-   "votes": 31945,
-   "pct": 67.68
+   "votes": 31907,
+   "pct": 67.63
   },
   {
    "candidate": "CAMILLO, Rafael",
    "party": "Liberal",
-   "votes": 15256,
-   "pct": 32.32
+   "votes": 15269,
+   "pct": 32.37
   }
  ],
  "links": {

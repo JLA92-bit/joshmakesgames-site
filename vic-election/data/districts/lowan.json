@@ -3,53 +3,53 @@
  "name": "Lowan",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/lowan-district-results",
  "status": 200,
- "fetched_at": "2026-12-10T11:15:41+00:00",
+ "fetched_at": "2026-12-14T06:48:42+00:00",
  "title": "Lowan election results 2026 | Victorian Electoral Commission",
- "last_updated": "Thursday, 10 December 2026 21:00:09",
+ "elected": "KEALY, Emma",
  "enrolment": 51035,
- "formal": 44211,
- "informal": 3026,
- "total_votes": 47237,
- "counted_pct": 92.56,
+ "formal": 44194,
+ "informal": 3048,
+ "total_votes": 47242,
+ "counted_pct": 92.57,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "33% Latest results by voting centre Primary results for Lowan District (Excel) Preference distribution results We are counting the votes in Lowan District and are updating this page regularly."
  ],
  "primary": [
   {
    "candidate": "BUTLER, Kieran",
    "party": "",
-   "votes": 879,
-   "pct": 1.99
+   "votes": 875,
+   "pct": 1.98
   },
   {
    "candidate": "HYSLOP, Karen",
    "party": "Australian Democrats",
-   "votes": 784,
-   "pct": 1.77
+   "votes": 780,
+   "pct": 1.76
   },
   {
    "candidate": "KEALY, Emma",
    "party": "The Nationals",
-   "votes": 18824,
-   "pct": 42.58
+   "votes": 18830,
+   "pct": 42.61
   },
   {
    "candidate": "PAVLOVICH, Sue",
    "party": "Australian Labor Party",
-   "votes": 3641,
-   "pct": 8.24
+   "votes": 3635,
+   "pct": 8.23
   },
   {
    "candidate": "ELMES, Lee-Ann",
    "party": "Family First",
-   "votes": 1016,
-   "pct": 2.3
+   "votes": 1010,
+   "pct": 2.29
   },
   {
    "candidate": "PARTRIDGE, Andrew",
    "party": "One Nation Victoria",
-   "votes": 14848,
-   "pct": 33.58
+   "votes": 14849,
+   "pct": 33.6
   },
   {
    "candidate": "DOWNEY, Jos",
@@ -60,22 +60,22 @@
   {
    "candidate": "MORAN, Jeff",
    "party": "The Greens",
-   "votes": 3685,
-   "pct": 8.34
+   "votes": 3681,
+   "pct": 8.33
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "KEALY, Emma",
    "party": "The Nationals",
-   "votes": 27161,
-   "pct": 61.43
+   "votes": 27175,
+   "pct": 61.49
   },
   {
    "candidate": "PARTRIDGE, Andrew",
    "party": "One Nation Victoria",
-   "votes": 17050,
-   "pct": 38.57
+   "votes": 17019,
+   "pct": 38.51
   }
  ],
  "links": {

@@ -3,22 +3,23 @@
  "name": "Monbulk",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/monbulk-district-results",
  "status": 200,
- "fetched_at": "2026-12-10T11:15:43+00:00",
+ "fetched_at": "2026-12-14T06:48:45+00:00",
  "title": "Monbulk election results 2026 | Victorian Electoral Commission",
- "last_updated": "Thursday, 10 December 2026 21:00:10",
+ "last_updated": "Monday, 14 December 2026 16:39:46",
  "enrolment": 50003,
- "formal": 44692,
- "informal": 1828,
- "total_votes": 46520,
- "counted_pct": 93.03,
+ "formal": 44711,
+ "informal": 1840,
+ "total_votes": 46551,
+ "counted_pct": 93.1,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "49% Latest results by voting centre Primary results for Monbulk District (Excel) Preference distribution results We are counting the votes in Monbulk District and are updating this page regularly."
  ],
  "primary": [
   {
    "candidate": "FITZMAURICE, Clare",
    "party": "Liberal",
-   "votes": 13160,
+   "votes": 13169,
    "pct": 29.45
   },
   {
@@ -30,20 +31,20 @@
   {
    "candidate": "DE MARTINO, Daniela",
    "party": "Australian Labor Party",
-   "votes": 8970,
+   "votes": 8972,
    "pct": 20.07
   },
   {
    "candidate": "DOWELL, Adrian",
    "party": "One Nation Victoria",
-   "votes": 9831,
-   "pct": 22.0
+   "votes": 9829,
+   "pct": 21.98
   },
   {
    "candidate": "BLAIR, Merran",
    "party": "The Greens",
-   "votes": 8552,
-   "pct": 19.14
+   "votes": 8562,
+   "pct": 19.15
   },
   {
    "candidate": "WORMALD, Alyssa",
@@ -58,18 +59,18 @@
    "pct": 4.49
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "FITZMAURICE, Clare",
    "party": "Liberal",
-   "votes": 24786,
-   "pct": 55.46
+   "votes": 24104,
+   "pct": 53.91
   },
   {
-   "candidate": "DE MARTINO, Daniela",
-   "party": "Australian Labor Party",
-   "votes": 19906,
-   "pct": 44.54
+   "candidate": "BLAIR, Merran",
+   "party": "The Greens",
+   "votes": 20607,
+   "pct": 46.09
   }
  ],
  "links": {

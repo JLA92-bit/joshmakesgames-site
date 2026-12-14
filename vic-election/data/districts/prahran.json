@@ -3,16 +3,17 @@
  "name": "Prahran",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/prahran-district-results",
  "status": 200,
- "fetched_at": "2026-12-10T11:15:51+00:00",
+ "fetched_at": "2026-12-14T06:48:53+00:00",
  "title": "Prahran election results 2026 | Victorian Electoral Commission",
- "last_updated": "Thursday, 10 December 2026 21:00:13",
+ "last_updated": "Monday, 14 December 2026 16:39:53",
  "enrolment": 49678,
- "formal": 40747,
- "informal": 2752,
- "total_votes": 43499,
- "counted_pct": 87.56,
+ "formal": 40756,
+ "informal": 2756,
+ "total_votes": 43512,
+ "counted_pct": 87.59,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "54% Latest results by voting centre Primary results for Prahran District (Excel) Preference distribution results We are counting the votes in Prahran District and are updating this page regularly."
  ],
  "primary": [
   {
@@ -24,8 +25,8 @@
   {
    "candidate": "O'NEILL, G. Daniel",
    "party": "Animal Justice Party",
-   "votes": 664,
-   "pct": 1.63
+   "votes": 662,
+   "pct": 1.62
   },
   {
    "candidate": "LEETON WATTS, George",
@@ -36,7 +37,7 @@
   {
    "candidate": "WESTAWAY, Rachel",
    "party": "Liberal",
-   "votes": 16283,
+   "votes": 16286,
    "pct": 39.96
   },
   {
@@ -48,13 +49,13 @@
   {
    "candidate": "WONG, Nicholas",
    "party": "Climate Action Now",
-   "votes": 125,
+   "votes": 126,
    "pct": 0.31
   },
   {
    "candidate": "JONES, Daniel",
    "party": "Free Palestine",
-   "votes": 154,
+   "votes": 153,
    "pct": 0.38
   },
   {
@@ -72,40 +73,40 @@
   {
    "candidate": "JONAS, Morgan",
    "party": "Safety Victoria – Violent Crime Prevention",
-   "votes": 284,
-   "pct": 0.7
+   "votes": 283,
+   "pct": 0.69
   },
   {
    "candidate": "VIRSU, Shaun",
    "party": "One Nation Victoria",
-   "votes": 2918,
+   "votes": 2917,
    "pct": 7.16
   },
   {
    "candidate": "HOPPER, Meghan",
    "party": "Australian Labor Party",
-   "votes": 5136,
-   "pct": 12.6
+   "votes": 5140,
+   "pct": 12.61
   },
   {
    "candidate": "DI CAMILLO, Angelica",
    "party": "The Greens",
-   "votes": 12442,
-   "pct": 30.53
+   "votes": 12448,
+   "pct": 30.54
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "WESTAWAY, Rachel",
    "party": "Liberal",
-   "votes": 20705,
-   "pct": 50.81
+   "votes": 20736,
+   "pct": 50.88
   },
   {
    "candidate": "DI CAMILLO, Angelica",
    "party": "The Greens",
-   "votes": 20042,
-   "pct": 49.19
+   "votes": 20020,
+   "pct": 49.12
   }
  ],
  "links": {

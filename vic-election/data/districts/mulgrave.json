@@ -3,52 +3,53 @@
  "name": "Mulgrave",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/mulgrave-district-results",
  "status": 200,
- "fetched_at": "2026-12-10T11:15:46+00:00",
+ "fetched_at": "2026-12-14T06:48:47+00:00",
  "title": "Mulgrave election results 2026 | Victorian Electoral Commission",
- "last_updated": "Thursday, 10 December 2026 21:00:10",
+ "last_updated": "Monday, 14 December 2026 16:39:47",
  "enrolment": 48090,
- "formal": 40583,
- "informal": 3093,
- "total_votes": 43676,
- "counted_pct": 90.82,
+ "formal": 40580,
+ "informal": 3099,
+ "total_votes": 43679,
+ "counted_pct": 90.83,
  "notes": [
-  "We have started rechecking the votes for this district election."
+  "We have started rechecking the votes for this district election.",
+  "42% Latest results by voting centre Primary results for Mulgrave District (Excel) Preference distribution results We are counting the votes in Mulgrave District and are updating this page regularly."
  ],
  "primary": [
   {
    "candidate": "REBBECHI, Cody",
    "party": "One Nation Victoria",
-   "votes": 5970,
-   "pct": 14.71
+   "votes": 5967,
+   "pct": 14.7
   },
   {
    "candidate": "SCHOFIELD, Paul J",
    "party": "The Greens",
-   "votes": 4535,
+   "votes": 4534,
    "pct": 11.17
   },
   {
    "candidate": "TRAN, Charles",
    "party": "Liberal",
-   "votes": 13752,
+   "votes": 13754,
    "pct": 33.89
   },
   {
    "candidate": "FOSTER, Eden",
    "party": "Australian Labor Party",
-   "votes": 11375,
+   "votes": 11376,
    "pct": 28.03
   },
   {
    "candidate": "THEODOSSOPOULOU, Fotini",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 465,
-   "pct": 1.15
+   "votes": 463,
+   "pct": 1.14
   },
   {
    "candidate": "DOBRZYNSKI, Stewart",
    "party": "Family First",
-   "votes": 689,
+   "votes": 690,
    "pct": 1.7
   },
   {
@@ -60,22 +61,22 @@
   {
    "candidate": "BUCHANAN, Connor",
    "party": "Victorian Socialists",
-   "votes": 982,
+   "votes": 981,
    "pct": 2.42
   }
  ],
- "tcp": [
+ "final": [
   {
    "candidate": "TRAN, Charles",
    "party": "Liberal",
-   "votes": 23038,
-   "pct": 56.79
+   "votes": 23025,
+   "pct": 56.74
   },
   {
    "candidate": "FOSTER, Eden",
    "party": "Australian Labor Party",
-   "votes": 17531,
-   "pct": 43.21
+   "votes": 17555,
+   "pct": 43.26
   }
  ],
  "links": {
