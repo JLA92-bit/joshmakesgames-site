@@ -3,16 +3,15 @@
  "name": "Mildura",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/mildura-district-results",
  "status": 200,
- "fetched_at": "2026-12-13T02:50:37+00:00",
+ "fetched_at": "2026-12-15T02:52:27+00:00",
  "title": "Mildura election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 13 December 2026 13:00:09",
+ "elected": "BENHAM, Jade",
  "enrolment": 48557,
- "formal": 40212,
- "informal": 2377,
- "total_votes": 42589,
+ "formal": 40208,
+ "informal": 2383,
+ "total_votes": 42591,
  "counted_pct": 87.71,
  "notes": [
-  "We have started rechecking the votes for this district election.",
   "50% Latest results by voting centre Primary results for Mildura District (Excel) Preference distribution results We are counting the votes in Mildura District and are updating this page regularly."
  ],
  "primary": [
@@ -25,20 +24,20 @@
   {
    "candidate": "COOPER, Guy",
    "party": "One Nation Victoria",
-   "votes": 15674,
-   "pct": 38.98
+   "votes": 15658,
+   "pct": 38.94
   },
   {
    "candidate": "NAYEF, Renee",
    "party": "Victorian Socialists",
-   "votes": 408,
+   "votes": 407,
    "pct": 1.01
   },
   {
    "candidate": "BENHAM, Jade",
    "party": "The Nationals",
-   "votes": 17304,
-   "pct": 43.03
+   "votes": 17315,
+   "pct": 43.06
   },
   {
    "candidate": "FRIES, Vanessa",
@@ -49,8 +48,8 @@
   {
    "candidate": "ZIGOURAS, Stella",
    "party": "Australian Labor Party",
-   "votes": 2481,
-   "pct": 6.17
+   "votes": 2483,
+   "pct": 6.18
   },
   {
    "candidate": "CLEMENTS, Katie",
@@ -63,14 +62,14 @@
   {
    "candidate": "COOPER, Guy",
    "party": "One Nation Victoria",
-   "votes": 17307,
-   "pct": 43.04
+   "votes": 17290,
+   "pct": 43.0
   },
   {
    "candidate": "BENHAM, Jade",
    "party": "The Nationals",
-   "votes": 22905,
-   "pct": 56.96
+   "votes": 22918,
+   "pct": 57.0
   }
  ],
  "links": {
