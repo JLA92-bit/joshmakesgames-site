@@ -3,81 +3,83 @@
  "name": "Eastern Victoria Region",
  "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Eastern-Victoria-Region-results",
  "status": 200,
- "fetched_at": "2026-12-15T22:22:33+00:00",
+ "fetched_at": "2026-12-16T19:44:41+00:00",
  "title": "Eastern Victoria Region election results 2026 | Victorian Electoral Commission",
- "last_updated": "Tuesday, 15 December 2026 20:17:54",
+ "last_updated": "Wednesday, 16 December 2026 17:00:04",
  "enrolment": 583167,
- "formal": 523457,
- "informal": 13345,
- "total_votes": 536802,
- "counted_pct": 92.05,
- "notes": [],
+ "formal": 523225,
+ "informal": 14088,
+ "total_votes": 537313,
+ "counted_pct": 92.14,
+ "notes": [
+  "Close Back to Results by region Home Results 2026 state election results Region results Results by region Eastern Victoria Region results Eastern Victoria Region results Listen Provisional results Last updated: Wednesday, 16 December 2026 17:00:04 These results are provisional ."
+ ],
  "primary": [
   {
    "candidate": "Victorian Socialists",
    "party": "Victorian Socialists",
-   "votes": 12198,
-   "pct": 2.33
+   "votes": 12234,
+   "pct": 2.34
   },
   {
    "candidate": "One Nation Victoria",
    "party": "One Nation Victoria",
-   "votes": 159965,
-   "pct": 30.56
+   "votes": 160142,
+   "pct": 30.61
   },
   {
    "candidate": "Liberal / The Nationals",
    "party": "Liberal / The Nationals",
-   "votes": 186241,
-   "pct": 35.58
+   "votes": 185727,
+   "pct": 35.5
   },
   {
    "candidate": "Legalise Cannabis Victoria",
    "party": "Legalise Cannabis Victoria",
-   "votes": 13184,
-   "pct": 2.52
+   "votes": 13218,
+   "pct": 2.53
   },
   {
    "candidate": "Labour DLP",
    "party": "Labour DLP",
-   "votes": 5937,
-   "pct": 1.13
+   "votes": 5946,
+   "pct": 1.14
   },
   {
    "candidate": "Animal Justice Party",
    "party": "Animal Justice Party",
-   "votes": 8744,
-   "pct": 1.67
+   "votes": 8773,
+   "pct": 1.68
   },
   {
    "candidate": "Australian Labor Party",
    "party": "Australian Labor Party",
-   "votes": 62044,
-   "pct": 11.85
+   "votes": 61894,
+   "pct": 11.83
   },
   {
    "candidate": "Affordable Housing Now – Sustainable Australia Party",
    "party": "Affordable Housing Now – Sustainable Australia Party",
-   "votes": 4779,
+   "votes": 4764,
    "pct": 0.91
   },
   {
    "candidate": "Shooters, Fishers and Farmers Party Victoria",
    "party": "Shooters, Fishers and Farmers Party Victoria",
-   "votes": 6798,
+   "votes": 6819,
    "pct": 1.3
   },
   {
    "candidate": "Group J",
    "party": "Group J",
-   "votes": 3776,
+   "votes": 3779,
    "pct": 0.72
   },
   {
    "candidate": "The Greens",
    "party": "The Greens",
-   "votes": 59791,
-   "pct": 11.42
+   "votes": 59929,
+   "pct": 11.45
   }
  ],
  "links": {

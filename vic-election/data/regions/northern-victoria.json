@@ -3,98 +3,100 @@
  "name": "Northern Victoria Region",
  "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Northern-Victoria-Region-results",
  "status": 200,
- "fetched_at": "2026-12-15T22:22:38+00:00",
+ "fetched_at": "2026-12-16T19:44:47+00:00",
  "title": "Northern Victoria Region election results 2026 | Victorian Electoral Commission",
- "last_updated": "Tuesday, 15 December 2026 20:18:00",
+ "last_updated": "Wednesday, 16 December 2026 17:00:11",
  "enrolment": 570598,
- "formal": 510010,
- "informal": 13483,
- "total_votes": 523493,
- "counted_pct": 91.74,
- "notes": [],
+ "formal": 509568,
+ "informal": 14289,
+ "total_votes": 523857,
+ "counted_pct": 91.81,
+ "notes": [
+  "Close Back to Results by region Home Results 2026 state election results Region results Results by region Northern Victoria Region results Northern Victoria Region results Listen Provisional results Last updated: Wednesday, 16 December 2026 17:00:11 These results are provisional ."
+ ],
  "primary": [
   {
    "candidate": "Citizens Party",
    "party": "Citizens Party",
-   "votes": 3089,
+   "votes": 3128,
    "pct": 0.61
   },
   {
    "candidate": "Group B",
    "party": "Group B",
-   "votes": 3211,
+   "votes": 3220,
    "pct": 0.63
   },
   {
    "candidate": "Australian Labor Party",
    "party": "Australian Labor Party",
-   "votes": 63632,
-   "pct": 12.48
+   "votes": 63752,
+   "pct": 12.51
   },
   {
    "candidate": "Family First",
    "party": "Family First",
-   "votes": 8966,
+   "votes": 8965,
    "pct": 1.76
   },
   {
    "candidate": "Shooters, Fishers and Farmers Party Victoria",
    "party": "Shooters, Fishers and Farmers Party Victoria",
-   "votes": 10039,
+   "votes": 10026,
    "pct": 1.97
   },
   {
    "candidate": "Labour DLP",
    "party": "Labour DLP",
-   "votes": 2703,
-   "pct": 0.53
+   "votes": 2672,
+   "pct": 0.52
   },
   {
    "candidate": "Affordable Housing Now – Sustainable Australia Party",
    "party": "Affordable Housing Now – Sustainable Australia Party",
-   "votes": 5227,
-   "pct": 1.02
+   "votes": 5250,
+   "pct": 1.03
   },
   {
    "candidate": "One Nation Victoria",
    "party": "One Nation Victoria",
-   "votes": 160814,
-   "pct": 31.53
+   "votes": 160531,
+   "pct": 31.5
   },
   {
    "candidate": "Animal Justice Party",
    "party": "Animal Justice Party",
-   "votes": 14814,
-   "pct": 2.9
+   "votes": 14841,
+   "pct": 2.91
   },
   {
    "candidate": "Liberal / The Nationals",
    "party": "Liberal / The Nationals",
-   "votes": 167377,
-   "pct": 32.82
+   "votes": 167044,
+   "pct": 32.78
   },
   {
    "candidate": "The Greens",
    "party": "The Greens",
-   "votes": 50788,
+   "votes": 50768,
    "pct": 9.96
   },
   {
    "candidate": "Legalise Cannabis Victoria",
    "party": "Legalise Cannabis Victoria",
-   "votes": 10438,
+   "votes": 10462,
    "pct": 2.05
   },
   {
    "candidate": "Victorian Socialists",
    "party": "Victorian Socialists",
-   "votes": 8728,
+   "votes": 8720,
    "pct": 1.71
   },
   {
    "candidate": "McHUGH, Nick",
    "party": "McHUGH, Nick",
-   "votes": 184,
+   "votes": 189,
    "pct": 0.04
   }
  ],
