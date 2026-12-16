@@ -3,16 +3,15 @@
  "name": "Thomastown",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/thomastown-district-results",
  "status": 200,
- "fetched_at": "2026-12-13T16:44:57+00:00",
+ "fetched_at": "2026-12-16T09:56:46+00:00",
  "title": "Thomastown election results 2026 | Victorian Electoral Commission",
- "last_updated": "Sunday, 13 December 2026 21:00:17",
+ "elected": "STOJCEVSKI, Belinda",
  "enrolment": 56190,
  "formal": 47366,
  "informal": 2644,
  "total_votes": 50010,
  "counted_pct": 89.0,
  "notes": [
-  "We have started rechecking the votes for this district election.",
   "78% Latest results by voting centre Primary results for Thomastown District (Excel) Preference distribution results We are counting the votes in Thomastown District and are updating this page regularly."
  ],
  "primary": [
@@ -497,18 +496,18 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "STOJCEVSKI, Belinda Liberal": 17893.0,
-     "HALFPENNY, Bronwyn Australian Labor Party": 15438.0,
+     "STOJCEVSKI, Belinda Liberal": 25545.0,
+     "HALFPENNY, Bronwyn Australian Labor Party": 21821.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 1879.0,
-     "Total votes polled": 35210.0
+     "Informal votes": 2644.0,
+     "Total votes polled": 50010.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "STOJCEVSKI, Belinda Liberal": 53.68,
-     "HALFPENNY, Bronwyn Australian Labor Party": 46.32
+     "STOJCEVSKI, Belinda Liberal": 53.93,
+     "HALFPENNY, Bronwyn Australian Labor Party": 46.07
     }
    },
    {
@@ -712,11 +711,11 @@
    {
     "booth": "Thomastown - EVC 1",
     "values": {
-     "STOJCEVSKI, Belinda Liberal": 0.0,
-     "HALFPENNY, Bronwyn Australian Labor Party": 0.0,
+     "STOJCEVSKI, Belinda Liberal": 7652.0,
+     "HALFPENNY, Bronwyn Australian Labor Party": 6383.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 0.0,
-     "Total votes polled": 0.0
+     "Informal votes": 765.0,
+     "Total votes polled": 14800.0
     }
    },
    {
@@ -742,11 +741,11 @@
    {
     "booth": "Early votes total",
     "values": {
-     "STOJCEVSKI, Belinda Liberal": 5337.0,
-     "HALFPENNY, Bronwyn Australian Labor Party": 3952.0,
+     "STOJCEVSKI, Belinda Liberal": 12989.0,
+     "HALFPENNY, Bronwyn Australian Labor Party": 10335.0,
      "Miss-sorts": 0.0,
-     "Informal votes": 521.0,
-     "Total votes polled": 9810.0
+     "Informal votes": 1286.0,
+     "Total votes polled": 24610.0
     }
    },
    {
