@@ -3,96 +3,225 @@
  "name": "South Eastern Metropolitan Region",
  "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/South-Eastern-Metropolitan-Region-results",
  "status": 200,
- "fetched_at": "2026-12-16T19:44:46+00:00",
+ "fetched_at": "2026-12-17T07:11:21+00:00",
  "title": "South-Eastern Metropolitan Region results 2026 | Victorian Electoral Commission",
- "last_updated": "Wednesday, 16 December 2026 17:00:15",
  "enrolment": 598816,
- "formal": 528075,
- "informal": 17902,
- "total_votes": 545977,
- "counted_pct": 91.18,
+ "formal": 525292,
+ "informal": 17923,
+ "total_votes": 543215,
+ "counted_pct": 90.71,
  "notes": [],
  "primary": [
   {
-   "candidate": "One Nation Victoria",
+   "candidate": "HARKIN, Colleen",
    "party": "One Nation Victoria",
-   "votes": 111358,
-   "pct": 21.09
+   "votes": 109978,
+   "pct": 20.94
   },
   {
-   "candidate": "Christian Alliance Party - Reform AU",
-   "party": "Christian Alliance Party - Reform AU",
-   "votes": 4844,
-   "pct": 0.92
+   "candidate": "GODDARD, Geoff",
+   "party": "One Nation Victoria",
+   "votes": 489,
+   "pct": 0.09
   },
   {
-   "candidate": "Citizens Party",
+   "candidate": "PANETTA, Leo",
+   "party": "One Nation Victoria",
+   "votes": 286,
+   "pct": 0.05
+  },
+  {
+   "candidate": "WILDE, Milton",
+   "party": "Christian Alliance Party – Reform AU",
+   "votes": 4758,
+   "pct": 0.91
+  },
+  {
+   "candidate": "WILDE, Leanne",
+   "party": "Christian Alliance Party – Reform AU",
+   "votes": 62,
+   "pct": 0.01
+  },
+  {
+   "candidate": "COLLIE, Gary",
    "party": "Citizens Party",
-   "votes": 2772,
+   "votes": 2710,
    "pct": 0.52
   },
   {
-   "candidate": "Australian Labor Party",
+   "candidate": "BENNETT, Russell",
+   "party": "Citizens Party",
+   "votes": 56,
+   "pct": 0.01
+  },
+  {
+   "candidate": "TARLAMIS, Lee",
    "party": "Australian Labor Party",
-   "votes": 116136,
-   "pct": 21.99
+   "votes": 113755,
+   "pct": 21.66
   },
   {
-   "candidate": "Victorian Socialists",
+   "candidate": "GALEA, Michael",
+   "party": "Australian Labor Party",
+   "votes": 547,
+   "pct": 0.1
+  },
+  {
+   "candidate": "RAM, Moti",
+   "party": "Australian Labor Party",
+   "votes": 318,
+   "pct": 0.06
+  },
+  {
+   "candidate": "PAK, Soheang",
+   "party": "Australian Labor Party",
+   "votes": 403,
+   "pct": 0.08
+  },
+  {
+   "candidate": "TRAN, Thanh Van",
+   "party": "Australian Labor Party",
+   "votes": 473,
+   "pct": 0.09
+  },
+  {
+   "candidate": "CVETKOVA, Kelly",
    "party": "Victorian Socialists",
-   "votes": 11165,
-   "pct": 2.11
+   "votes": 10852,
+   "pct": 2.07
   },
   {
-   "candidate": "Legalise Cannabis Victoria",
+   "candidate": "HOPPER, Keeley",
+   "party": "Victorian Socialists",
+   "votes": 264,
+   "pct": 0.05
+  },
+  {
+   "candidate": "PAYNE, Rachel",
    "party": "Legalise Cannabis Victoria",
-   "votes": 14628,
-   "pct": 2.77
+   "votes": 14497,
+   "pct": 2.76
   },
   {
-   "candidate": "Affordable Housing Now – Sustainable Australia Party",
+   "candidate": "DENHAM, Gregory",
+   "party": "Legalise Cannabis Victoria",
+   "votes": 42,
+   "pct": 0.01
+  },
+  {
+   "candidate": "HOULT, Brandon",
    "party": "Affordable Housing Now – Sustainable Australia Party",
-   "votes": 5687,
-   "pct": 1.08
+   "votes": 5553,
+   "pct": 1.06
   },
   {
-   "candidate": "The Greens",
+   "candidate": "BRADY, Ann-Marie",
+   "party": "Affordable Housing Now – Sustainable Australia Party",
+   "votes": 104,
+   "pct": 0.02
+  },
+  {
+   "candidate": "KIRWAN, Matthew",
    "party": "The Greens",
-   "votes": 69334,
-   "pct": 13.13
+   "votes": 67124,
+   "pct": 12.78
   },
   {
-   "candidate": "Libertarian (formerly Liberal Democrats)",
+   "candidate": "WILLOUGHBY, Louisa",
+   "party": "The Greens",
+   "votes": 480,
+   "pct": 0.09
+  },
+  {
+   "candidate": "VON HAGT, Samantha",
+   "party": "The Greens",
+   "votes": 644,
+   "pct": 0.12
+  },
+  {
+   "candidate": "KENT, Amelia",
+   "party": "The Greens",
+   "votes": 485,
+   "pct": 0.09
+  },
+  {
+   "candidate": "HARDY, Jayden",
+   "party": "The Greens",
+   "votes": 268,
+   "pct": 0.05
+  },
+  {
+   "candidate": "LIMBRICK, David",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 6928,
-   "pct": 1.31
+   "votes": 6854,
+   "pct": 1.3
   },
   {
-   "candidate": "Australian Democrats",
+   "candidate": "VANDERMEER, Will",
+   "party": "Libertarian (formerly Liberal Democrats)",
+   "votes": 36,
+   "pct": 0.01
+  },
+  {
+   "candidate": "MCKENZIE, Heath",
    "party": "Australian Democrats",
-   "votes": 2236,
+   "votes": 2181,
    "pct": 0.42
   },
   {
-   "candidate": "Liberal",
-   "party": "Liberal",
-   "votes": 177248,
-   "pct": 33.56
+   "candidate": "MOREL, Jacqui",
+   "party": "Australian Democrats",
+   "votes": 46,
+   "pct": 0.01
   },
   {
-   "candidate": "Labour DLP",
+   "candidate": "PEASE, Phillip",
+   "party": "Liberal",
+   "votes": 173932,
+   "pct": 33.11
+  },
+  {
+   "candidate": "HERMANS, Ann-Marie",
+   "party": "Liberal",
+   "votes": 1495,
+   "pct": 0.28
+  },
+  {
+   "candidate": "FENNER, Scott",
+   "party": "Liberal",
+   "votes": 292,
+   "pct": 0.06
+  },
+  {
+   "candidate": "FERNANDEZ, Marcus",
+   "party": "Liberal",
+   "votes": 256,
+   "pct": 0.05
+  },
+  {
+   "candidate": "VIPINKUMAR, Salini",
+   "party": "Liberal",
+   "votes": 427,
+   "pct": 0.08
+  },
+  {
+   "candidate": "ZMEGAC, Andrew",
    "party": "Labour DLP",
-   "votes": 5440,
-   "pct": 1.03
+   "votes": 5341,
+   "pct": 1.02
+  },
+  {
+   "candidate": "MARSH, Scott",
+   "party": "Labour DLP",
+   "votes": 76,
+   "pct": 0.01
   },
   {
    "candidate": "ABEYSINGHE, Susantha",
-   "party": "ABEYSINGHE, Susantha",
-   "votes": 299,
-   "pct": 0.06
+   "party": "",
+   "votes": 208,
+   "pct": 0.04
   }
  ],
- "links": {
-  "booths_primary": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/South-Eastern-Metropolitan-Region-results/South-Eastern-Metropolitan-Region-results-by-voting-centre"
- }
+ "links": {}
 }

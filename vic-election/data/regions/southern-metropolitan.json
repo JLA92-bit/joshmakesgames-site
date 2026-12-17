@@ -3,86 +3,201 @@
  "name": "Southern Metropolitan Region",
  "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Southern-Metropolitan-Region-results",
  "status": 200,
- "fetched_at": "2026-12-16T19:44:48+00:00",
+ "fetched_at": "2026-12-17T07:11:22+00:00",
  "title": "Southern Metropolitan Region results 2026 | Victorian Electoral Commission",
- "last_updated": "Wednesday, 16 December 2026 17:00:15",
  "enrolment": 567082,
- "formal": 510054,
- "informal": 8985,
- "total_votes": 519039,
- "counted_pct": 91.53,
- "notes": [
-  "Close Back to Results by region Home Results 2026 state election results Region results Results by region Southern Metropolitan Region results Southern Metropolitan Region results Listen Provisional results Last updated: Wednesday, 16 December 2026 17:00:15 These results are provisional ."
- ],
+ "formal": 508292,
+ "informal": 8996,
+ "total_votes": 517288,
+ "counted_pct": 91.22,
+ "notes": [],
  "primary": [
   {
-   "candidate": "Australian Labor Party",
+   "candidate": "BERGER, John",
    "party": "Australian Labor Party",
-   "votes": 80608,
-   "pct": 15.8
+   "votes": 78207,
+   "pct": 15.39
   },
   {
-   "candidate": "Australian Democrats",
+   "candidate": "CRAWFORD, Louise",
+   "party": "Australian Labor Party",
+   "votes": 1372,
+   "pct": 0.27
+  },
+  {
+   "candidate": "WILLS, Virginia",
+   "party": "Australian Labor Party",
+   "votes": 290,
+   "pct": 0.06
+  },
+  {
+   "candidate": "DOUCH, Gavin",
+   "party": "Australian Labor Party",
+   "votes": 271,
+   "pct": 0.05
+  },
+  {
+   "candidate": "COLE, Philip",
+   "party": "Australian Labor Party",
+   "votes": 210,
+   "pct": 0.04
+  },
+  {
+   "candidate": "JACKSON, Clive",
    "party": "Australian Democrats",
-   "votes": 3634,
-   "pct": 0.71
+   "votes": 3527,
+   "pct": 0.69
   },
   {
-   "candidate": "Legalise Cannabis Victoria",
+   "candidate": "BROADBRIDGE, Philip",
+   "party": "Australian Democrats",
+   "votes": 91,
+   "pct": 0.02
+  },
+  {
+   "candidate": "PAWLACZEK, Zofia",
    "party": "Legalise Cannabis Victoria",
-   "votes": 10036,
-   "pct": 1.97
+   "votes": 9897,
+   "pct": 1.95
   },
   {
-   "candidate": "One Nation Victoria",
+   "candidate": "HOWMAN, Ben",
+   "party": "Legalise Cannabis Victoria",
+   "votes": 125,
+   "pct": 0.02
+  },
+  {
+   "candidate": "SANFORD, Aaron",
    "party": "One Nation Victoria",
-   "votes": 48290,
-   "pct": 9.47
+   "votes": 47851,
+   "pct": 9.41
   },
   {
-   "candidate": "Family First",
+   "candidate": "KAULENAS, Kristina",
+   "party": "One Nation Victoria",
+   "votes": 322,
+   "pct": 0.06
+  },
+  {
+   "candidate": "FOREMAN, Jane",
    "party": "Family First",
-   "votes": 5088,
-   "pct": 1.0
+   "votes": 4977,
+   "pct": 0.98
   },
   {
-   "candidate": "Liberal",
+   "candidate": "PATON, Tom",
+   "party": "Family First",
+   "votes": 95,
+   "pct": 0.02
+  },
+  {
+   "candidate": "DAVIS, David",
    "party": "Liberal",
-   "votes": 242096,
-   "pct": 47.46
+   "votes": 237030,
+   "pct": 46.63
   },
   {
-   "candidate": "Victorian Socialists",
+   "candidate": "CROZIER, Georgie",
+   "party": "Liberal",
+   "votes": 1953,
+   "pct": 0.38
+  },
+  {
+   "candidate": "BOFFA, Xavier",
+   "party": "Liberal",
+   "votes": 540,
+   "pct": 0.11
+  },
+  {
+   "candidate": "BELL, Jamie",
+   "party": "Liberal",
+   "votes": 601,
+   "pct": 0.12
+  },
+  {
+   "candidate": "PERERA, Jasmine",
+   "party": "Liberal",
+   "votes": 854,
+   "pct": 0.17
+  },
+  {
+   "candidate": "HOLDER, Catherine",
    "party": "Victorian Socialists",
-   "votes": 15952,
-   "pct": 3.13
+   "votes": 15653,
+   "pct": 3.08
   },
   {
-   "candidate": "Affordable Housing Now – Sustainable Australia Party",
+   "candidate": "WORSLEY, April",
+   "party": "Victorian Socialists",
+   "votes": 264,
+   "pct": 0.05
+  },
+  {
+   "candidate": "TERRY, Bettina",
    "party": "Affordable Housing Now – Sustainable Australia Party",
-   "votes": 3876,
-   "pct": 0.76
+   "votes": 3802,
+   "pct": 0.75
   },
   {
-   "candidate": "Labour DLP",
+   "candidate": "BAIRD, Linda",
+   "party": "Affordable Housing Now – Sustainable Australia Party",
+   "votes": 65,
+   "pct": 0.01
+  },
+  {
+   "candidate": "ZMEGAC, Karla",
    "party": "Labour DLP",
-   "votes": 1495,
+   "votes": 1469,
    "pct": 0.29
   },
   {
-   "candidate": "Group J",
-   "party": "Group J",
-   "votes": 6802,
-   "pct": 1.33
+   "candidate": "DEAN, Paul",
+   "party": "Labour DLP",
+   "votes": 25,
+   "pct": 0.0
   },
   {
-   "candidate": "The Greens",
+   "candidate": "LOWE, Melissa",
+   "party": "",
+   "votes": 6641,
+   "pct": 1.31
+  },
+  {
+   "candidate": "NESS, Jess",
+   "party": "",
+   "votes": 140,
+   "pct": 0.03
+  },
+  {
+   "candidate": "COPSEY, Katherine",
    "party": "The Greens",
-   "votes": 92177,
-   "pct": 18.07
+   "votes": 89519,
+   "pct": 17.61
+  },
+  {
+   "candidate": "IAMPOLSKI, Rachel",
+   "party": "The Greens",
+   "votes": 1090,
+   "pct": 0.21
+  },
+  {
+   "candidate": "KISSUBI, Jeffrey",
+   "party": "The Greens",
+   "votes": 419,
+   "pct": 0.08
+  },
+  {
+   "candidate": "SAMIOTIS, Kim",
+   "party": "The Greens",
+   "votes": 582,
+   "pct": 0.11
+  },
+  {
+   "candidate": "WEAVER, Joshua",
+   "party": "The Greens",
+   "votes": 410,
+   "pct": 0.08
   }
  ],
- "links": {
-  "booths_primary": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Southern-Metropolitan-Region-results/Southern-Metropolitan-Region-results-by-voting-centre"
- }
+ "links": {}
 }

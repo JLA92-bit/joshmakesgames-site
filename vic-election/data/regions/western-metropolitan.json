@@ -3,98 +3,273 @@
  "name": "Western Metropolitan Region",
  "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Western-Metropolitan-Region-results",
  "status": 200,
- "fetched_at": "2026-12-16T19:44:51+00:00",
+ "fetched_at": "2026-12-17T07:11:24+00:00",
  "title": "Western Metropolitan Region results 2026 | Victorian Electoral Commission",
- "last_updated": "Wednesday, 16 December 2026 17:00:17",
  "enrolment": 616432,
- "formal": 538457,
- "informal": 18271,
- "total_votes": 556728,
- "counted_pct": 90.31,
- "notes": [
-  "Close Back to Results by region Home Results 2026 state election results Region results Results by region Western Metropolitan Region results Western Metropolitan Region results Provisional results Last updated: Wednesday, 16 December 2026 17:00:17 These results are provisional ."
- ],
+ "formal": 537288,
+ "informal": 18267,
+ "total_votes": 555555,
+ "counted_pct": 90.12,
+ "notes": [],
  "primary": [
   {
-   "candidate": "Labour DLP",
+   "candidate": "ROYAL, Mark",
    "party": "Labour DLP",
-   "votes": 17490,
-   "pct": 3.25
+   "votes": 17247,
+   "pct": 3.21
   },
   {
-   "candidate": "Legalise Cannabis Victoria",
+   "candidate": "SMITH, Arlene",
+   "party": "Labour DLP",
+   "votes": 197,
+   "pct": 0.04
+  },
+  {
+   "candidate": "MENTA, Xavier",
    "party": "Legalise Cannabis Victoria",
-   "votes": 17343,
-   "pct": 3.22
+   "votes": 17165,
+   "pct": 3.19
   },
   {
-   "candidate": "Liberal",
+   "candidate": "BERSON, Chana",
+   "party": "Legalise Cannabis Victoria",
+   "votes": 116,
+   "pct": 0.02
+  },
+  {
+   "candidate": "CAMPBELL, Roshena",
    "party": "Liberal",
-   "votes": 157208,
-   "pct": 29.2
+   "votes": 154068,
+   "pct": 28.68
   },
   {
-   "candidate": "Victorian Socialists",
+   "candidate": "LUU, Trung",
+   "party": "Liberal",
+   "votes": 1241,
+   "pct": 0.23
+  },
+  {
+   "candidate": "PATEL, Satish",
+   "party": "Liberal",
+   "votes": 737,
+   "pct": 0.14
+  },
+  {
+   "candidate": "NARAYANAN, Shwetha",
+   "party": "Liberal",
+   "votes": 537,
+   "pct": 0.1
+  },
+  {
+   "candidate": "MADUOK GENG, Daniel",
+   "party": "Liberal",
+   "votes": 280,
+   "pct": 0.05
+  },
+  {
+   "candidate": "DEMANUELE, Anneke",
    "party": "Victorian Socialists",
-   "votes": 29046,
-   "pct": 5.39
+   "votes": 28359,
+   "pct": 5.28
   },
   {
-   "candidate": "Australian Labor Party",
+   "candidate": "JORQUERA, Jorge",
+   "party": "Victorian Socialists",
+   "votes": 270,
+   "pct": 0.05
+  },
+  {
+   "candidate": "SJODIN, Ella",
+   "party": "Victorian Socialists",
+   "votes": 155,
+   "pct": 0.03
+  },
+  {
+   "candidate": "KELLY, Lucy",
+   "party": "Victorian Socialists",
+   "votes": 148,
+   "pct": 0.03
+  },
+  {
+   "candidate": "MALONEY, Dean",
+   "party": "Victorian Socialists",
+   "votes": 75,
+   "pct": 0.01
+  },
+  {
+   "candidate": "BLANDTHORN, Lizzie",
    "party": "Australian Labor Party",
-   "votes": 108830,
-   "pct": 20.21
+   "votes": 106652,
+   "pct": 19.85
   },
   {
-   "candidate": "Australian Democrats",
+   "candidate": "STITT, Ingrid",
+   "party": "Australian Labor Party",
+   "votes": 462,
+   "pct": 0.09
+  },
+  {
+   "candidate": "LAM, Cuc",
+   "party": "Australian Labor Party",
+   "votes": 657,
+   "pct": 0.12
+  },
+  {
+   "candidate": "IBRAHIM, Sara",
+   "party": "Australian Labor Party",
+   "votes": 699,
+   "pct": 0.13
+  },
+  {
+   "candidate": "TRAVERS, Kim",
+   "party": "Australian Labor Party",
+   "votes": 177,
+   "pct": 0.03
+  },
+  {
+   "candidate": "THIERY-LAI, Chris",
    "party": "Australian Democrats",
-   "votes": 2079,
-   "pct": 0.39
+   "votes": 2027,
+   "pct": 0.38
   },
   {
-   "candidate": "Affordable Housing Now – Sustainable Australia Party",
+   "candidate": "KEENAN, Nigel",
+   "party": "Australian Democrats",
+   "votes": 51,
+   "pct": 0.01
+  },
+  {
+   "candidate": "BILIC, Dennis",
    "party": "Affordable Housing Now – Sustainable Australia Party",
-   "votes": 4140,
-   "pct": 0.77
+   "votes": 4054,
+   "pct": 0.75
   },
   {
-   "candidate": "Family First",
+   "candidate": "DAVIES, Susan",
+   "party": "Affordable Housing Now – Sustainable Australia Party",
+   "votes": 65,
+   "pct": 0.01
+  },
+  {
+   "candidate": "DEEMING, Moira",
    "party": "Family First",
-   "votes": 13626,
-   "pct": 2.53
+   "votes": 13321,
+   "pct": 2.48
   },
   {
-   "candidate": "The Greens",
+   "candidate": "NEIL, Chris",
+   "party": "Family First",
+   "votes": 80,
+   "pct": 0.01
+  },
+  {
+   "candidate": "KULKARNI, Pavitra",
+   "party": "Family First",
+   "votes": 56,
+   "pct": 0.01
+  },
+  {
+   "candidate": "EMERSON, Mark",
+   "party": "Family First",
+   "votes": 92,
+   "pct": 0.02
+  },
+  {
+   "candidate": "IKIREZI, Francine",
+   "party": "Family First",
+   "votes": 30,
+   "pct": 0.01
+  },
+  {
+   "candidate": "HENDERSON, Brittney",
    "party": "The Greens",
-   "votes": 68690,
-   "pct": 12.76
+   "votes": 67433,
+   "pct": 12.55
   },
   {
-   "candidate": "The Republican",
+   "candidate": "MCRAE MCLEOD, Isabella",
+   "party": "The Greens",
+   "votes": 474,
+   "pct": 0.09
+  },
+  {
+   "candidate": "HEINS, Ebony",
+   "party": "The Greens",
+   "votes": 274,
+   "pct": 0.05
+  },
+  {
+   "candidate": "HARDEN, Niall",
+   "party": "The Greens",
+   "votes": 199,
+   "pct": 0.04
+  },
+  {
+   "candidate": "PATHANJALIMANOHARAR, Geetha",
+   "party": "The Greens",
+   "votes": 181,
+   "pct": 0.03
+  },
+  {
+   "candidate": "SAINI, Raj",
    "party": "The Republican",
-   "votes": 1412,
-   "pct": 0.26
+   "votes": 1332,
+   "pct": 0.25
   },
   {
-   "candidate": "One Nation Victoria",
+   "candidate": "SHAH, Zalak",
+   "party": "The Republican",
+   "votes": 39,
+   "pct": 0.01
+  },
+  {
+   "candidate": "SARABJIT KAUR",
+   "party": "The Republican",
+   "votes": 38,
+   "pct": 0.01
+  },
+  {
+   "candidate": "KULKARNI, Shubhangi",
+   "party": "The Republican",
+   "votes": 2,
+   "pct": 0.0
+  },
+  {
+   "candidate": "LOPEZ, Fiona",
    "party": "One Nation Victoria",
-   "votes": 107096,
-   "pct": 19.89
+   "votes": 106183,
+   "pct": 19.76
   },
   {
-   "candidate": "The West Party",
+   "candidate": "DOENSEN, Allan",
+   "party": "One Nation Victoria",
+   "votes": 628,
+   "pct": 0.12
+  },
+  {
+   "candidate": "GARRA, Joe",
    "party": "The West Party",
-   "votes": 11262,
-   "pct": 2.09
+   "votes": 11110,
+   "pct": 2.07
+  },
+  {
+   "candidate": "RAMESH, Sahana",
+   "party": "The West Party",
+   "votes": 66,
+   "pct": 0.01
+  },
+  {
+   "candidate": "FARRELLY, Philip",
+   "party": "The West Party",
+   "votes": 76,
+   "pct": 0.01
   },
   {
    "candidate": "RAIZADA, Rakesh",
-   "party": "RAIZADA, Rakesh",
+   "party": "",
    "votes": 235,
    "pct": 0.04
   }
  ],
- "links": {
-  "booths_primary": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Western-Metropolitan-Region-results/Western-Metropolitan-Region-results-by-voting-centre"
- }
+ "links": {}
 }

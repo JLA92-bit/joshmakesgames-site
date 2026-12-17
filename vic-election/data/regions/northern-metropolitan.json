@@ -3,104 +3,273 @@
  "name": "Northern Metropolitan Region",
  "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Northern-Metropolitan-Region-results",
  "status": 200,
- "fetched_at": "2026-12-16T19:44:44+00:00",
+ "fetched_at": "2026-12-17T07:11:18+00:00",
  "title": "Northern Metropolitan Region election results 2026 | Victorian Electoral Commission",
- "last_updated": "Wednesday, 16 December 2026 17:00:11",
  "enrolment": 610433,
- "formal": 526933,
- "informal": 17320,
- "total_votes": 544253,
- "counted_pct": 89.16,
- "notes": [
-  "Close Back to Results by region Home Results 2026 state election results Region results Results by region Northern Metropolitan Region results Northern Metropolitan Region results Listen Provisional results Last updated: Wednesday, 16 December 2026 17:00:11 These results are provisional ."
- ],
+ "formal": 523790,
+ "informal": 17329,
+ "total_votes": 541119,
+ "counted_pct": 88.65,
+ "notes": [],
  "primary": [
   {
-   "candidate": "Legalise Cannabis Victoria",
+   "candidate": "AICKIN, Riley",
    "party": "Legalise Cannabis Victoria",
-   "votes": 16600,
-   "pct": 3.15
+   "votes": 16325,
+   "pct": 3.12
   },
   {
-   "candidate": "Group B",
-   "party": "Group B",
-   "votes": 1596,
-   "pct": 0.3
+   "candidate": "RIVER WIND, King",
+   "party": "Legalise Cannabis Victoria",
+   "votes": 192,
+   "pct": 0.04
   },
   {
-   "candidate": "Liberal",
+   "candidate": "PEACH, Morgan",
+   "party": "",
+   "votes": 1527,
+   "pct": 0.29
+  },
+  {
+   "candidate": "BYRNE, Peter",
+   "party": "",
+   "votes": 66,
+   "pct": 0.01
+  },
+  {
+   "candidate": "MULHOLLAND, Evan",
    "party": "Liberal",
-   "votes": 126091,
-   "pct": 23.93
+   "votes": 123647,
+   "pct": 23.61
   },
   {
-   "candidate": "The Greens",
+   "candidate": "KHOURY, Bernadette",
+   "party": "Liberal",
+   "votes": 472,
+   "pct": 0.09
+  },
+  {
+   "candidate": "DHAREL, Shankar",
+   "party": "Liberal",
+   "votes": 299,
+   "pct": 0.06
+  },
+  {
+   "candidate": "GHANI, Usman",
+   "party": "Liberal",
+   "votes": 476,
+   "pct": 0.09
+  },
+  {
+   "candidate": "BRIERS, Mark",
+   "party": "Liberal",
+   "votes": 796,
+   "pct": 0.15
+  },
+  {
+   "candidate": "GRAY-BARBERIO, Anasina",
    "party": "The Greens",
-   "votes": 127722,
-   "pct": 24.24
+   "votes": 121557,
+   "pct": 23.21
   },
   {
-   "candidate": "One Nation Victoria",
+   "candidate": "DRUMMOND, Sam",
+   "party": "The Greens",
+   "votes": 1611,
+   "pct": 0.31
+  },
+  {
+   "candidate": "BURNETT, Tara",
+   "party": "The Greens",
+   "votes": 1131,
+   "pct": 0.22
+  },
+  {
+   "candidate": "THOMAS, Hannah",
+   "party": "The Greens",
+   "votes": 1313,
+   "pct": 0.25
+  },
+  {
+   "candidate": "SHEEHAN, Tim",
+   "party": "The Greens",
+   "votes": 743,
+   "pct": 0.14
+  },
+  {
+   "candidate": "NICHOLSON, Mark",
    "party": "One Nation Victoria",
-   "votes": 75004,
-   "pct": 14.23
+   "votes": 74299,
+   "pct": 14.18
   },
   {
-   "candidate": "Affordable Housing Now – Sustainable Australia Party",
+   "candidate": "GALLUZZO, Anna Regina",
+   "party": "One Nation Victoria",
+   "votes": 578,
+   "pct": 0.11
+  },
+  {
+   "candidate": "JESSUP, Bert",
    "party": "Affordable Housing Now – Sustainable Australia Party",
-   "votes": 4741,
-   "pct": 0.9
+   "votes": 4605,
+   "pct": 0.88
   },
   {
-   "candidate": "Socialist Alliance",
+   "candidate": "COUCH, Beth",
+   "party": "Affordable Housing Now – Sustainable Australia Party",
+   "votes": 80,
+   "pct": 0.02
+  },
+  {
+   "candidate": "BUDGEON, Daryl",
+   "party": "Affordable Housing Now – Sustainable Australia Party",
+   "votes": 29,
+   "pct": 0.01
+  },
+  {
+   "candidate": "LAWRENCE, Meredith",
    "party": "Socialist Alliance",
-   "votes": 3920,
-   "pct": 0.74
+   "votes": 3765,
+   "pct": 0.72
   },
   {
-   "candidate": "Labour DLP",
+   "candidate": "BEATON, Chloe",
+   "party": "Socialist Alliance",
+   "votes": 94,
+   "pct": 0.02
+  },
+  {
+   "candidate": "SAFFIN, Darren",
+   "party": "Socialist Alliance",
+   "votes": 44,
+   "pct": 0.01
+  },
+  {
+   "candidate": "KAVANAGH, John",
    "party": "Labour DLP",
-   "votes": 8947,
-   "pct": 1.7
+   "votes": 8857,
+   "pct": 1.69
   },
   {
-   "candidate": "Australian Democrats",
+   "candidate": "FUNG, James",
+   "party": "Labour DLP",
+   "votes": 66,
+   "pct": 0.01
+  },
+  {
+   "candidate": "ROWSE, Andrew",
    "party": "Australian Democrats",
-   "votes": 3257,
-   "pct": 0.62
+   "votes": 3155,
+   "pct": 0.6
   },
   {
-   "candidate": "Group J",
-   "party": "Group J",
-   "votes": 5963,
-   "pct": 1.13
+   "candidate": "KHALILI-NAGHADEH, Sahar",
+   "party": "Australian Democrats",
+   "votes": 74,
+   "pct": 0.01
   },
   {
-   "candidate": "Australian Labor Party",
+   "candidate": "HAWLI, Bassima",
+   "party": "",
+   "votes": 5758,
+   "pct": 1.1
+  },
+  {
+   "candidate": "DRAPANIOTIS, Anastasia",
+   "party": "",
+   "votes": 92,
+   "pct": 0.02
+  },
+  {
+   "candidate": "DANDACH, Abir",
+   "party": "",
+   "votes": 11,
+   "pct": 0.0
+  },
+  {
+   "candidate": "GUNGORMUS, Selin",
+   "party": "",
+   "votes": 100,
+   "pct": 0.02
+  },
+  {
+   "candidate": "WATT, Sheena",
    "party": "Australian Labor Party",
-   "votes": 97071,
-   "pct": 18.42
+   "votes": 94938,
+   "pct": 18.13
   },
   {
-   "candidate": "Victorian Socialists",
+   "candidate": "MCINTOSH, Tom",
+   "party": "Australian Labor Party",
+   "votes": 650,
+   "pct": 0.12
+  },
+  {
+   "candidate": "SHEIKH, Sainab",
+   "party": "Australian Labor Party",
+   "votes": 405,
+   "pct": 0.08
+  },
+  {
+   "candidate": "KOMARAGIRI, Praveen Kumar",
+   "party": "Australian Labor Party",
+   "votes": 287,
+   "pct": 0.05
+  },
+  {
+   "candidate": "CAIRNES, Dan",
+   "party": "Australian Labor Party",
+   "votes": 306,
+   "pct": 0.06
+  },
+  {
+   "candidate": "HASSAN, Omar",
    "party": "Victorian Socialists",
-   "votes": 49521,
-   "pct": 9.4
+   "votes": 47771,
+   "pct": 9.12
   },
   {
-   "candidate": "Family First",
+   "candidate": "BASSINI, Louisa",
+   "party": "Victorian Socialists",
+   "votes": 340,
+   "pct": 0.06
+  },
+  {
+   "candidate": "ROBERTSON, Catherine",
+   "party": "Victorian Socialists",
+   "votes": 146,
+   "pct": 0.03
+  },
+  {
+   "candidate": "GIBSON, Belle",
+   "party": "Victorian Socialists",
+   "votes": 310,
+   "pct": 0.06
+  },
+  {
+   "candidate": "BEIRAGHI, Bella",
+   "party": "Victorian Socialists",
+   "votes": 383,
+   "pct": 0.07
+  },
+  {
+   "candidate": "HIRMIZ, Imad",
    "party": "Family First",
-   "votes": 6372,
-   "pct": 1.21
+   "votes": 6211,
+   "pct": 1.19
+  },
+  {
+   "candidate": "DEEMING, Andrew",
+   "party": "Family First",
+   "votes": 153,
+   "pct": 0.03
   },
   {
    "candidate": "RAZOS, Peter",
-   "party": "RAZOS, Peter",
+   "party": "",
    "votes": 128,
    "pct": 0.02
   }
  ],
- "links": {
-  "booths_primary": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Northern-Metropolitan-Region-results/Northern-Metropolitan-Region-results-by-voting-centre"
- }
+ "links": {}
 }

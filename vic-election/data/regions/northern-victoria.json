@@ -3,104 +3,237 @@
  "name": "Northern Victoria Region",
  "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Northern-Victoria-Region-results",
  "status": 200,
- "fetched_at": "2026-12-16T19:44:47+00:00",
+ "fetched_at": "2026-12-17T07:11:17+00:00",
  "title": "Northern Victoria Region election results 2026 | Victorian Electoral Commission",
- "last_updated": "Wednesday, 16 December 2026 17:00:11",
  "enrolment": 570598,
- "formal": 509568,
- "informal": 14289,
- "total_votes": 523857,
- "counted_pct": 91.81,
- "notes": [
-  "Close Back to Results by region Home Results 2026 state election results Region results Results by region Northern Victoria Region results Northern Victoria Region results Listen Provisional results Last updated: Wednesday, 16 December 2026 17:00:11 These results are provisional ."
- ],
+ "formal": 504886,
+ "informal": 14322,
+ "total_votes": 519208,
+ "counted_pct": 90.99,
+ "notes": [],
  "primary": [
   {
-   "candidate": "Citizens Party",
+   "candidate": "LAHY, Chris",
    "party": "Citizens Party",
-   "votes": 3128,
+   "votes": 3012,
+   "pct": 0.6
+  },
+  {
+   "candidate": "DAVY, Jeff",
+   "party": "Citizens Party",
+   "votes": 93,
+   "pct": 0.02
+  },
+  {
+   "candidate": "WHITE, Kate",
+   "party": "",
+   "votes": 3105,
    "pct": 0.61
   },
   {
-   "candidate": "Group B",
-   "party": "Group B",
-   "votes": 3220,
-   "pct": 0.63
+   "candidate": "GREEN, Alex",
+   "party": "",
+   "votes": 92,
+   "pct": 0.02
   },
   {
-   "candidate": "Australian Labor Party",
+   "candidate": "SYMES, Jaclyn",
    "party": "Australian Labor Party",
-   "votes": 63752,
-   "pct": 12.51
+   "votes": 62179,
+   "pct": 12.32
   },
   {
-   "candidate": "Family First",
+   "candidate": "SARANTIS, Jana",
+   "party": "Australian Labor Party",
+   "votes": 216,
+   "pct": 0.04
+  },
+  {
+   "candidate": "BRIDGES, Mitch",
+   "party": "Australian Labor Party",
+   "votes": 211,
+   "pct": 0.04
+  },
+  {
+   "candidate": "GAYFER, Natasha",
+   "party": "Australian Labor Party",
+   "votes": 183,
+   "pct": 0.04
+  },
+  {
+   "candidate": "OLSEN, Greg",
+   "party": "Australian Labor Party",
+   "votes": 302,
+   "pct": 0.06
+  },
+  {
+   "candidate": "MCCORMACK, Chris",
    "party": "Family First",
-   "votes": 8965,
-   "pct": 1.76
+   "votes": 8788,
+   "pct": 1.74
   },
   {
-   "candidate": "Shooters, Fishers and Farmers Party Victoria",
+   "candidate": "KEETELAAR, Ev",
+   "party": "Family First",
+   "votes": 104,
+   "pct": 0.02
+  },
+  {
+   "candidate": "CONSTANTINOU, Ethan",
    "party": "Shooters, Fishers and Farmers Party Victoria",
-   "votes": 10026,
-   "pct": 1.97
+   "votes": 9835,
+   "pct": 1.95
   },
   {
-   "candidate": "Labour DLP",
+   "candidate": "ASHBY, Geoff",
+   "party": "Shooters, Fishers and Farmers Party Victoria",
+   "votes": 114,
+   "pct": 0.02
+  },
+  {
+   "candidate": "VAN DORSSEN, Chae",
    "party": "Labour DLP",
-   "votes": 2672,
+   "votes": 2628,
    "pct": 0.52
   },
   {
-   "candidate": "Affordable Housing Now – Sustainable Australia Party",
+   "candidate": "DE WIT, Sophie",
+   "party": "Labour DLP",
+   "votes": 32,
+   "pct": 0.01
+  },
+  {
+   "candidate": "READ, Paul",
    "party": "Affordable Housing Now – Sustainable Australia Party",
-   "votes": 5250,
-   "pct": 1.03
+   "votes": 5130,
+   "pct": 1.02
   },
   {
-   "candidate": "One Nation Victoria",
+   "candidate": "BLACKER, Cheryl",
+   "party": "Affordable Housing Now – Sustainable Australia Party",
+   "votes": 75,
+   "pct": 0.01
+  },
+  {
+   "candidate": "TYRRELL, Rikkie-Lee",
    "party": "One Nation Victoria",
-   "votes": 160531,
-   "pct": 31.5
+   "votes": 158365,
+   "pct": 31.37
   },
   {
-   "candidate": "Animal Justice Party",
+   "candidate": "THOMAS, Athol",
+   "party": "One Nation Victoria",
+   "votes": 372,
+   "pct": 0.07
+  },
+  {
+   "candidate": "SORENSEN, Luke",
+   "party": "One Nation Victoria",
+   "votes": 431,
+   "pct": 0.09
+  },
+  {
+   "candidate": "PURCELL, Georgie",
    "party": "Animal Justice Party",
-   "votes": 14841,
-   "pct": 2.91
+   "votes": 14644,
+   "pct": 2.9
   },
   {
-   "candidate": "Liberal / The Nationals",
-   "party": "Liberal / The Nationals",
-   "votes": 167044,
-   "pct": 32.78
+   "candidate": "LEVY, Laurie",
+   "party": "Animal Justice Party",
+   "votes": 43,
+   "pct": 0.01
   },
   {
-   "candidate": "The Greens",
+   "candidate": "BROOKS, Steve",
+   "party": "Liberal",
+   "votes": 162548,
+   "pct": 32.19
+  },
+  {
+   "candidate": "BROAD, Gaelle",
+   "party": "The Nationals",
+   "votes": 1486,
+   "pct": 0.29
+  },
+  {
+   "candidate": "MILLAR, Amanda",
+   "party": "Liberal",
+   "votes": 616,
+   "pct": 0.12
+  },
+  {
+   "candidate": "MULLER, Chad",
+   "party": "The Nationals",
+   "votes": 328,
+   "pct": 0.06
+  },
+  {
+   "candidate": "HEARN, Brad",
+   "party": "Liberal",
+   "votes": 395,
+   "pct": 0.08
+  },
+  {
+   "candidate": "SINCLAIR, Cate",
    "party": "The Greens",
-   "votes": 50768,
-   "pct": 9.96
+   "votes": 49099,
+   "pct": 9.72
   },
   {
-   "candidate": "Legalise Cannabis Victoria",
+   "candidate": "MADDOCK, Lucas",
+   "party": "The Greens",
+   "votes": 254,
+   "pct": 0.05
+  },
+  {
+   "candidate": "MIKELSONS, Wil",
+   "party": "The Greens",
+   "votes": 127,
+   "pct": 0.03
+  },
+  {
+   "candidate": "ROBINSON, Helen",
+   "party": "The Greens",
+   "votes": 497,
+   "pct": 0.1
+  },
+  {
+   "candidate": "BRIGHT, Samantha",
+   "party": "The Greens",
+   "votes": 396,
+   "pct": 0.08
+  },
+  {
+   "candidate": "TAYLOR, Wayne",
    "party": "Legalise Cannabis Victoria",
-   "votes": 10462,
-   "pct": 2.05
+   "votes": 10270,
+   "pct": 2.03
   },
   {
-   "candidate": "Victorian Socialists",
+   "candidate": "WILLIAMS, Scott",
+   "party": "Legalise Cannabis Victoria",
+   "votes": 80,
+   "pct": 0.02
+  },
+  {
+   "candidate": "LAMOND, Dorothy",
    "party": "Victorian Socialists",
-   "votes": 8720,
-   "pct": 1.71
+   "votes": 8452,
+   "pct": 1.67
+  },
+  {
+   "candidate": "TYLER, Rohan",
+   "party": "Victorian Socialists",
+   "votes": 196,
+   "pct": 0.04
   },
   {
    "candidate": "McHUGH, Nick",
-   "party": "McHUGH, Nick",
-   "votes": 189,
+   "party": "",
+   "votes": 188,
    "pct": 0.04
   }
  ],
- "links": {
-  "booths_primary": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Northern-Victoria-Region-results/Northern-Victoria-Region-results-by-voting-centre"
- }
+ "links": {}
 }

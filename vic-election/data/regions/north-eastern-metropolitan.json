@@ -3,92 +3,243 @@
  "name": "North Eastern Metropolitan Region",
  "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/North-Eastern-Metropolitan-Region-results",
  "status": 200,
- "fetched_at": "2026-12-16T19:44:43+00:00",
+ "fetched_at": "2026-12-17T07:11:14+00:00",
  "title": "North-Eastern Victoria Region election results 2026 | Victorian Electoral Commission",
- "last_updated": "Wednesday, 16 December 2026 17:00:11",
  "enrolment": 566998,
- "formal": 519646,
- "informal": 12604,
- "total_votes": 532250,
- "counted_pct": 93.87,
- "notes": [
-  "Close Back to Results by region Home Results 2026 state election results Region results Results by region North-Eastern Victoria Region results North-Eastern Metropolitan Region results Listen Provisional results Last updated: Wednesday, 16 December 2026 17:00:11 These results are provisional ."
- ],
+ "formal": 512846,
+ "informal": 12606,
+ "total_votes": 525452,
+ "counted_pct": 92.67,
+ "notes": [],
  "primary": [
   {
-   "candidate": "Legalise Cannabis Victoria",
+   "candidate": "DEL ROSARIO-MAKRIDIS, Gianni",
    "party": "Legalise Cannabis Victoria",
-   "votes": 13911,
-   "pct": 2.68
+   "votes": 13598,
+   "pct": 2.65
   },
   {
-   "candidate": "Victorian Socialists",
+   "candidate": "FORREST, Thomas",
+   "party": "Legalise Cannabis Victoria",
+   "votes": 192,
+   "pct": 0.04
+  },
+  {
+   "candidate": "DEVIESSEUX, Lucas",
    "party": "Victorian Socialists",
-   "votes": 17464,
-   "pct": 3.36
+   "votes": 16776,
+   "pct": 3.27
   },
   {
-   "candidate": "Australian Labor Party",
+   "candidate": "MALTBY, Heather",
+   "party": "Victorian Socialists",
+   "votes": 536,
+   "pct": 0.1
+  },
+  {
+   "candidate": "BATCHELOR, Ryan",
    "party": "Australian Labor Party",
-   "votes": 94815,
-   "pct": 18.25
+   "votes": 91952,
+   "pct": 17.93
   },
   {
-   "candidate": "Affordable Housing Now – Sustainable Australia Party",
+   "candidate": "GAN, James",
+   "party": "Australian Labor Party",
+   "votes": 730,
+   "pct": 0.14
+  },
+  {
+   "candidate": "JAVED, Rana",
+   "party": "Australian Labor Party",
+   "votes": 335,
+   "pct": 0.07
+  },
+  {
+   "candidate": "MACKINNON, Donna",
+   "party": "Australian Labor Party",
+   "votes": 558,
+   "pct": 0.11
+  },
+  {
+   "candidate": "SIMMONS, Maree",
+   "party": "Australian Labor Party",
+   "votes": 357,
+   "pct": 0.07
+  },
+  {
+   "candidate": "CORCORAN, Jack",
    "party": "Affordable Housing Now – Sustainable Australia Party",
-   "votes": 5299,
-   "pct": 1.02
+   "votes": 5121,
+   "pct": 1.0
   },
   {
-   "candidate": "Labour DLP",
+   "candidate": "TILLING, Heather",
+   "party": "Affordable Housing Now – Sustainable Australia Party",
+   "votes": 77,
+   "pct": 0.02
+  },
+  {
+   "candidate": "CLOW, William",
+   "party": "Affordable Housing Now – Sustainable Australia Party",
+   "votes": 49,
+   "pct": 0.01
+  },
+  {
+   "candidate": "DE WIT, Cary",
    "party": "Labour DLP",
-   "votes": 4067,
-   "pct": 0.78
+   "votes": 3924,
+   "pct": 0.77
   },
   {
-   "candidate": "Family First",
+   "candidate": "VAN DER ENDE, Brenton",
+   "party": "Labour DLP",
+   "votes": 34,
+   "pct": 0.01
+  },
+  {
+   "candidate": "PLAUCS, Peter",
+   "party": "Labour DLP",
+   "votes": 31,
+   "pct": 0.01
+  },
+  {
+   "candidate": "BERULDSEN, Ashley",
+   "party": "Labour DLP",
+   "votes": 22,
+   "pct": 0.0
+  },
+  {
+   "candidate": "HWANG, Jae Ho",
+   "party": "Labour DLP",
+   "votes": 31,
+   "pct": 0.01
+  },
+  {
+   "candidate": "VAN DER END, Alex",
    "party": "Family First",
-   "votes": 9777,
-   "pct": 1.88
+   "votes": 9565,
+   "pct": 1.87
   },
   {
-   "candidate": "One Nation Victoria",
+   "candidate": "NGOH, Jeremy",
+   "party": "Family First",
+   "votes": 99,
+   "pct": 0.02
+  },
+  {
+   "candidate": "ADAMS, Natalie",
    "party": "One Nation Victoria",
-   "votes": 78960,
-   "pct": 15.19
+   "votes": 77645,
+   "pct": 15.14
   },
   {
-   "candidate": "Liberal",
+   "candidate": "GRATTON, Maxwell",
+   "party": "One Nation Victoria",
+   "votes": 344,
+   "pct": 0.07
+  },
+  {
+   "candidate": "AFFORD, Kane",
+   "party": "One Nation Victoria",
+   "votes": 113,
+   "pct": 0.02
+  },
+  {
+   "candidate": "WELCH, Richard",
    "party": "Liberal",
-   "votes": 209796,
-   "pct": 40.37
+   "votes": 203779,
+   "pct": 39.73
   },
   {
-   "candidate": "Libertarian (formerly Liberal Democrats)",
+   "candidate": "DIAMANTE, Deirdre",
+   "party": "Liberal",
+   "votes": 709,
+   "pct": 0.14
+  },
+  {
+   "candidate": "PYRROS, John",
+   "party": "Liberal",
+   "votes": 446,
+   "pct": 0.09
+  },
+  {
+   "candidate": "LEIDLER, Sue",
+   "party": "Liberal",
+   "votes": 529,
+   "pct": 0.1
+  },
+  {
+   "candidate": "SOLLY, David",
+   "party": "Liberal",
+   "votes": 694,
+   "pct": 0.14
+  },
+  {
+   "candidate": "FORD, Matt",
    "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 2767,
-   "pct": 0.53
+   "votes": 2654,
+   "pct": 0.52
   },
   {
-   "candidate": "Group J",
-   "party": "Group J",
-   "votes": 1950,
-   "pct": 0.38
+   "candidate": "SCHWAB, David",
+   "party": "Libertarian (formerly Liberal Democrats)",
+   "votes": 74,
+   "pct": 0.01
   },
   {
-   "candidate": "The Greens",
+   "candidate": "CHOW, Wai Man Raymond",
+   "party": "",
+   "votes": 1842,
+   "pct": 0.36
+  },
+  {
+   "candidate": "CHOW, Yeung Yee Big Lily",
+   "party": "",
+   "votes": 83,
+   "pct": 0.02
+  },
+  {
+   "candidate": "PUGLIELLI, Aiv",
    "party": "The Greens",
-   "votes": 78064,
-   "pct": 15.02
+   "votes": 75057,
+   "pct": 14.64
   },
   {
-   "candidate": "Australian Democrats",
+   "candidate": "SUN, Sophia",
+   "party": "The Greens",
+   "votes": 975,
+   "pct": 0.19
+  },
+  {
+   "candidate": "GALLAGHER, Peter",
+   "party": "The Greens",
+   "votes": 574,
+   "pct": 0.11
+  },
+  {
+   "candidate": "HERSI, Mohamud",
+   "party": "The Greens",
+   "votes": 285,
+   "pct": 0.06
+  },
+  {
+   "candidate": "SHNOOKAL, Liezl",
+   "party": "The Greens",
+   "votes": 299,
+   "pct": 0.06
+  },
+  {
+   "candidate": "GREEN, Leonie",
    "party": "Australian Democrats",
-   "votes": 2776,
-   "pct": 0.53
+   "votes": 2682,
+   "pct": 0.52
+  },
+  {
+   "candidate": "PARRIS, Ryan",
+   "party": "Australian Democrats",
+   "votes": 75,
+   "pct": 0.01
   }
  ],
- "links": {
-  "booths_primary": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/North-Eastern-Metropolitan-Region-results/North-Eastern-Metropolitan-Region-results-by-voting-centre"
- }
+ "links": {}
 }

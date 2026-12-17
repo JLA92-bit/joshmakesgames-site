@@ -3,116 +3,279 @@
  "name": "Western Victoria Region",
  "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Western-Victoria-Region-results",
  "status": 200,
- "fetched_at": "2026-12-16T19:44:52+00:00",
+ "fetched_at": "2026-12-17T07:11:25+00:00",
  "title": "Western Victoria Region results | Victorian Electoral Commission",
- "last_updated": "Wednesday, 16 December 2026 17:00:17",
  "enrolment": 613399,
- "formal": 547218,
- "informal": 16885,
- "total_votes": 564103,
- "counted_pct": 91.96,
- "notes": [
-  "Close Back to Results by region Home Results 2026 state election results Region results Results by region Western Victoria Region results Western Victoria Region results Provisional results Last updated: Wednesday, 16 December 2026 17:00:17 These results are provisional ."
- ],
+ "formal": 546467,
+ "informal": 16886,
+ "total_votes": 563353,
+ "counted_pct": 91.84,
+ "notes": [],
  "primary": [
   {
-   "candidate": "The Greens",
+   "candidate": "MANSFIELD, Sarah",
    "party": "The Greens",
-   "votes": 83640,
-   "pct": 15.28
+   "votes": 81533,
+   "pct": 14.92
   },
   {
-   "candidate": "Affordable Housing Now – Sustainable Australia Party",
-   "party": "Affordable Housing Now – Sustainable Australia Party",
-   "votes": 7357,
-   "pct": 1.34
+   "candidate": "COATES, Belinda",
+   "party": "The Greens",
+   "votes": 1137,
+   "pct": 0.21
   },
   {
-   "candidate": "Australian Labor Party",
-   "party": "Australian Labor Party",
-   "votes": 89051,
-   "pct": 16.27
-  },
-  {
-   "candidate": "Legalise Cannabis Victoria",
-   "party": "Legalise Cannabis Victoria",
-   "votes": 15511,
-   "pct": 2.83
-  },
-  {
-   "candidate": "Australian Democrats",
-   "party": "Australian Democrats",
-   "votes": 2825,
-   "pct": 0.52
-  },
-  {
-   "candidate": "Liberal / The Nationals",
-   "party": "Liberal / The Nationals",
-   "votes": 170905,
-   "pct": 31.23
-  },
-  {
-   "candidate": "Victorian Socialists",
-   "party": "Victorian Socialists",
-   "votes": 8907,
-   "pct": 1.63
-  },
-  {
-   "candidate": "Group H",
-   "party": "Group H",
-   "votes": 3978,
-   "pct": 0.73
-  },
-  {
-   "candidate": "Libertarian (formerly Liberal Democrats)",
-   "party": "Libertarian (formerly Liberal Democrats)",
-   "votes": 2954,
-   "pct": 0.54
-  },
-  {
-   "candidate": "Socialist Alliance",
-   "party": "Socialist Alliance",
-   "votes": 1866,
-   "pct": 0.34
-  },
-  {
-   "candidate": "One Nation Victoria",
-   "party": "One Nation Victoria",
-   "votes": 141158,
-   "pct": 25.8
-  },
-  {
-   "candidate": "Labour DLP",
-   "party": "Labour DLP",
-   "votes": 2970,
-   "pct": 0.54
-  },
-  {
-   "candidate": "Shooters, Fishers and Farmers Party Victoria",
-   "party": "Shooters, Fishers and Farmers Party Victoria",
-   "votes": 6684,
-   "pct": 1.22
-  },
-  {
-   "candidate": "Family First",
-   "party": "Family First",
-   "votes": 8766,
-   "pct": 1.6
-  },
-  {
-   "candidate": "The Republican",
-   "party": "The Republican",
-   "votes": 389,
+   "candidate": "VEALE, Steve",
+   "party": "The Greens",
+   "votes": 386,
    "pct": 0.07
   },
   {
+   "candidate": "SMITH, Aleisha",
+   "party": "The Greens",
+   "votes": 303,
+   "pct": 0.06
+  },
+  {
+   "candidate": "VAN ASPEREN, Heaven",
+   "party": "The Greens",
+   "votes": 136,
+   "pct": 0.02
+  },
+  {
+   "candidate": "WEARNE, Madeleine",
+   "party": "Affordable Housing Now – Sustainable Australia Party",
+   "votes": 7301,
+   "pct": 1.34
+  },
+  {
+   "candidate": "CHIVERS, Ian",
+   "party": "Affordable Housing Now – Sustainable Australia Party",
+   "votes": 51,
+   "pct": 0.01
+  },
+  {
+   "candidate": "MAXFIELD, Kate",
+   "party": "Australian Labor Party",
+   "votes": 87349,
+   "pct": 15.98
+  },
+  {
+   "candidate": "ERMACORA, Jacinta",
+   "party": "Australian Labor Party",
+   "votes": 583,
+   "pct": 0.11
+  },
+  {
+   "candidate": "ANWARI, Sam",
+   "party": "Australian Labor Party",
+   "votes": 526,
+   "pct": 0.1
+  },
+  {
+   "candidate": "HANDRECK, Kaitlyn",
+   "party": "Australian Labor Party",
+   "votes": 279,
+   "pct": 0.05
+  },
+  {
+   "candidate": "MACKENZIE, Fiona",
+   "party": "Australian Labor Party",
+   "votes": 210,
+   "pct": 0.04
+  },
+  {
+   "candidate": "MITCHELL, Peter",
+   "party": "Legalise Cannabis Victoria",
+   "votes": 15363,
+   "pct": 2.81
+  },
+  {
+   "candidate": "DAVY, Alice",
+   "party": "Legalise Cannabis Victoria",
+   "votes": 125,
+   "pct": 0.02
+  },
+  {
+   "candidate": "MEDDICK, Andy",
+   "party": "Australian Democrats",
+   "votes": 2761,
+   "pct": 0.51
+  },
+  {
+   "candidate": "KELLY, Peter",
+   "party": "Australian Democrats",
+   "votes": 60,
+   "pct": 0.01
+  },
+  {
+   "candidate": "MCARTHUR, Bev",
+   "party": "Liberal",
+   "votes": 169070,
+   "pct": 30.94
+  },
+  {
+   "candidate": "WATT, Graham",
+   "party": "Liberal",
+   "votes": 401,
+   "pct": 0.07
+  },
+  {
+   "candidate": "LETTS, Robert",
+   "party": "The Nationals",
+   "votes": 369,
+   "pct": 0.07
+  },
+  {
+   "candidate": "READ, Ellie",
+   "party": "Liberal",
+   "votes": 564,
+   "pct": 0.1
+  },
+  {
+   "candidate": "STEED, Melody",
+   "party": "The Nationals",
+   "votes": 229,
+   "pct": 0.04
+  },
+  {
+   "candidate": "NUNQUAM, Ben",
+   "party": "Victorian Socialists",
+   "votes": 8707,
+   "pct": 1.59
+  },
+  {
+   "candidate": "HOUZET, Dominique",
+   "party": "Victorian Socialists",
+   "votes": 183,
+   "pct": 0.03
+  },
+  {
+   "candidate": "MORIARTY, Aleta",
+   "party": "",
+   "votes": 3863,
+   "pct": 0.71
+  },
+  {
+   "candidate": "DENTON, Timothy",
+   "party": "",
+   "votes": 106,
+   "pct": 0.02
+  },
+  {
+   "candidate": "BARKER, Paul",
+   "party": "Libertarian (formerly Liberal Democrats)",
+   "votes": 2921,
+   "pct": 0.53
+  },
+  {
+   "candidate": "SCHIEMER, Phill",
+   "party": "Libertarian (formerly Liberal Democrats)",
+   "votes": 28,
+   "pct": 0.01
+  },
+  {
+   "candidate": "GOODEN, Timothy",
+   "party": "Socialist Alliance",
+   "votes": 1793,
+   "pct": 0.33
+  },
+  {
+   "candidate": "BULL, Sue",
+   "party": "Socialist Alliance",
+   "votes": 50,
+   "pct": 0.01
+  },
+  {
+   "candidate": "SMITH, Ross",
+   "party": "Socialist Alliance",
+   "votes": 21,
+   "pct": 0.0
+  },
+  {
+   "candidate": "BURSON, Chris",
+   "party": "One Nation Victoria",
+   "votes": 140481,
+   "pct": 25.71
+  },
+  {
+   "candidate": "WILLIAMS, Vaughan",
+   "party": "One Nation Victoria",
+   "votes": 341,
+   "pct": 0.06
+  },
+  {
+   "candidate": "OOSTHUIZEN, Jason",
+   "party": "One Nation Victoria",
+   "votes": 192,
+   "pct": 0.04
+  },
+  {
+   "candidate": "DI BIASE, Costa",
+   "party": "Labour DLP",
+   "votes": 2949,
+   "pct": 0.54
+  },
+  {
+   "candidate": "BOWDEN, Jennifer",
+   "party": "Labour DLP",
+   "votes": 20,
+   "pct": 0.0
+  },
+  {
+   "candidate": "COLLYER, Ben",
+   "party": "Shooters, Fishers and Farmers Party Victoria",
+   "votes": 6619,
+   "pct": 1.21
+  },
+  {
+   "candidate": "VICKERS, Ken",
+   "party": "Shooters, Fishers and Farmers Party Victoria",
+   "votes": 56,
+   "pct": 0.01
+  },
+  {
+   "candidate": "COLBERT, Dianne",
+   "party": "Family First",
+   "votes": 8614,
+   "pct": 1.58
+  },
+  {
+   "candidate": "MOLONEY, Anne",
+   "party": "Family First",
+   "votes": 53,
+   "pct": 0.01
+  },
+  {
+   "candidate": "VEERAPPAGOUNDER, Senthil",
+   "party": "Family First",
+   "votes": 25,
+   "pct": 0.0
+  },
+  {
+   "candidate": "THOMAS, Brendan William",
+   "party": "Family First",
+   "votes": 67,
+   "pct": 0.01
+  },
+  {
+   "candidate": "SAMA, Sindhu",
+   "party": "The Republican",
+   "votes": 372,
+   "pct": 0.07
+  },
+  {
+   "candidate": "KAUR, Akwinder",
+   "party": "The Republican",
+   "votes": 15,
+   "pct": 0.0
+  },
+  {
    "candidate": "FISHER, Eve",
-   "party": "FISHER, Eve",
-   "votes": 257,
+   "party": "",
+   "votes": 255,
    "pct": 0.05
   }
  ],
- "links": {
-  "booths_primary": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Western-Victoria-Region-results/Western-Victoria-Region-results-by-voting-centre"
- }
+ "links": {}
 }

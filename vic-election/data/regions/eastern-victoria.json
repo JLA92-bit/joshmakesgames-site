@@ -3,86 +3,207 @@
  "name": "Eastern Victoria Region",
  "url": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Eastern-Victoria-Region-results",
  "status": 200,
- "fetched_at": "2026-12-16T19:44:41+00:00",
+ "fetched_at": "2026-12-17T07:11:10+00:00",
  "title": "Eastern Victoria Region election results 2026 | Victorian Electoral Commission",
- "last_updated": "Wednesday, 16 December 2026 17:00:04",
  "enrolment": 583167,
- "formal": 523225,
+ "formal": 521416,
  "informal": 14088,
- "total_votes": 537313,
- "counted_pct": 92.14,
- "notes": [
-  "Close Back to Results by region Home Results 2026 state election results Region results Results by region Eastern Victoria Region results Eastern Victoria Region results Listen Provisional results Last updated: Wednesday, 16 December 2026 17:00:04 These results are provisional ."
- ],
+ "total_votes": 535504,
+ "counted_pct": 91.83,
+ "notes": [],
  "primary": [
   {
-   "candidate": "Victorian Socialists",
+   "candidate": "FORWARD, Max",
    "party": "Victorian Socialists",
-   "votes": 12234,
-   "pct": 2.34
+   "votes": 11958,
+   "pct": 2.29
   },
   {
-   "candidate": "One Nation Victoria",
+   "candidate": "EDWARDS, Dylan",
+   "party": "Victorian Socialists",
+   "votes": 222,
+   "pct": 0.04
+  },
+  {
+   "candidate": "ESLER, Clay",
    "party": "One Nation Victoria",
-   "votes": 160142,
-   "pct": 30.61
+   "votes": 157775,
+   "pct": 30.26
   },
   {
-   "candidate": "Liberal / The Nationals",
-   "party": "Liberal / The Nationals",
-   "votes": 185727,
-   "pct": 35.5
+   "candidate": "DAVISON, Neil",
+   "party": "One Nation Victoria",
+   "votes": 728,
+   "pct": 0.14
   },
   {
-   "candidate": "Legalise Cannabis Victoria",
+   "candidate": "DE WACHT, John",
+   "party": "One Nation Victoria",
+   "votes": 966,
+   "pct": 0.19
+  },
+  {
+   "candidate": "HEATH, Renee",
+   "party": "Liberal",
+   "votes": 182031,
+   "pct": 34.91
+  },
+  {
+   "candidate": "BATH, Melina",
+   "party": "The Nationals",
+   "votes": 1249,
+   "pct": 0.24
+  },
+  {
+   "candidate": "GREEN, Matt",
+   "party": "Liberal",
+   "votes": 700,
+   "pct": 0.13
+  },
+  {
+   "candidate": "BESANKO, Barry",
+   "party": "Liberal",
+   "votes": 1029,
+   "pct": 0.2
+  },
+  {
+   "candidate": "CLARK, Richard",
+   "party": "The Nationals",
+   "votes": 227,
+   "pct": 0.04
+  },
+  {
+   "candidate": "BURRIDGE, Danielle",
    "party": "Legalise Cannabis Victoria",
-   "votes": 13218,
-   "pct": 2.53
+   "votes": 13053,
+   "pct": 2.5
   },
   {
-   "candidate": "Labour DLP",
+   "candidate": "STARBUCK, Devon",
+   "party": "Legalise Cannabis Victoria",
+   "votes": 89,
+   "pct": 0.02
+  },
+  {
+   "candidate": "WHITE, Khalif",
    "party": "Labour DLP",
-   "votes": 5946,
-   "pct": 1.14
+   "votes": 5837,
+   "pct": 1.12
   },
   {
-   "candidate": "Animal Justice Party",
+   "candidate": "HAMMAN, Daniel",
+   "party": "Labour DLP",
+   "votes": 85,
+   "pct": 0.02
+  },
+  {
+   "candidate": "JEGES, Helen",
    "party": "Animal Justice Party",
-   "votes": 8773,
-   "pct": 1.68
+   "votes": 8709,
+   "pct": 1.67
   },
   {
-   "candidate": "Australian Labor Party",
+   "candidate": "WATERS, Philip Keith Geoffrey",
+   "party": "Animal Justice Party",
+   "votes": 39,
+   "pct": 0.01
+  },
+  {
+   "candidate": "ERDOGAN, Enver",
    "party": "Australian Labor Party",
-   "votes": 61894,
-   "pct": 11.83
+   "votes": 60551,
+   "pct": 11.61
   },
   {
-   "candidate": "Affordable Housing Now – Sustainable Australia Party",
+   "candidate": "QUINTANA, Leticia",
+   "party": "Australian Labor Party",
+   "votes": 487,
+   "pct": 0.09
+  },
+  {
+   "candidate": "RYAN, Denise",
+   "party": "Australian Labor Party",
+   "votes": 258,
+   "pct": 0.05
+  },
+  {
+   "candidate": "ROGERS, Ian",
+   "party": "Australian Labor Party",
+   "votes": 64,
+   "pct": 0.01
+  },
+  {
+   "candidate": "MATHER, Ryan",
+   "party": "Australian Labor Party",
+   "votes": 340,
+   "pct": 0.07
+  },
+  {
+   "candidate": "SMITH, Reade",
    "party": "Affordable Housing Now – Sustainable Australia Party",
-   "votes": 4764,
-   "pct": 0.91
+   "votes": 4667,
+   "pct": 0.9
   },
   {
-   "candidate": "Shooters, Fishers and Farmers Party Victoria",
+   "candidate": "MELDGAARD, Inge",
+   "party": "Affordable Housing Now – Sustainable Australia Party",
+   "votes": 74,
+   "pct": 0.01
+  },
+  {
+   "candidate": "BOURMAN, Jeff",
    "party": "Shooters, Fishers and Farmers Party Victoria",
-   "votes": 6819,
-   "pct": 1.3
+   "votes": 6668,
+   "pct": 1.28
   },
   {
-   "candidate": "Group J",
-   "party": "Group J",
-   "votes": 3779,
-   "pct": 0.72
+   "candidate": "MUIR, Kerrie-Anne",
+   "party": "Shooters, Fishers and Farmers Party Victoria",
+   "votes": 116,
+   "pct": 0.02
   },
   {
-   "candidate": "The Greens",
+   "candidate": "PITT, Ant",
+   "party": "",
+   "votes": 3460,
+   "pct": 0.66
+  },
+  {
+   "candidate": "COXALL, Kate",
+   "party": "",
+   "votes": 311,
+   "pct": 0.06
+  },
+  {
+   "candidate": "MORGAN, Mat",
    "party": "The Greens",
-   "votes": 59929,
-   "pct": 11.45
+   "votes": 58472,
+   "pct": 11.21
+  },
+  {
+   "candidate": "TURNBULL, Xero",
+   "party": "The Greens",
+   "votes": 99,
+   "pct": 0.02
+  },
+  {
+   "candidate": "JOBE, Oliver",
+   "party": "The Greens",
+   "votes": 212,
+   "pct": 0.04
+  },
+  {
+   "candidate": "CHAUHAN, Helen",
+   "party": "The Greens",
+   "votes": 797,
+   "pct": 0.15
+  },
+  {
+   "candidate": "WATT, Phillip",
+   "party": "The Greens",
+   "votes": 143,
+   "pct": 0.03
   }
  ],
- "links": {
-  "booths_primary": "https://www.vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Eastern-Victoria-Region-results/Eastern-Victoria-Region-results-by-voting-centre"
- }
+ "links": {}
 }
