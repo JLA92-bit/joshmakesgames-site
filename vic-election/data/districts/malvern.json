@@ -3,16 +3,16 @@
  "name": "Malvern",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/malvern-district-results",
  "status": 200,
- "fetched_at": "2026-12-18T01:50:18+00:00",
+ "fetched_at": "2026-12-18T18:41:18+00:00",
  "title": "Malvern election results 2026 | Victorian Electoral Commission",
  "elected": "HAMER, Amelia",
  "enrolment": 49058,
- "formal": 43845,
+ "formal": 43851,
  "informal": 1333,
- "total_votes": 45178,
- "counted_pct": 92.09,
+ "total_votes": 45184,
+ "counted_pct": 92.1,
  "notes": [
-  "87% Latest results by voting centre Primary results for Malvern District (Excel) Preference distribution results We are counting the votes in Malvern District and are updating this page regularly."
+  "88% Latest results by voting centre Primary results for Malvern District (Excel) Preference distribution results We are counting the votes in Malvern District and are updating this page regularly."
  ],
  "primary": [
   {
@@ -30,7 +30,7 @@
   {
    "candidate": "BODE, Edward",
    "party": "One Nation Victoria",
-   "votes": 2862,
+   "votes": 2863,
    "pct": 6.53
   },
   {
@@ -42,7 +42,7 @@
   {
    "candidate": "KATSIKIS, Georgia",
    "party": "The Greens",
-   "votes": 6459,
+   "votes": 6460,
    "pct": 14.73
   },
   {
@@ -54,21 +54,21 @@
   {
    "candidate": "HAMER, Amelia",
    "party": "Liberal",
-   "votes": 26252,
-   "pct": 59.87
+   "votes": 26256,
+   "pct": 59.88
   }
  ],
  "final": [
   {
    "candidate": "KATSIKIS, Georgia",
    "party": "The Greens",
-   "votes": 13366,
+   "votes": 13367,
    "pct": 30.48
   },
   {
    "candidate": "HAMER, Amelia",
    "party": "Liberal",
-   "votes": 30479,
+   "votes": 30484,
    "pct": 69.52
   }
  ],
