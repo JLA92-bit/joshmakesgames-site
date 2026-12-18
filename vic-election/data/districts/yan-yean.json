@@ -3,14 +3,14 @@
  "name": "Yan Yean",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/yan-yean-district-results",
  "status": 200,
- "fetched_at": "2026-12-17T22:46:15+00:00",
+ "fetched_at": "2026-12-18T14:01:02+00:00",
  "title": "Yan Yean election results 2026 | Victorian Electoral Commission",
  "elected": "DOW, Amanda",
  "enrolment": 57294,
- "formal": 49965,
+ "formal": 49969,
  "informal": 2647,
- "total_votes": 52612,
- "counted_pct": 91.83,
+ "total_votes": 52616,
+ "counted_pct": 91.84,
  "notes": [
   "50% Latest results by voting centre Primary results for Yan Yean District (Excel) Preference distribution results We are counting the votes in Yan Yean District and are updating this page regularly."
  ],
@@ -19,13 +19,13 @@
    "candidate": "KATHAGE, Lauren",
    "party": "Australian Labor Party",
    "votes": 9431,
-   "pct": 18.88
+   "pct": 18.87
   },
   {
    "candidate": "JOHNSON, Jeremy",
    "party": "One Nation Victoria",
-   "votes": 14535,
-   "pct": 29.09
+   "votes": 14539,
+   "pct": 29.1
   },
   {
    "candidate": "BELL, Andrew",
@@ -68,14 +68,14 @@
   {
    "candidate": "JOHNSON, Jeremy",
    "party": "One Nation Victoria",
-   "votes": 18169,
-   "pct": 36.36
+   "votes": 18173,
+   "pct": 36.37
   },
   {
    "candidate": "DOW, Amanda",
    "party": "Liberal",
    "votes": 31796,
-   "pct": 63.64
+   "pct": 63.63
   }
  ],
  "links": {
@@ -100,7 +100,7 @@
     "booth": "Total first preference votes",
     "values": {
      "KATHAGE, Lauren Australian Labor Party": 9431.0,
-     "JOHNSON, Jeremy One Nation Victoria": 14535.0,
+     "JOHNSON, Jeremy One Nation Victoria": 14539.0,
      "BELL, Andrew Victorian Socialists": 1118.0,
      "HALL, James Family First": 1075.0,
      "OKATAN, Sinan Animal Justice Party": 1002.0,
@@ -108,14 +108,14 @@
      "MOHAMMED, Gufran The Greens": 4961.0,
      "CHEERS, Troy Libertarian (formerly Liberal Democrats)": 248.0,
      "Informal votes": 2647.0,
-     "Total votes polled": 52612.0
+     "Total votes polled": 52616.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 18.88,
-     "JOHNSON, Jeremy One Nation Victoria": 29.09,
+     "KATHAGE, Lauren Australian Labor Party": 18.87,
+     "JOHNSON, Jeremy One Nation Victoria": 29.1,
      "BELL, Andrew Victorian Socialists": 2.24,
      "HALL, James Family First": 2.15,
      "OKATAN, Sinan Animal Justice Party": 2.01,
@@ -545,7 +545,7 @@
     "booth": "Absent votes",
     "values": {
      "KATHAGE, Lauren Australian Labor Party": 270.0,
-     "JOHNSON, Jeremy One Nation Victoria": 617.0,
+     "JOHNSON, Jeremy One Nation Victoria": 621.0,
      "BELL, Andrew Victorian Socialists": 82.0,
      "HALL, James Family First": 46.0,
      "OKATAN, Sinan Animal Justice Party": 44.0,
@@ -553,7 +553,7 @@
      "MOHAMMED, Gufran The Greens": 251.0,
      "CHEERS, Troy Libertarian (formerly Liberal Democrats)": 15.0,
      "Informal votes": 152.0,
-     "Total votes polled": 1930.0
+     "Total votes polled": 1934.0
     }
    },
    {
@@ -605,7 +605,7 @@
     "booth": "Declaration votes total",
     "values": {
      "KATHAGE, Lauren Australian Labor Party": 1774.0,
-     "JOHNSON, Jeremy One Nation Victoria": 3144.0,
+     "JOHNSON, Jeremy One Nation Victoria": 3148.0,
      "BELL, Andrew Victorian Socialists": 280.0,
      "HALL, James Family First": 259.0,
      "OKATAN, Sinan Animal Justice Party": 250.0,
@@ -613,7 +613,7 @@
      "MOHAMMED, Gufran The Greens": 999.0,
      "CHEERS, Troy Libertarian (formerly Liberal Democrats)": 54.0,
      "Informal votes": 418.0,
-     "Total votes polled": 11012.0
+     "Total votes polled": 11016.0
     }
    }
   ]
@@ -631,17 +631,17 @@
     "booth": "Total two candidate preferred votes",
     "values": {
      "KATHAGE, Lauren Australian Labor Party": 18050.0,
-     "DOW, Amanda Liberal": 31915.0,
+     "DOW, Amanda Liberal": 31919.0,
      "Miss-sorts": 0.0,
      "Informal votes": 2647.0,
-     "Total votes polled": 52612.0
+     "Total votes polled": 52616.0
     }
    },
    {
     "booth": "Percentage of formal vote polled by candidate",
     "values": {
-     "KATHAGE, Lauren Australian Labor Party": 36.13,
-     "DOW, Amanda Liberal": 63.87
+     "KATHAGE, Lauren Australian Labor Party": 36.12,
+     "DOW, Amanda Liberal": 63.88
     }
    },
    {
@@ -930,10 +930,10 @@
     "booth": "Absent votes",
     "values": {
      "KATHAGE, Lauren Australian Labor Party": 874.0,
-     "DOW, Amanda Liberal": 904.0,
+     "DOW, Amanda Liberal": 908.0,
      "Miss-sorts": 0.0,
      "Informal votes": 152.0,
-     "Total votes polled": 1930.0
+     "Total votes polled": 1934.0
     }
    },
    {
@@ -970,10 +970,10 @@
     "booth": "Declaration votes total",
     "values": {
      "KATHAGE, Lauren Australian Labor Party": 3523.0,
-     "DOW, Amanda Liberal": 7071.0,
+     "DOW, Amanda Liberal": 7075.0,
      "Miss-sorts": 0.0,
      "Informal votes": 418.0,
-     "Total votes polled": 11012.0
+     "Total votes polled": 11016.0
     }
    }
   ]
