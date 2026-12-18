@@ -3,13 +3,13 @@
  "name": "Hastings",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/hastings-district-results",
  "status": 200,
- "fetched_at": "2026-12-18T01:49:09+00:00",
+ "fetched_at": "2026-12-18T07:18:50+00:00",
  "title": "Hastings District results | Victorian Electoral Commission",
  "elected": "SCHIEFLER, Frank",
  "enrolment": 50849,
- "formal": 44747,
+ "formal": 44748,
  "informal": 2373,
- "total_votes": 47120,
+ "total_votes": 47121,
  "counted_pct": 92.67,
  "notes": [
   "78% Latest results by voting centre Primary results for Hastings District (Excel) Preference distribution results We are counting the votes in Hastings District and are updating this page regularly."
@@ -54,7 +54,7 @@
   {
    "candidate": "ANGELICO, Peter",
    "party": "One Nation Victoria",
-   "votes": 13327,
+   "votes": 13328,
    "pct": 29.78
   }
  ],
@@ -63,13 +63,13 @@
    "candidate": "SCHIEFLER, Frank",
    "party": "Liberal",
    "votes": 29052,
-   "pct": 64.93
+   "pct": 64.92
   },
   {
    "candidate": "ANGELICO, Peter",
    "party": "One Nation Victoria",
-   "votes": 15695,
-   "pct": 35.07
+   "votes": 15696,
+   "pct": 35.08
   }
  ],
  "links": {
@@ -98,9 +98,9 @@
      "MERCURIO, Paul Australian Labor Party": 7934.0,
      "SCHIEFLER, Frank Liberal": 15390.0,
      "SMART, Jason": 406.0,
-     "ANGELICO, Peter One Nation Victoria": 13327.0,
+     "ANGELICO, Peter One Nation Victoria": 13328.0,
      "Informal votes": 2373.0,
-     "Total votes polled": 47120.0
+     "Total votes polled": 47121.0
     }
    },
    {
@@ -458,9 +458,9 @@
      "MERCURIO, Paul Australian Labor Party": 188.0,
      "SCHIEFLER, Frank Liberal": 293.0,
      "SMART, Jason": 17.0,
-     "ANGELICO, Peter One Nation Victoria": 502.0,
+     "ANGELICO, Peter One Nation Victoria": 503.0,
      "Informal votes": 115.0,
-     "Total votes polled": 1485.0
+     "Total votes polled": 1486.0
     }
    },
    {
@@ -514,9 +514,9 @@
      "MERCURIO, Paul Australian Labor Party": 1290.0,
      "SCHIEFLER, Frank Liberal": 2691.0,
      "SMART, Jason": 81.0,
-     "ANGELICO, Peter One Nation Victoria": 2303.0,
+     "ANGELICO, Peter One Nation Victoria": 2304.0,
      "Informal votes": 306.0,
-     "Total votes polled": 7957.0
+     "Total votes polled": 7958.0
     }
    }
   ]
@@ -534,10 +534,10 @@
     "booth": "Total two candidate preferred votes",
     "values": {
      "MERCURIO, Paul Australian Labor Party": 15007.0,
-     "SCHIEFLER, Frank Liberal": 29740.0,
+     "SCHIEFLER, Frank Liberal": 29741.0,
      "Miss-sorts": 0.0,
      "Informal votes": 2373.0,
-     "Total votes polled": 47120.0
+     "Total votes polled": 47121.0
     }
    },
    {
@@ -793,10 +793,10 @@
     "booth": "Absent votes",
     "values": {
      "MERCURIO, Paul Australian Labor Party": 527.0,
-     "SCHIEFLER, Frank Liberal": 843.0,
+     "SCHIEFLER, Frank Liberal": 844.0,
      "Miss-sorts": 0.0,
      "Informal votes": 115.0,
-     "Total votes polled": 1485.0
+     "Total votes polled": 1486.0
     }
    },
    {
@@ -833,10 +833,10 @@
     "booth": "Declaration votes total",
     "values": {
      "MERCURIO, Paul Australian Labor Party": 2424.0,
-     "SCHIEFLER, Frank Liberal": 5227.0,
+     "SCHIEFLER, Frank Liberal": 5228.0,
      "Miss-sorts": 0.0,
      "Informal votes": 306.0,
-     "Total votes polled": 7957.0
+     "Total votes polled": 7958.0
     }
    }
   ]

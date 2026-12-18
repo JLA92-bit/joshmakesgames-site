@@ -3,13 +3,13 @@
  "name": "Sunbury",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/sunbury-district-results",
  "status": 200,
- "fetched_at": "2026-12-18T01:49:48+00:00",
+ "fetched_at": "2026-12-18T07:19:24+00:00",
  "title": "Sunbury election results 2026 | Victorian Electoral Commission",
  "elected": "COTTOM, Simmone",
  "enrolment": 51664,
- "formal": 44043,
- "informal": 3678,
- "total_votes": 47721,
+ "formal": 44045,
+ "informal": 3679,
+ "total_votes": 47724,
  "counted_pct": 92.37,
  "notes": [
   "91% Latest results by voting centre Primary results for Sunbury District (Excel) Preference distribution results We are counting the votes in Sunbury District and are updating this page regularly."
@@ -24,7 +24,7 @@
   {
    "candidate": "DABROWSKI, Elita",
    "party": "One Nation Victoria",
-   "votes": 13484,
+   "votes": 13486,
    "pct": 30.62
   },
   {
@@ -86,14 +86,14 @@
   {
    "candidate": "DABROWSKI, Elita",
    "party": "One Nation Victoria",
-   "votes": 17015,
-   "pct": 38.63
+   "votes": 17017,
+   "pct": 38.64
   },
   {
    "candidate": "COTTOM, Simmone",
    "party": "Liberal",
    "votes": 27028,
-   "pct": 61.37
+   "pct": 61.36
   }
  ],
  "links": {
@@ -120,7 +120,7 @@
     "booth": "Total first preference votes",
     "values": {
      "BREMNER, Adam Victorian Socialists": 2659.0,
-     "DABROWSKI, Elita One Nation Victoria": 13484.0,
+     "DABROWSKI, Elita One Nation Victoria": 13486.0,
      "VINE, Geoff The West Party": 272.0,
      "COTTOM, Simmone Liberal": 13313.0,
      "BULL, Josh Australian Labor Party": 7510.0,
@@ -130,8 +130,8 @@
      "MEDCRAFT, Steve Jack": 460.0,
      "GRANGER BROWN, Lauren": 4277.0,
      "BATRES, Elmer Family First": 842.0,
-     "Informal votes": 3678.0,
-     "Total votes polled": 47721.0
+     "Informal votes": 3679.0,
+     "Total votes polled": 47724.0
     }
    },
    {
@@ -562,7 +562,7 @@
     "booth": "Absent votes",
     "values": {
      "BREMNER, Adam Victorian Socialists": 70.0,
-     "DABROWSKI, Elita One Nation Victoria": 374.0,
+     "DABROWSKI, Elita One Nation Victoria": 376.0,
      "VINE, Geoff The West Party": 9.0,
      "COTTOM, Simmone Liberal": 207.0,
      "BULL, Josh Australian Labor Party": 157.0,
@@ -572,8 +572,8 @@
      "MEDCRAFT, Steve Jack": 17.0,
      "GRANGER BROWN, Lauren": 161.0,
      "BATRES, Elmer Family First": 27.0,
-     "Informal votes": 122.0,
-     "Total votes polled": 1178.0
+     "Informal votes": 123.0,
+     "Total votes polled": 1181.0
     }
    },
    {
@@ -634,7 +634,7 @@
     "booth": "Declaration votes total",
     "values": {
      "BREMNER, Adam Victorian Socialists": 350.0,
-     "DABROWSKI, Elita One Nation Victoria": 2452.0,
+     "DABROWSKI, Elita One Nation Victoria": 2454.0,
      "VINE, Geoff The West Party": 57.0,
      "COTTOM, Simmone Liberal": 2394.0,
      "BULL, Josh Australian Labor Party": 1337.0,
@@ -644,8 +644,8 @@
      "MEDCRAFT, Steve Jack": 85.0,
      "GRANGER BROWN, Lauren": 773.0,
      "BATRES, Elmer Family First": 177.0,
-     "Informal votes": 410.0,
-     "Total votes polled": 8325.0
+     "Informal votes": 411.0,
+     "Total votes polled": 8328.0
     }
    }
   ]

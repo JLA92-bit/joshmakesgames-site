@@ -3,13 +3,13 @@
  "name": "Lara",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/lara-district-results",
  "status": 200,
- "fetched_at": "2026-12-18T01:49:19+00:00",
+ "fetched_at": "2026-12-18T07:18:59+00:00",
  "title": "Lara election results 2026 | Victorian Electoral Commission",
  "elected": "SPYROS, Steven",
  "enrolment": 51659,
- "formal": 43440,
+ "formal": 43442,
  "informal": 3191,
- "total_votes": 46631,
+ "total_votes": 46633,
  "counted_pct": 90.27,
  "notes": [
   "55% Latest results by voting centre Primary results for Lara District (Excel) Preference distribution results We are counting the votes in Lara District and are updating this page regularly."
@@ -24,7 +24,7 @@
   {
    "candidate": "LONG, Samantha",
    "party": "Animal Justice Party",
-   "votes": 950,
+   "votes": 951,
    "pct": 2.19
   },
   {
@@ -54,7 +54,7 @@
   {
    "candidate": "GEORGE, Ella",
    "party": "Australian Labor Party",
-   "votes": 11527,
+   "votes": 11528,
    "pct": 26.54
   },
   {
@@ -68,13 +68,13 @@
   {
    "candidate": "SPYROS, Steven",
    "party": "One Nation Victoria",
-   "votes": 23026,
+   "votes": 23027,
    "pct": 53.01
   },
   {
    "candidate": "GEORGE, Ella",
    "party": "Australian Labor Party",
-   "votes": 20414,
+   "votes": 20415,
    "pct": 46.99
   }
  ],
@@ -100,15 +100,15 @@
     "booth": "Total first preference votes",
     "values": {
      "HATHWAY, Sarah Socialist Alliance": 1273.0,
-     "LONG, Samantha Animal Justice Party": 950.0,
+     "LONG, Samantha Animal Justice Party": 951.0,
      "UWIZEYIMANA, Tina Family First": 1014.0,
      "SLATER, Theresa The Greens": 5529.0,
      "SPYROS, Steven One Nation Victoria": 13474.0,
      "RANDALL, Oliver Victorian Socialists": 744.0,
-     "GEORGE, Ella Australian Labor Party": 11527.0,
+     "GEORGE, Ella Australian Labor Party": 11528.0,
      "BEDDOE, Tim Liberal": 8929.0,
      "Informal votes": 3191.0,
-     "Total votes polled": 46631.0
+     "Total votes polled": 46633.0
     }
    },
    {
@@ -560,15 +560,15 @@
     "booth": "Absent votes",
     "values": {
      "HATHWAY, Sarah Socialist Alliance": 49.0,
-     "LONG, Samantha Animal Justice Party": 35.0,
+     "LONG, Samantha Animal Justice Party": 36.0,
      "UWIZEYIMANA, Tina Family First": 38.0,
      "SLATER, Theresa The Greens": 304.0,
      "SPYROS, Steven One Nation Victoria": 378.0,
      "RANDALL, Oliver Victorian Socialists": 36.0,
-     "GEORGE, Ella Australian Labor Party": 275.0,
+     "GEORGE, Ella Australian Labor Party": 276.0,
      "BEDDOE, Tim Liberal": 241.0,
      "Informal votes": 122.0,
-     "Total votes polled": 1478.0
+     "Total votes polled": 1480.0
     }
    },
    {
@@ -620,15 +620,15 @@
     "booth": "Declaration votes total",
     "values": {
      "HATHWAY, Sarah Socialist Alliance": 170.0,
-     "LONG, Samantha Animal Justice Party": 217.0,
+     "LONG, Samantha Animal Justice Party": 218.0,
      "UWIZEYIMANA, Tina Family First": 200.0,
      "SLATER, Theresa The Greens": 914.0,
      "SPYROS, Steven One Nation Victoria": 1895.0,
      "RANDALL, Oliver Victorian Socialists": 153.0,
-     "GEORGE, Ella Australian Labor Party": 1697.0,
+     "GEORGE, Ella Australian Labor Party": 1698.0,
      "BEDDOE, Tim Liberal": 1382.0,
      "Informal votes": 322.0,
-     "Total votes polled": 6950.0
+     "Total votes polled": 6952.0
     }
    }
   ]
@@ -645,11 +645,11 @@
    {
     "booth": "Total two candidate preferred votes",
     "values": {
-     "SPYROS, Steven One Nation Victoria": 22983.0,
-     "GEORGE, Ella Australian Labor Party": 20457.0,
+     "SPYROS, Steven One Nation Victoria": 22984.0,
+     "GEORGE, Ella Australian Labor Party": 20458.0,
      "Miss-sorts": 0.0,
      "Informal votes": 3191.0,
-     "Total votes polled": 46631.0
+     "Total votes polled": 46633.0
     }
    },
    {
@@ -954,11 +954,11 @@
    {
     "booth": "Absent votes",
     "values": {
-     "SPYROS, Steven One Nation Victoria": 674.0,
-     "GEORGE, Ella Australian Labor Party": 682.0,
+     "SPYROS, Steven One Nation Victoria": 675.0,
+     "GEORGE, Ella Australian Labor Party": 683.0,
      "Miss-sorts": 0.0,
      "Informal votes": 122.0,
-     "Total votes polled": 1478.0
+     "Total votes polled": 1480.0
     }
    },
    {
@@ -994,11 +994,11 @@
    {
     "booth": "Declaration votes total",
     "values": {
-     "SPYROS, Steven One Nation Victoria": 3384.0,
-     "GEORGE, Ella Australian Labor Party": 3244.0,
+     "SPYROS, Steven One Nation Victoria": 3385.0,
+     "GEORGE, Ella Australian Labor Party": 3245.0,
      "Miss-sorts": 0.0,
      "Informal votes": 322.0,
-     "Total votes polled": 6950.0
+     "Total votes polled": 6952.0
     }
    }
   ]

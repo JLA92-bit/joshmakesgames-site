@@ -3,13 +3,13 @@
  "name": "Williamstown",
  "url": "https://www.vec.vic.gov.au/results/2026-results/district-election-page/results-by-district/williamstown-district-results",
  "status": 200,
- "fetched_at": "2026-12-17T19:04:40+00:00",
+ "fetched_at": "2026-12-18T07:20:07+00:00",
  "title": "Williamstown election results 2026 | Victorian Electoral Commission",
  "elected": "HOCKING, Ben",
  "enrolment": 50405,
- "formal": 43243,
+ "formal": 43244,
  "informal": 2995,
- "total_votes": 46238,
+ "total_votes": 46239,
  "counted_pct": 91.73,
  "notes": [
   "We’ll update this spreadsheet at the end of every counting day until all first preference counts and rechecks are complete.",
@@ -25,7 +25,7 @@
   {
    "candidate": "HOCKING, Ben",
    "party": "The Greens",
-   "votes": 7432,
+   "votes": 7433,
    "pct": 17.19
   },
   {
@@ -75,7 +75,7 @@
   {
    "candidate": "HOCKING, Ben",
    "party": "The Greens",
-   "votes": 24660,
+   "votes": 24661,
    "pct": 57.03
   },
   {
@@ -107,7 +107,7 @@
     "booth": "Total first preference votes",
     "values": {
      "MARTIN, Oskar Victorian Socialists": 3082.0,
-     "HOCKING, Ben The Greens": 7432.0,
+     "HOCKING, Ben The Greens": 7433.0,
      "O'REGAN, Bruce Family First": 607.0,
      "LOUGHNAN, Catherine One Nation Victoria": 6870.0,
      "YARRA, Sagar Reddy The Republican": 69.0,
@@ -116,7 +116,7 @@
      "BRIFFA, Tony": 3281.0,
      "LINDEMANN, Paul Liberal": 9417.0,
      "Informal votes": 2995.0,
-     "Total votes polled": 46238.0
+     "Total votes polled": 46239.0
     }
    },
    {
@@ -581,7 +581,7 @@
     "booth": "Absent votes",
     "values": {
      "MARTIN, Oskar Victorian Socialists": 115.0,
-     "HOCKING, Ben The Greens": 218.0,
+     "HOCKING, Ben The Greens": 219.0,
      "O'REGAN, Bruce Family First": 10.0,
      "LOUGHNAN, Catherine One Nation Victoria": 163.0,
      "YARRA, Sagar Reddy The Republican": 1.0,
@@ -590,7 +590,7 @@
      "BRIFFA, Tony": 40.0,
      "LINDEMANN, Paul Liberal": 181.0,
      "Informal votes": 76.0,
-     "Total votes polled": 1017.0
+     "Total votes polled": 1018.0
     }
    },
    {
@@ -645,7 +645,7 @@
     "booth": "Declaration votes total",
     "values": {
      "MARTIN, Oskar Victorian Socialists": 385.0,
-     "HOCKING, Ben The Greens": 1002.0,
+     "HOCKING, Ben The Greens": 1003.0,
      "O'REGAN, Bruce Family First": 110.0,
      "LOUGHNAN, Catherine One Nation Victoria": 1156.0,
      "YARRA, Sagar Reddy The Republican": 12.0,
@@ -654,7 +654,7 @@
      "BRIFFA, Tony": 571.0,
      "LINDEMANN, Paul Liberal": 1557.0,
      "Informal votes": 325.0,
-     "Total votes polled": 7002.0
+     "Total votes polled": 7003.0
     }
    }
   ]
